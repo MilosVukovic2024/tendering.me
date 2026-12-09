@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="sr-ME">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naručite karticu ponuđača ili naručioca | Tendering.me</title>
+<meta name="description" content="Kartica ponuđača ili naručioca: ugovori sa CEJN-a, partneri, konkurenti, indikatori rizika i žalbe Komisiji, u PDF-u za 24 sata.">
+<style>
+/* Archivo (varijabilni, wght 100–900), sa sajta umjesto Google Fonts — isti fajlovi, bez render-blocking zahtjeva.
+   Licenca: SIL OFL 1.1, assets/fonts/OFL.txt. build.py umeće ovaj fajl inline u <head>. */
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Metrički usklađen zamjenski font (Arial) dok se Archivo ne učita: ista širina i visina reda, manje pomjeranja teksta.
+   Vrijednosti izračunate iz metrika Archivo (wght 400 / 800) i Arial / Arial Bold. unicode-range = znakovi koje Archivo ima;
+   ostali (npr. →) i dalje idu na system-ui, kao ranije. */
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial"), local("ArialMT"), local("Helvetica");
+  font-weight: 100 649;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 98.75%;
+  ascent-override: 88.91%;
+  descent-override: 21.27%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold");
+  font-weight: 650 900;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 103.66%;
+  ascent-override: 84.7%;
+  descent-override: 20.26%;
+  line-gap-override: 0%;
+}
+
+
+/* Stranica „Naručite karticu“: kratak naslov, pa graditelj — forma lijevo, kartica (A4) desno koja se popunjava dok korisnik kuca.
+   Jedini „wow“ je živa kartica; sve oko nje mirno, u paleti sajta. Kartica namjerno koristi oštar jezik PDF-a (crne linije, crveno). */
+:root{
+  --ink:#201e1d; --ink-2:#48484D; --mute:#77777C; --cloud:#F3F3F5; --line:#E4E4E8;
+  --red:#d40511; --red-soft:#FBE7EA; --paper:#fff; --desk:#ECEBEA;
+  --f:"Archivo","Archivo Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1220px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header — isti kao /radionica/ */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none}
+.brand span{color:var(--red)}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current]{color:var(--ink);font-weight:600}
+.btn-s{font-size:14px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;white-space:nowrap}
+@media (max-width:900px){.nav{display:none}.btn-s{margin-left:auto}}
+
+/* Naslov */
+.hero{padding:64px 0 36px}
+.hero h1{font-weight:800;font-size:clamp(42px,6.4vw,88px);line-height:.95;letter-spacing:-.045em;margin:0 0 28px;max-width:15ch}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:end}
+.lede{font-size:clamp(19px,2vw,23px);line-height:1.4;font-weight:500;letter-spacing:-.01em;margin:0;max-width:30em}
+.facts{display:flex;gap:0;border:2px solid var(--ink)}
+.facts div{padding:12px 18px;min-width:0}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.facts span{font-size:13px;color:var(--ink-2)}
+@media (max-width:900px){.hero-row{grid-template-columns:1fr}.facts{align-self:start}}
+@media (max-width:520px){.facts{flex-direction:column}.facts div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* Graditelj: forma + kartica */
+.builder{padding:28px 0 96px}
+.builder .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:start}
+
+/* Forma */
+.form h2{font-size:clamp(28px,3vw,38px);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:0 0 8px}
+.form .help{color:var(--ink-2);margin:0 0 26px;font-size:16px}
+.toggle{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);margin:0 0 26px;position:relative}
+.toggle input{position:absolute;opacity:0;pointer-events:none}
+.toggle label{position:relative;z-index:1;padding:14px 16px;cursor:pointer;transition:color .25s}
+.toggle label b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.toggle label span{font-size:13px;color:var(--mute);transition:color .25s}
+.toggle .knob{position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--ink);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.toggle:has(#t-nar:checked) .knob{transform:translateX(100%)}
+.toggle input:checked+label{color:#fff}
+.toggle input:checked+label span{color:#C9C7C7}
+.toggle input:focus-visible+label{outline:3px solid var(--red);outline-offset:-5px}
+fieldset{border:0;margin:0 0 22px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+legend{font-size:15px;font-weight:700;padding:0;margin:0 0 12px;grid-column:1/-1}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f.w{grid-column:1/-1}
+.f label{font-size:14px;font-weight:600}
+.f label small{font-weight:400;color:var(--mute)}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFCFD4;border-radius:10px;padding:11px 13px;width:100%;transition:border-color .15s}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:var(--ink-2)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(212,5,17,.18)}
+.f textarea{min-height:92px;resize:vertical}
+.f .err{display:none;font-size:13px;color:var(--red);font-weight:600}
+.f.bad input{border-color:var(--red)}
+.f.bad .err{display:block}
+.submit{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:17px;border:0;cursor:pointer;text-decoration:none;padding:16px 28px;border-radius:999px;background:var(--red);color:#fff;transition:transform .15s,background .15s}
+.btn:hover{background:#B0040E;transform:translateY(-1px)}
+.btn svg{width:18px;height:18px}
+.submit p{margin:0;font-size:14px;color:var(--ink-2);max-width:26em}
+.done{display:none;margin-top:22px;border-left:4px solid var(--red);background:var(--red-soft);padding:14px 18px;font-size:15px}
+.done.on{display:block}
+.done b{display:block;font-size:16px}
+.done button{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--ink);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;margin-top:8px}
+@media (max-width:560px){fieldset{grid-template-columns:1fr}}
+
+/* Sto i kartica */
+.desk{position:sticky;top:84px;background:var(--desk);border-radius:24px;padding:34px 34px 26px;overflow:hidden}
+.desk-cap{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:13px;color:var(--ink-2);margin:0 0 16px}
+.desk-cap b{color:var(--ink)}
+.tag{background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.stack{position:relative;aspect-ratio:210/297;max-width:500px;margin:0 auto 46px}
+.sheet{position:absolute;inset:0;background:#fff;box-shadow:0 1px 2px rgba(32,30,29,.08),0 18px 40px -22px rgba(32,30,29,.45)}
+.sheet.s2{transform:translate(12px,8px) rotate(2.4deg);transform-origin:bottom left}
+.sheet.s3{transform:translate(22px,14px) rotate(4.8deg);transform-origin:bottom left;opacity:.9}
+.sheet.s2::before,.sheet.s3::before{content:"";position:absolute;inset:7% 8% auto;height:3px;background:var(--ink)}
+.sheet.s2::after,.sheet.s3::after{content:"";position:absolute;left:8%;right:8%;top:12%;bottom:10%;background:repeating-linear-gradient(#EEEEF0 0 6px,transparent 6px 18px)}
+.card{position:absolute;inset:0;container-type:inline-size;display:flex;flex-direction:column;padding:4.5cqw 6cqw 3.4cqw;font-size:2.35cqw;line-height:1.35;color:var(--ink)}
+.c-head{display:flex;justify-content:space-between;align-items:center;border-bottom:.55cqw solid var(--ink);padding-bottom:2cqw}
+.c-logo{font-weight:800;font-size:3.6cqw;letter-spacing:-.03em}
+.c-logo span{color:var(--red)}
+.c-ht{text-align:right;line-height:1.25}
+.c-ht b{display:block;font-size:1.9cqw;letter-spacing:.16em;color:var(--red)}
+.c-ht span{font-size:1.75cqw;color:var(--mute)}
+.c-kind{display:flex;align-items:center;gap:1.4cqw;margin-top:4cqw;font-size:1.9cqw;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.c-kind::before{content:"";width:1.5cqw;height:1.5cqw;background:var(--red)}
+.c-name{font-size:5.6cqw;font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:1.4cqw 0 1.2cqw;overflow-wrap:anywhere;min-height:5.7cqw}
+.c-name.empty{color:#BDBCBC}
+.c-meta{font-size:2cqw;font-weight:600;color:var(--ink-2)}
+.c-meta i{font-style:normal;color:var(--red);margin:0 1.2cqw}
+.c-kpi{display:grid;grid-template-columns:repeat(3,1fr);border:.35cqw solid var(--ink);margin:3.4cqw 0 0}
+.c-kpi div{padding:1.6cqw 1.9cqw;border-right:1px solid #D7D3D3;border-bottom:1px solid #D7D3D3}
+.c-kpi div:nth-child(3n){border-right:0}
+.c-kpi div:nth-child(n+4){border-bottom:0}
+.c-kpi span{display:block;font-size:1.5cqw;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.c-kpi b{display:block;font-size:3.9cqw;font-weight:800;letter-spacing:-.025em;font-variant-numeric:tabular-nums;line-height:1.15}
+.c-h{font-size:1.8cqw;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:3.4cqw 0 1.6cqw;padding-top:1.4cqw;border-top:.25cqw solid var(--ink)}
+.c-2{display:grid;grid-template-columns:1fr 1fr;gap:0 4.5cqw}
+.c-ind{list-style:none;margin:0;padding:0}
+.c-ind li{display:flex;align-items:center;gap:1.6cqw;padding:.95cqw 0;border-bottom:1px solid #EAE9E9;font-size:2.1cqw}
+.c-ind i{flex:none;width:1.6cqw;height:1.6cqw;border-radius:50%;border:.3cqw solid #A9A6A6;transition:background .3s,border-color .3s}
+.c-ind li.on i{background:var(--red);border-color:var(--red)}
+.c-bars{display:flex;flex-direction:column;gap:1.25cqw}
+.c-bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 7cqw;gap:1.6cqw;align-items:center;font-size:1.9cqw}
+.c-bar span{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-bar em{display:block;height:1.7cqw;background:#EAE9E9}
+.c-bar em i{display:block;height:100%;background:var(--ink);width:var(--w);transform-origin:left;transition:width .6s cubic-bezier(.22,1,.36,1)}
+.c-bar:first-child em i{background:var(--red)}
+.c-bar b{text-align:right;font-variant-numeric:tabular-nums}
+.c-years{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2cqw;align-items:end;height:12cqw;border-bottom:.3cqw solid var(--ink)}
+.c-years div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;align-items:center;font-size:1.6cqw;color:var(--mute)}
+.c-years i{display:block;width:100%;background:var(--ink);height:var(--h);transition:height .6s cubic-bezier(.22,1,.36,1)}
+.c-years div:last-child i{background:var(--red)}
+.c-years small{position:relative;top:2.6cqw;font-size:1.55cqw}
+.c-tbl{width:100%;border-collapse:collapse;font-size:1.95cqw}.c-tbl th{text-align:left;font-size:1.45cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700;padding:0 1cqw .8cqw 0;border-bottom:.25cqw solid var(--ink)}.c-tbl td{padding:.9cqw 1cqw .9cqw 0;border-bottom:1px solid #EAE9E9;vertical-align:top}.c-tbl td:first-child{font-weight:700}.c-tbl .r{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}.c-tbl b{color:var(--red)}
+.c-sum{margin-top:auto;background:#F8F4F4;border-left:.8cqw solid var(--red);padding:1.8cqw 2.2cqw;font-size:1.95cqw}
+.c-foot{display:flex;justify-content:space-between;font-size:1.5cqw;color:var(--mute);border-top:1px solid #D7D3D3;padding-top:1.4cqw;margin-top:2.4cqw}
+.desk-note{font-size:13px;color:var(--ink-2);margin:0;text-align:center}
+.swap{transition:opacity .22s}
+.swapping .swap{opacity:0}
+/* Uvodni trenutak: listovi se raspore iz jednog snopa, indikatori se pale redom. */
+@keyframes deal2{from{transform:none}}
+@keyframes deal3{from{transform:none;opacity:0}}
+@keyframes rise{from{transform:translateY(24px) rotate(-1.5deg);opacity:0}}
+.intro .sheet.s3{animation:deal3 .9s .25s cubic-bezier(.22,1,.36,1) both}
+.intro .sheet.s2{animation:deal2 .9s .15s cubic-bezier(.22,1,.36,1) both}
+.intro .sheet.s1{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+@media (max-width:980px){.builder .wrap{grid-template-columns:1fr;gap:36px}.desk{position:relative;top:0;order:-1;padding:24px 22px 20px}.stack{max-width:460px}}
+
+/* Šta sadrži */
+.what{background:var(--ink);color:#fff;padding:88px 0}
+.what h2{font-size:clamp(32px,4vw,52px);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:0 0 14px;max-width:16ch}
+.what .sub{color:#C9C7C7;max-width:36em;margin:0 0 44px;font-size:18px}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;list-style:none;margin:0;padding:0;counter-reset:s}
+.toc li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:18px 0;border-top:1px solid #3A3837}
+.toc li::before{content:counter(s);font-size:22px;font-weight:800;color:var(--red);line-height:1.2}
+.toc b{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.25}
+.toc span{display:block;font-size:15px;color:#BDBAB9;margin-top:4px}
+@media (max-width:760px){.toc{grid-template-columns:1fr}}
+
+/* Kako ide */
+.how{padding:88px 0}
+.how h2{font-size:clamp(30px,3.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 40px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);list-style:none;margin:0;padding:0;counter-reset:k}
+.steps li{counter-increment:k;padding:26px 26px 28px}
+.steps li+li{border-left:2px solid var(--ink)}
+.steps li::before{content:counter(k);display:flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--ink);color:#fff;font-weight:800;margin-bottom:16px}
+.steps li:last-child::before{background:var(--red)}
+.steps b{display:block;font-size:20px;letter-spacing:-.015em;margin-bottom:6px}
+.steps p{margin:0;color:var(--ink-2);font-size:16px}
+.how .more{margin:28px 0 0;font-size:16px;color:var(--ink-2)}
+.how .more a{font-weight:700;color:var(--ink);text-decoration-color:var(--red);text-underline-offset:3px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.steps li+li{border-left:0;border-top:2px solid var(--ink)}}
+
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer nav{display:flex;gap:18px;margin-left:auto}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<link rel="canonical" href="https://www.tendering.me/kartica/">
+<meta property="og:title" content="Naručite karticu ponuđača ili naručioca | Tendering.me">
+<meta property="og:description" content="Sve što javne nabavke govore o jednoj firmi ili jednom naručiocu, na nekoliko strana PDF-a. Ugovori, partneri, konkurenti, indikatori rizika i žalbe.">
+<meta property="og:url" content="https://www.tendering.me/kartica/">
+<meta property="og:image" content="https://www.tendering.me/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Tendering<span>.me</span></a>
+    <nav class="nav" aria-label="Glavni meni">
+      <a href="/#forenzika">Forenzika</a>
+      <a href="/za-narucioce/">Za naručioce</a>
+      <a href="/primjeri/">Primjeri iz prakse</a>
+      <a href="/vodic/">Vodiči</a>
+      <a href="/kartica/" aria-current="page">Kartica</a>
+    </nav>
+    <a class="btn-s" href="#narudzba">Naručite karticu</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Kartica ponuđača <br>i naručioca</h1>
+      <div class="hero-row">
+        <p class="lede">Sve što javne nabavke govore o jednoj firmi ili jednom naručiocu, na nekoliko strana PDF-a: ugovori, partneri, konkurenti, indikatori rizika i žalbe.</p>
+        <div class="facts">
+          <div><b>42.880</b><span>ugovora sa CEJN-a od 2021.</span></div>
+          <div><b>5.169</b><span>rješenja Komisije</span></div>
+          <div><b>24 h</b><span>do PDF-a u sandučetu</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="builder" id="narudzba">
+    <div class="wrap">
+      <form class="form" id="order" novalidate>
+        <h2>Naručite karticu</h2>
+        <p class="help">Popunite formu i gledajte kako se vaša kartica slaže sa desne strane.</p>
+
+        <div class="toggle" role="radiogroup" aria-label="Vrsta kartice">
+          <span class="knob" aria-hidden="true"></span>
+          <input type="radio" name="tip" id="t-pon" value="ponuđač" checked>
+          <label for="t-pon"><b>Ponuđač</b><span>Firma koja učestvuje na tenderima</span></label>
+          <input type="radio" name="tip" id="t-nar" value="naručilac">
+          <label for="t-nar"><b>Naručilac</b><span>Organ koji raspisuje tendere</span></label>
+        </div>
+
+        <fieldset>
+          <legend>O kome pravimo karticu</legend>
+          <div class="f w" id="f-naziv">
+            <label for="naziv" id="naziv-lab">Naziv firme</label>
+            <input id="naziv" name="naziv" autocomplete="off" maxlength="90" required placeholder="npr. Primjer d.o.o. Podgorica">
+            <span class="err">Upišite naziv da znamo čiju karticu pravimo.</span>
+          </div>
+          <div class="f">
+            <label for="pib">PIB <small>(ako ga znate)</small></label>
+            <input id="pib" name="pib" inputmode="numeric" maxlength="13" placeholder="8 cifara">
+          </div>
+          <div class="f">
+            <label for="period">Period</label>
+            <select id="period" name="period">
+              <option value="2021–2026">Od 2021. do danas</option>
+              <option value="2024–2026">Posljednje tri godine</option>
+              <option value="2026">Samo 2026.</option>
+            </select>
+          </div>
+          <div class="f w">
+            <label for="svrha">Za šta vam treba <small>(opciono)</small></label>
+            <select id="svrha" name="svrha">
+              <option value="">Izaberite</option>
+              <option>Procjena konkurenta prije tendera</option>
+              <option>Provjera partnera za konzorcijum</option>
+              <option>Praćenje naručioca čije tendere pratimo</option>
+              <option>Due diligence</option>
+              <option>Novinarsko istraživanje</option>
+              <option>Nešto drugo</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Gdje šaljemo karticu</legend>
+          <div class="f" id="f-ime">
+            <label for="ime">Ime i prezime</label>
+            <input id="ime" name="ime" autocomplete="name" required>
+            <span class="err">Upišite ime i prezime.</span>
+          </div>
+          <div class="f">
+            <label for="firma">Vaša firma <small>(opciono)</small></label>
+            <input id="firma" name="firma" autocomplete="organization">
+          </div>
+          <div class="f" id="f-mail">
+            <label for="mail">E-pošta</label>
+            <input id="mail" name="mail" type="email" autocomplete="email" required>
+            <span class="err">Upišite ispravnu adresu e-pošte.</span>
+          </div>
+          <div class="f">
+            <label for="tel">Telefon <small>(opciono)</small></label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel">
+          </div>
+          <div class="f w">
+            <label for="nap">Napomena <small>(opciono)</small></label>
+            <textarea id="nap" name="nap" placeholder="Npr. posebno nas zanimaju ugovori u oblasti medicinske opreme."></textarea>
+          </div>
+        </fieldset>
+
+        <div class="submit">
+          <button class="btn" type="submit">Pošaljite narudžbu
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p>Otvara se vaš program za e-poštu sa popunjenom narudžbom za <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a>.</p>
+        </div>
+        <div class="done" id="done" role="status">
+          <b>Narudžba je spremna u vašem programu za e-poštu.</b>
+          Pošaljite je i kartica stiže na vašu adresu najkasnije za 24 sata. Ako se program nije otvorio, kopirajte narudžbu i pošaljite je na tendering@fidelityconsulting.me ili pozovite 067 525 774.
+          <br><button type="button" id="copy">Kopirajte narudžbu</button>
+        </div>
+      </form>
+
+      <div class="desk" aria-label="Pregled kartice koja se popunjava dok kucate">
+        <p class="desk-cap"><span><b id="cap-type">Kartica ponuđača</b>, strana 1 od 9</span><span class="tag">Ogledni primjer</span></p>
+        <div class="stack intro" id="stack">
+          <div class="sheet s3" aria-hidden="true"></div>
+          <div class="sheet s2" aria-hidden="true"></div>
+          <div class="sheet s1">
+            <div class="card" id="card">
+              <div class="c-head">
+                <div class="c-logo">Tendering<span>.me</span></div>
+                <div class="c-ht"><b>KARTICA</b><span id="c-date">decembar 2026.</span></div>
+              </div>
+              <div class="c-kind" id="c-kind">Ponuđač</div>
+              <div class="c-name empty" id="c-name">Naziv firme</div>
+              <div class="c-meta" id="c-meta"></div>
+
+              <div class="c-kpi swap" id="c-kpi"></div>
+
+              <div class="c-2 swap">
+                <section>
+                  <div class="c-h">Indikatori rizika</div>
+                  <ul class="c-ind" id="c-ind"></ul>
+                </section>
+                <section>
+                  <div class="c-h" id="c-bars-h">Najveći naručioci</div>
+                  <div class="c-bars" id="c-bars"></div>
+                  <div class="c-h">Ugovori po godinama</div>
+                  <div class="c-years" id="c-years"></div>
+                </section>
+              </div>
+
+              <div class="swap"><div class="c-h">Najveći ugovori</div>
+              <table class="c-tbl"><thead><tr><th>Predmet</th><th id="c-tbl-h">Naručilac</th><th class="r">Ponuda</th><th class="r">Vrijednost</th></tr></thead><tbody id="c-tbl"></tbody></table></div>
+              <div class="c-sum swap" id="c-sum"></div>
+              <div class="c-foot"><span>Izvor: CEJN, Komisija za zaštitu prava u postupcima javnih nabavki</span><span>1 / 9</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="desk-note">Brojevi na pregledu su izmišljeni. U vašoj kartici su stvarni podaci iz CEJN-a.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="what" id="sadrzaj">
+    <div class="wrap">
+      <h2>Šta je u kartici</h2>
+      <p class="sub">Devet poglavlja, isti redosljed za svaku karticu. Svaka tvrdnja ima broj postupka na CEJN-u, pa je možete sami provjeriti.</p>
+      <ol class="toc">
+        <li><div><b>Profil i ključni pokazatelji</b><span>Broj i vrijednost ugovora, period, predmet nabavke, udio u konzorcijumima.</span></div></li>
+        <li><div><b>Ugovori kroz vrijeme</b><span>Po godinama, predmetu (robe, usluge, radovi) i vrsti postupka.</span></div></li>
+        <li><div><b>Najveći ugovori</b><span>Za svaki: druga strana, procijenjena i ugovorena vrijednost, broj ponuda.</span></div></li>
+        <li><div><b class="sw-p">Naručioci sa kojima radi</b><b class="sw-n" hidden>Ponuđači koji dobijaju ugovore</b><span>Ko donosi najviše novca i koliko je zavisnost od jednog partnera.</span></div></li>
+        <li><div><b>Konkurencija i tržišni udio</b><span>Ko se pojavljuje na istim tenderima i koliki je čiji udio po oblasti.</span></div></li>
+        <li><div><b>Konzorcijumi i veze</b><span>S kim ulazi u zajedničke ponude i kako su ti partneri međusobno povezani.</span></div></li>
+        <li><div><b>Indikatori rizika</b><span>Jedna ponuda, cijena jednaka procjeni, stalni dobavljač istog naručioca, neuobičajeni postupci.</span></div></li>
+        <li><div><b>Žalbe Komisiji</b><span>Žalbe koje je podnio ili koje su podnesene protiv njega, i kako se odlučilo.</span></div></li>
+        <li><div><b>Zaključak i pojmovnik</b><span>Šta podaci pokazuju na jednoj strani, uz objašnjenje svakog pojma.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>Od narudžbe do PDF-a</h2>
+      <ol class="steps">
+        <li><b>Pošaljete narudžbu</b><p>Naziv firme ili naručioca je dovoljan. PIB pomaže kad više subjekata ima sličan naziv.</p></li>
+        <li><b>Potvrdimo subjekt</b><p>Ako ima nejasnoća oko naziva ili povezanih firmi, javimo se prije izrade.</p></li>
+        <li><b>Stiže kartica</b><p>PDF spreman za štampu, najkasnije 24 sata od potvrde.</p></li>
+      </ol>
+      <p class="more">Pitanja? Pišite na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a> ili pozovite <a href="tel:+38267525774">067 525 774</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tendering.me · Fidelity Consulting d.o.o. Podgorica</span>
+    <nav aria-label="Podnožje">
+      <a href="/usluge/">Usluge</a>
+      <a href="/vodic/">Vodiči</a>
+      <a href="/primjeri/">Praksa</a>
+      <a href="/en/">English</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Ilustrativni podaci za pregled — ne odnose se ni na jedan stvarni subjekt.
+  var D={
+    'ponuđač':{kind:'Ponuđač',cap:'Kartica ponuđača',lab:'Naziv firme',ph:'npr. Primjer d.o.o. Podgorica',barsH:'Najveći naručioci',
+      kpi:[['Ugovora',37,0,''],['Vrijednost',4.2,1,' mil. €'],['Naručilaca',14,0,''],['Sa jednom ponudom',41,0,'%'],['U konzorcijumu',8,0,''],['Žalbi Komisiji',3,0,'']],
+      ind:[['Pobjede sa jednom ponudom',1],['Cijena = procjena ±0,5%',1],['Stalni dobavljač istog naručioca',0],['Ugovori u pregovaračkom postupku',0],['Aneksi iznad 10% vrijednosti',1]],
+      bars:[['Opština A',38],['Ministarstvo B',24],['Javno preduzeće C',15],['Dom zdravlja D',9]],
+      years:[22,35,48,61,100,74],
+      tbl:[['Rekonstrukcija saobraćajnice','Opština A','1','612.400 €'],['Oprema za dijalizu','Ministarstvo B','2','438.900 €'],['Održavanje objekata','Javno preduzeće C','1','211.050 €'],['Medicinski potrošni materijal','Dom zdravlja D','2','164.800 €'],['Uređenje partera','Opština A','1','98.300 €']],
+      sum:'Dva od pet ugovora dobijeno je bez konkurencije. Najveći naručilac donosi 38% prometa.'},
+    'naručilac':{kind:'Naručilac',cap:'Kartica naručioca',lab:'Naziv naručioca',ph:'npr. Opština Primjer',barsH:'Najveći ponuđači',
+      kpi:[['Ugovora',212,0,''],['Vrijednost',18.6,1,' mil. €'],['Ponuđača',63,0,''],['Ponuda po tenderu',1.8,1,''],['Na procjeni ±0,5%',27,0,'%'],['Žalbi Komisiji',9,0,'']],
+      ind:[['Tenderi sa jednom ponudom',1],['Cijena = procjena ±0,5%',1],['Isti dobavljač dvije godine zaredom',1],['Usvojene žalbe Komisiji',0],['Kratki rokovi za ponude',0]],
+      bars:[['Firma A d.o.o.',31],['Firma B d.o.o.',19],['Konzorcijum C',12],['Firma D d.o.o.',7]],
+      years:[48,57,70,66,100,81],
+      tbl:[['Izgradnja vrtića','Firma A d.o.o.','1','2.140.000 €'],['Asfaltiranje lokalnih puteva','Konzorcijum C','3','986.300 €'],['Nabavka goriva','Firma B d.o.o.','1','402.700 €'],['Kamion za odvoz otpada','Firma D d.o.o.','1','236.000 €'],['Javna rasvjeta LED','Firma A d.o.o.','2','118.900 €']],
+      sum:'Svaki drugi tender imao je samo jednu ponudu. Tri ponuđača uzimaju 62% vrijednosti ugovora.'}
+  };
+  var cur='ponuđač';
+  function fmt(v,dec){return v.toLocaleString('sr-Latn-ME',{minimumFractionDigits:dec,maximumFractionDigits:dec})}
+  function count(el,to,dec,suf){
+    if(reduce){el.textContent=fmt(to,dec)+suf;return}
+    var t0=performance.now(),d=650;
+    (function step(t){var p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=fmt(to*e,dec)+suf;if(p<1)requestAnimationFrame(step)})(t0);
+  }
+  function paint(first){
+    var d=D[cur];
+    $('c-kind').textContent=d.kind;$('cap-type').textContent=d.cap;
+    $('naziv-lab').textContent=d.lab;$('naziv').placeholder=d.ph;$('c-bars-h').textContent=d.barsH;
+    $('f-naziv').querySelector('.err').textContent='Upišite naziv da znamo čiju karticu pravimo.';
+    $('c-kpi').innerHTML=d.kpi.map(function(k){return '<div><span>'+k[0]+'</span><b>0</b></div>'}).join('');
+    [].forEach.call($('c-kpi').querySelectorAll('b'),function(b,i){var k=d.kpi[i];count(b,k[1],k[2],k[3])});
+    $('c-ind').innerHTML=d.ind.map(function(x){return '<li data-on="'+x[1]+'"><i></i>'+x[0]+'</li>'}).join('');
+    [].forEach.call($('c-ind').children,function(li,i){if(li.dataset.on==='1'){if(reduce)li.classList.add('on');else setTimeout(function(){li.classList.add('on')},(first?700:200)+i*160)}});
+    $('c-bars').innerHTML=d.bars.map(function(b){return '<div class="c-bar"><span>'+b[0]+'</span><em><i style="--w:0%"></i></em><b>'+b[1]+'%</b></div>'}).join('');
+    $('c-years').innerHTML=d.years.map(function(h,i){return '<div><i style="--h:0%"></i><small>'+(2021+i)+'</small></div>'}).join('');
+    var grow=function(){
+      [].forEach.call($('c-bars').querySelectorAll('i'),function(i,n){i.style.setProperty('--w',(d.bars[n][1]/d.bars[0][1]*100)+'%')});
+      [].forEach.call($('c-years').querySelectorAll('i'),function(i,n){i.style.setProperty('--h',d.years[n]+'%')});
+    };
+    reduce?grow():requestAnimationFrame(function(){requestAnimationFrame(grow)});
+    $('c-tbl-h').textContent=cur==='ponuđač'?'Naručilac':'Ponuđač';
+    $('c-tbl').innerHTML=d.tbl.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td class="r">'+(r[2]==='1'?'<b>1</b>':r[2])+'</td><td class="r">'+r[3]+'</td></tr>'}).join('');
+    $('c-sum').textContent=d.sum;
+    syncText();
+  }
+  function syncText(){
+    var n=$('naziv').value.trim(),p=$('pib').value.trim(),per=$('period').value,el=$('c-name');
+    el.textContent=n||D[cur].lab;el.classList.toggle('empty',!n);
+    $('c-meta').innerHTML=(p?'PIB '+p.replace(/[<>&]/g,'')+'<i>/</i>':'')+'Period '+per+'<i>/</i>Izvor CEJN';
+  }
+  document.querySelectorAll('input[name=tip]').forEach(function(r){r.addEventListener('change',function(){
+    cur=r.value;var card=$('card');
+    document.querySelectorAll('.sw-p').forEach(function(e){e.hidden=cur!=='ponuđač'});
+    document.querySelectorAll('.sw-n').forEach(function(e){e.hidden=cur==='ponuđač'});
+    if(reduce){paint();return}
+    card.classList.add('swapping');setTimeout(function(){paint();card.classList.remove('swapping')},220);
+  })});
+  ['naziv','pib','period'].forEach(function(id){$(id).addEventListener('input',syncText)});
+  paint(true);
+
+  // Narudžba: provjera polja, pa mailto sa svim podacima.
+  function val(id){return $(id).value.trim()}
+  function body(){
+    return ['Molim izradu kartice.','',
+      'Vrsta kartice: '+(cur==='ponuđač'?'Kartica ponuđača':'Kartica naručioca'),
+      'Naziv: '+val('naziv'),'PIB: '+(val('pib')||'—'),'Period: '+$('period').value,'Svrha: '+(val('svrha')||'—'),'',
+      'Naručilac kartice: '+val('ime'),'Firma: '+(val('firma')||'—'),'E-pošta: '+val('mail'),'Telefon: '+(val('tel')||'—'),'',
+      'Napomena: '+(val('nap')||'—')].join('\n');
+  }
+  $('order').addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true,first=null;
+    [['f-naziv','naziv',function(v){return v.length>1}],['f-ime','ime',function(v){return v.length>1}],['f-mail','mail',function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)}]].forEach(function(c){
+      var good=c[2](val(c[1]));$(c[0]).classList.toggle('bad',!good);if(!good){ok=false;first=first||$(c[1])}
+    });
+    if(!ok){first.focus();return}
+    var subj='Narudžba kartice: '+val('naziv');
+    location.href='mailto:tendering@fidelityconsulting.me?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body());
+    $('done').classList.add('on');
+  });
+  ['naziv','ime','mail'].forEach(function(id){$(id).addEventListener('input',function(){$(id).closest('.f').classList.remove('bad')})});
+  $('copy').addEventListener('click',function(){
+    var b=this;navigator.clipboard.writeText(body()).then(function(){b.textContent='Narudžba je kopirana'},function(){b.textContent='Kopiranje nije uspjelo, označite tekst ručno'});
+  });
+})();
+</script>
+</body>
+</html>

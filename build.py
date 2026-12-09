@@ -370,5 +370,6 @@ if __name__ == "__main__":
     build_home_assets()
     urls.append(build_en_home())
     urls.append("/radionica/")  # radionica/index.html — ručno održavana stranica
+    urls.append("/kartica/")  # kartica/index.html — ručno održavana stranica
     build_sitemap(sorted(set(urls)))
     print(f"OK — {len(urls) + 1} stranica, sitemap.xml ažuriran.")
