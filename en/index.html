@@ -166,7 +166,7 @@
         <a href="#forenzika" data-i18n="navDemo" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Forensics</a>
         <a href="#postupak" data-i18n="navSteps" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">10 steps of procurement</a>
         <a href="/za-narucioce/" data-i18n="navBuyers" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">For authorities</a>
-        <a href="/kartica/" data-i18n="navCard" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Company card</a>
+        <a href="/kartica/" data-i18n="navCard" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Order a bidder/authority card</a>
         <a href="/en/pricing/" data-i18n="navPrice" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Pricing</a>
         <div style="display:flex;border:2px solid #201e1d">
           <a href="/" id="btn-me" class="lang-btn" hreflang="sr-Latn-ME" style="padding:7px 11px;font-size:12px;font-weight:700;letter-spacing:.06em">ME</a>
@@ -454,9 +454,10 @@
     <div style="max-width:1280px;margin:0 auto;padding:88px 32px 96px">
       <div class="a-reveal">
         <span data-i18n="priceKicker" style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#96040e">Pricing</span>
-        <h2 data-i18n="priceTitle" style="margin:14px 0 0;font-size:clamp(32px,4.2vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1.02">Two packages. No fine print.</h2>
+        <h2 data-i18n="priceTitle" style="margin:14px 0 0;font-size:clamp(32px,4.2vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1.02">Bidders and contracting authorities. No fine print.</h2>
       </div>
-      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border-top:2px solid #201e1d" data-g="split">
+      <h3 data-i18n="priceForBidders" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">For bidders</h3>
+      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
         <div style="padding:36px 40px 40px 0">
           <div data-i18n="planA" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Basic</div>
           <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
@@ -482,6 +483,33 @@
         </div>
       </div>
       <p data-i18n="priceFoot" style="margin:20px 0 0;font-size:13px;color:#7d7979">* Requires a final review by the client.</p>
+      <h3 data-i18n="priceForBuyers" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">For contracting authorities: tender documentation review before publication</h3>
+      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
+        <div style="padding:36px 40px 40px 0">
+          <div data-i18n="planC" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Single review</div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">199 €</span>
+            <span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ VAT</span>
+          </div>
+          <div data-i18n="planCSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">for one draft of tender documentation</div>
+          <div style="margin-top:28px"><div data-i18n="planC1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Complete two-part document: findings + corrected provisions</div><div data-i18n="planC2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Cumulative-effect test with manufacturer table</div><div data-i18n="planC3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Findings within 24 hours</div><div data-i18n="planC4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">No subscription required</div></div>
+          <a href="mailto:tendering@fidelityconsulting.me?subject=Pojedina%C4%8Dna%20analiza%20nacrta%20TD%20%E2%80%94%20199%20%E2%82%AC" data-i18n="planCCta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:28px;padding:14px 22px;font-size:15px;font-weight:700">Order a review</a>
+        </div>
+        <div style="border-left:2px solid #201e1d;padding:36px 0 40px 40px;background:#eae9e9">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span data-i18n="planD" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Subscription</span>
+            <span data-i18n="planDTag" style="background:#d40511;color:#fff;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Unlimited</span>
+          </div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">999 €</span>
+            <span data-i18n="planDPer" style="font-size:16px;font-weight:600;color:#605d5d">/mo + VAT</span>
+          </div>
+          <div data-i18n="planDSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">unlimited requests</div>
+          <div style="margin-top:28px"><div data-i18n="planD1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Everything in the single review, for every draft</div><div data-i18n="planD2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Amendments, clarifications and replies to bidders’ proposals</div><div data-i18n="planD3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Replies to appeals and defending the authority’s position</div><div data-i18n="planD4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Priority processing</div></div>
+          <a href="mailto:tendering@fidelityconsulting.me?subject=Pretplata%20za%20naru%C4%8Dioce%20%E2%80%94%20999%20%E2%82%AC/mj" data-i18n="planDCta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:28px;padding:16px 24px;font-size:15px;font-weight:700">Choose subscription</a>
+        </div>
+      </div>
+      <a data-i18n="priceBuyersLink" href="/za-narucioce/" style="display:inline-block;margin-top:20px;font-size:14px;font-weight:700">What the review for authorities covers →</a>
     </div>
   </div>
 
@@ -547,7 +575,7 @@
 
 const T = {
   me: {
-    navDemo: "Forenzika", navSteps: "10 koraka javne nabavke", navGuides: "Vodiči", navBuyers: "Za naručioce", navWorkshop: "Radionica", navCard: "Kartica", navCases: "Primjeri iz prakse", navPrice: "Cijene", navContact: "Kontakt",
+    navDemo: "Forenzika", navSteps: "10 koraka javne nabavke", navGuides: "Vodiči", navBuyers: "Za naručioce", navWorkshop: "Radionica", navCard: "Naruči karticu naručioca/ponuđača", navCases: "Primjeri iz prakse", navPrice: "Cijene", navContact: "Kontakt",
     heroKicker: "Javne nabavke · Crna Gora",
     heroTitleA: "Javne nabavke u Crnoj Gori po zakonu.", heroTitleB: "Bez diskriminacije.",
     heroLede: "Vi kažete koji korak pokrećemo. Mi isporučimo analizu i dokument — najkasnije za 24 sata.",
@@ -575,10 +603,11 @@ const T = {
     stat1: "od prijema instrukcije klijenta do gotovog dokumenta, za svaki od deset koraka.",
     stat2: "vrijednost tendera u kojima je naša analiza dovela do izmjene dokumentacije ili poništenja postupka.",
     stat3: "rješenja Komisije za zaštitu prava u bazi koju poredimo sa vašim slučajem.",
-    priceKicker: "Cijene", priceTitle: "Dva paketa. Bez sitnih slova.",
+    priceKicker: "Cijene", priceTitle: "Ponuđači i naručioci. Bez sitnih slova.",
     planA: "Osnovni", planB: "Max", planBTag: "Cijeli postupak",
     perMonth: "/mj bez PDV", planAYear: "ili 5.499 € godišnje", planBYear: "ili 16.499 € godišnje",
     planACta: "Izaberi Osnovni", planBCta: "Izaberi Max",
+    priceForBidders: "Za ponuđače", priceForBuyers: "Za naručioce: kontrola tenderske dokumentacije prije objave", planC: "Pojedinačna analiza", planCPer: "+ PDV", planCSub: "za jedan nacrt tenderske dokumentacije", planC1: "Kompletan dvodjelni dokument: nalaz + korigovane odredbe", planC2: "Test kumulativnog efekta sa tabelom proizvođača", planC3: "Nalaz u roku od 24 sata", planC4: "Bez obaveze pretplate", planCCta: "Naruči analizu", planD: "Pretplata", planDTag: "Neograničeno", planDPer: "/mj + PDV", planDSub: "neograničen broj upita", planD1: "Sve iz pojedinačne analize, za svaki nacrt", planD2: "Izmjene, pojašnjenja i odgovori na predloge ponuđača", planD3: "Priprema odgovora na žalbu i zastupanje stava naručioca", planD4: "Prioritet u obradi", planDCta: "Izaberi pretplatu", priceBuyersLink: "Šta obuhvata kontrola za naručioce →",
     priceFoot: "* Zahtijeva finalnu provjeru od strane klijenta.",
     contactTitle: "Pošaljite nam tender.",
     contactLede: "Prvu analizu radimo bez naknade. Ako otisak postoji, naći ćemo ga.",
@@ -592,7 +621,7 @@ const T = {
     dlgStep: "Korak", dlgWhen: "Kada", dlgMore: "Detaljno o ovom koraku →", dlgCta: "Pošaljite tender", dlgClose: "Zatvori"
   },
   en: {
-    navDemo: "Forensics", navSteps: "10 steps of procurement", navGuides: "Guide", navBuyers: "For authorities", navWorkshop: "Workshop", navCard: "Company card", navCases: "Case studies", navPrice: "Pricing", navContact: "Contact",
+    navDemo: "Forensics", navSteps: "10 steps of procurement", navGuides: "Guide", navBuyers: "For authorities", navWorkshop: "Workshop", navCard: "Order a bidder/authority card", navCases: "Case studies", navPrice: "Pricing", navContact: "Contact",
     heroKicker: "Public procurement · Montenegro",
     heroTitleA: "Public procurement in Montenegro, by the book.", heroTitleB: "Without discrimination.",
     heroLede: "You name the step. We deliver the analysis and the document — within 24 hours.",
@@ -620,10 +649,11 @@ const T = {
     stat1: "from the client's instruction to a finished document, for each of the ten steps.",
     stat2: "in tender value where our analysis led to amended documents or an annulled procedure.",
     stat3: "rulings of the State Commission we compare your case against.",
-    priceKicker: "Pricing", priceTitle: "Two packages. No fine print.",
+    priceKicker: "Pricing", priceTitle: "Bidders and contracting authorities. No fine print.",
     planA: "Basic", planB: "Max", planBTag: "Full process",
     perMonth: "/mo excl. VAT", planAYear: "or €5,499 per year", planBYear: "or €16,499 per year",
     planACta: "Choose Basic", planBCta: "Choose Max",
+    priceForBidders: "For bidders", priceForBuyers: "For contracting authorities: tender documentation review before publication", planC: "Single review", planCPer: "+ VAT", planCSub: "for one draft of tender documentation", planC1: "Complete two-part document: findings + corrected provisions", planC2: "Cumulative-effect test with manufacturer table", planC3: "Findings within 24 hours", planC4: "No subscription required", planCCta: "Order a review", planD: "Subscription", planDTag: "Unlimited", planDPer: "/mo + VAT", planDSub: "unlimited requests", planD1: "Everything in the single review, for every draft", planD2: "Amendments, clarifications and replies to bidders’ proposals", planD3: "Replies to appeals and defending the authority’s position", planD4: "Priority processing", planDCta: "Choose subscription", priceBuyersLink: "What the review for authorities covers →",
     priceFoot: "* Requires a final review by the client.",
     contactTitle: "Send us a tender.",
     contactLede: "The first analysis is free. If there is a fingerprint, we will find it.",

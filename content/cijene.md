@@ -2,11 +2,11 @@
 url: /cijene/
 lang: me
 type: page
-title: Cijene — Osnovni 499 €/mj, Max 1.499 €/mj
-description: Dva paketa bez sitnih slova: Osnovni 499 €/mj (5.499 €/god), Max — cijeli postupak 1.499 €/mj (16.499 €/god). Bez PDV-a. Prva analiza besplatna.
+title: Cijene za ponuđače i naručioce
+description: Ponuđači: Osnovni 499 €/mj, Max 1.499 €/mj. Naručioci: analiza nacrta 199 €, pretplata 999 €/mj. Cijene bez PDV-a.
 ---
 
-# Dva paketa. Bez sitnih slova.
+# Ponuđači i naručioci. Bez sitnih slova.
 
 Prvu analizu tenderske dokumentacije radimo bez naknade. Pretplata počinje kad odlučite da idete dalje.
 
@@ -51,9 +51,10 @@ Prvu analizu tenderske dokumentacije radimo bez naknade. Pretplata počinje kad 
 <div class="price"><b>199 €</b><span>+ PDV</span></div>
 <div class="sub">za jedan nacrt tenderske dokumentacije</div>
 <ul>
-<li>Nalaz nekonzistentnosti + predlog korigovanih odredbi</li>
+<li>Kompletan dvodjelni dokument: nalaz + korigovane odredbe</li>
 <li>Test kumulativnog efekta sa tabelom proizvođača</li>
-<li>U roku od 24 sata, bez obaveze pretplate</li>
+<li>Nalaz u roku od 24 sata</li>
+<li>Bez obaveze pretplate</li>
 </ul>
 <a class="btn btn-outline" href="mailto:tendering@fidelityconsulting.me?subject=Pojedina%C4%8Dna%20analiza%20nacrta%20TD%20%E2%80%94%20199%20%E2%82%AC">Naruči analizu</a>
 </div>
@@ -62,9 +63,10 @@ Prvu analizu tenderske dokumentacije radimo bez naknade. Pretplata počinje kad 
 <div class="price"><b>999 €</b><span>/mj + PDV</span></div>
 <div class="sub">neograničen broj upita</div>
 <ul>
-<li>Svaki nacrt, izmjena i pojašnjenje</li>
-<li>Završna provjera prije objave na ESJN</li>
-<li>Svaki dokument u roku od 24 sata</li>
+<li>Sve iz pojedinačne analize, za svaki nacrt</li>
+<li>Izmjene, pojašnjenja i odgovori na predloge ponuđača</li>
+<li>Priprema odgovora na žalbu i zastupanje stava naručioca</li>
+<li>Prioritet u obradi</li>
 </ul>
 <a class="btn btn-red" href="mailto:tendering@fidelityconsulting.me?subject=Pretplata%20za%20naru%C4%8Dioce%20%E2%80%94%20999%20%E2%82%AC/mj">Izaberi pretplatu</a>
 </div>
