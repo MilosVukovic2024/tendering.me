@@ -163,6 +163,7 @@
       <a href="#top" style="font-size:19px;font-weight:800;letter-spacing:-.03em;color:#201e1d">Tendering<span style="color:#d40511">.me</span></a>
       <button type="button" id="nav-toggle" data-menu-toggle aria-label="Meni" aria-expanded="false" aria-controls="nav" style="display:none;border:2px solid #201e1d;background:transparent;font:inherit;font-weight:700;font-size:13px;letter-spacing:.06em;padding:8px 12px;cursor:pointer">MENI</button>
       <div id="nav" class="a-menu" style="display:flex;align-items:center;gap:28px">
+        <a href="/za-ponudjace/" data-i18n="navBidders" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">For bidders</a>
         <a href="/za-narucioce/" data-i18n="navBuyers" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">For authorities</a>
         <a href="/kartica/" data-i18n="navCard" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Order a bidder/authority card</a>
         <a href="/en/pricing/" data-i18n="navPrice" class="a-navlink" style="font-size:13px;font-weight:600;letter-spacing:.02em;color:#201e1d">Pricing</a>
@@ -481,6 +482,7 @@
         </div>
       </div>
       <p data-i18n="priceFoot" style="margin:20px 0 0;font-size:13px;color:#7d7979">* Requires a final review by the client.</p>
+      <a data-i18n="priceBiddersLink" href="/za-ponudjace/" style="display:inline-block;margin-top:12px;font-size:14px;font-weight:700">What the service for bidders covers →</a>
       <h3 data-i18n="priceForBuyers" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">For contracting authorities: tender documentation review before publication</h3>
       <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
         <div style="padding:36px 40px 40px 0">
@@ -573,7 +575,7 @@
 
 const T = {
   me: {
-    navDemo: "Forenzika", navSteps: "10 koraka javne nabavke", navGuides: "Vodiči", navBuyers: "Za naručioce", navWorkshop: "Radionica", navCard: "Naruči karticu naručioca/ponuđača", navCases: "Primjeri iz prakse", navPrice: "Cijene", navContact: "Kontakt",
+    navDemo: "Forenzika", navSteps: "10 koraka javne nabavke", navGuides: "Vodiči", navBidders: "Za ponuđače", navBuyers: "Za naručioce", navWorkshop: "Radionica", navCard: "Naruči karticu naručioca/ponuđača", navCases: "Primjeri iz prakse", navPrice: "Cijene", navContact: "Kontakt",
     heroKicker: "Javne nabavke · Crna Gora",
     heroTitleA: "Javne nabavke u Crnoj Gori po zakonu.", heroTitleB: "Bez diskriminacije.",
     heroLede: "Vi kažete koji korak pokrećemo. Mi isporučimo analizu i dokument — najkasnije za 24 sata.",
@@ -605,7 +607,7 @@ const T = {
     planA: "Osnovni", planB: "Max", planBTag: "Cijeli postupak",
     perMonth: "/mj bez PDV", planAYear: "ili 5.499 € godišnje", planBYear: "ili 16.499 € godišnje",
     planACta: "Izaberi Osnovni", planBCta: "Izaberi Max",
-    priceForBidders: "Za ponuđače", priceForBuyers: "Za naručioce: kontrola tenderske dokumentacije prije objave", planC: "Pojedinačna analiza", planCPer: "+ PDV", planCSub: "za jedan nacrt tenderske dokumentacije", planC1: "Kompletan dvodjelni dokument: nalaz + korigovane odredbe", planC2: "Test kumulativnog efekta sa tabelom proizvođača", planC3: "Nalaz u roku od 24 sata", planC4: "Bez obaveze pretplate", planCCta: "Naruči analizu", planD: "Pretplata", planDTag: "Neograničeno", planDPer: "/mj + PDV", planDSub: "neograničen broj upita", planD1: "Sve iz pojedinačne analize, za svaki nacrt", planD2: "Izmjene, pojašnjenja i odgovori na predloge ponuđača", planD3: "Priprema odgovora na žalbu i zastupanje stava naručioca", planD4: "Prioritet u obradi", planDCta: "Izaberi pretplatu", priceBuyersLink: "Šta obuhvata kontrola za naručioce →",
+    priceForBidders: "Za ponuđače", priceForBuyers: "Za naručioce: kontrola tenderske dokumentacije prije objave", planC: "Pojedinačna analiza", planCPer: "+ PDV", planCSub: "za jedan nacrt tenderske dokumentacije", planC1: "Kompletan dvodjelni dokument: nalaz + korigovane odredbe", planC2: "Test kumulativnog efekta sa tabelom proizvođača", planC3: "Nalaz u roku od 24 sata", planC4: "Bez obaveze pretplate", planCCta: "Naruči analizu", planD: "Pretplata", planDTag: "Neograničeno", planDPer: "/mj + PDV", planDSub: "neograničen broj upita", planD1: "Sve iz pojedinačne analize, za svaki nacrt", planD2: "Izmjene, pojašnjenja i odgovori na predloge ponuđača", planD3: "Priprema odgovora na žalbu i zastupanje stava naručioca", planD4: "Prioritet u obradi", planDCta: "Izaberi pretplatu", priceBuyersLink: "Šta obuhvata kontrola za naručioce →", priceBiddersLink: "Šta obuhvata usluga za ponuđače →",
     priceFoot: "* Zahtijeva finalnu provjeru od strane klijenta.",
     contactTitle: "Pošaljite nam tender.",
     contactLede: "Prvu analizu radimo bez naknade. Ako otisak postoji, naći ćemo ga.",
@@ -619,7 +621,7 @@ const T = {
     dlgStep: "Korak", dlgWhen: "Kada", dlgMore: "Detaljno o ovom koraku →", dlgCta: "Pošaljite tender", dlgClose: "Zatvori"
   },
   en: {
-    navDemo: "Forensics", navSteps: "10 steps of procurement", navGuides: "Guide", navBuyers: "For authorities", navWorkshop: "Workshop", navCard: "Order a bidder/authority card", navCases: "Case studies", navPrice: "Pricing", navContact: "Contact",
+    navDemo: "Forensics", navSteps: "10 steps of procurement", navGuides: "Guide", navBidders: "For bidders", navBuyers: "For authorities", navWorkshop: "Workshop", navCard: "Order a bidder/authority card", navCases: "Case studies", navPrice: "Pricing", navContact: "Contact",
     heroKicker: "Public procurement · Montenegro",
     heroTitleA: "Public procurement in Montenegro, by the book.", heroTitleB: "Without discrimination.",
     heroLede: "You name the step. We deliver the analysis and the document — within 24 hours.",
@@ -651,7 +653,7 @@ const T = {
     planA: "Basic", planB: "Max", planBTag: "Full process",
     perMonth: "/mo excl. VAT", planAYear: "or €5,499 per year", planBYear: "or €16,499 per year",
     planACta: "Choose Basic", planBCta: "Choose Max",
-    priceForBidders: "For bidders", priceForBuyers: "For contracting authorities: tender documentation review before publication", planC: "Single review", planCPer: "+ VAT", planCSub: "for one draft of tender documentation", planC1: "Complete two-part document: findings + corrected provisions", planC2: "Cumulative-effect test with manufacturer table", planC3: "Findings within 24 hours", planC4: "No subscription required", planCCta: "Order a review", planD: "Subscription", planDTag: "Unlimited", planDPer: "/mo + VAT", planDSub: "unlimited requests", planD1: "Everything in the single review, for every draft", planD2: "Amendments, clarifications and replies to bidders’ proposals", planD3: "Replies to appeals and defending the authority’s position", planD4: "Priority processing", planDCta: "Choose subscription", priceBuyersLink: "What the review for authorities covers →",
+    priceForBidders: "For bidders", priceForBuyers: "For contracting authorities: tender documentation review before publication", planC: "Single review", planCPer: "+ VAT", planCSub: "for one draft of tender documentation", planC1: "Complete two-part document: findings + corrected provisions", planC2: "Cumulative-effect test with manufacturer table", planC3: "Findings within 24 hours", planC4: "No subscription required", planCCta: "Order a review", planD: "Subscription", planDTag: "Unlimited", planDPer: "/mo + VAT", planDSub: "unlimited requests", planD1: "Everything in the single review, for every draft", planD2: "Amendments, clarifications and replies to bidders’ proposals", planD3: "Replies to appeals and defending the authority’s position", planD4: "Priority processing", planDCta: "Choose subscription", priceBuyersLink: "What the review for authorities covers →", priceBiddersLink: "What the service for bidders covers →",
     priceFoot: "* Requires a final review by the client.",
     contactTitle: "Send us a tender.",
     contactLede: "The first analysis is free. If there is a fingerprint, we will find it.",

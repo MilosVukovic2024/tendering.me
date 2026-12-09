@@ -21,6 +21,14 @@ Cilj nije razvodniti specifikaciju. Cilj je da dokumentacija preživi zahtjeve z
 
 [Pošaljite nacrt dokumentacije — nalaz za 24 sata]
 
+## U kojoj god da ste fazi
+
+**Nacrt, još nije objavljen.** Komisija priprema dokumentaciju i želi provjeru prije objave. Dobijate nalaz i korigovan tekst dokumentacije, spreman za usvajanje.
+
+**Dokumentacija je već objavljena.** Nije kasno: ispravka se sprovodi kao izmjena i dopuna po čl. 94. Dobijate akt o izmjeni i dopuni sa tekstom za unos na ESJN i računamo do kada izmjenu možete objaviti bez produženja roka za ponude (najkasnije 15 dana prije roka).
+
+**Stigao je predlog ili pitanje ponuđača.** Ponuđač predlog za izmjenu podnosi u roku od 8 dana od objave, a vi odgovarate kroz ESJN u roku od 3 dana. Ocjenjujemo da li je predlog osnovan i pripremamo odgovor ili izmjenu. Pojašnjenjem se dokumentacija ne smije mijenjati (čl. 95 st. 3): kad odgovor mijenja sadržaj, pripremamo izmjenu.
+
 ## Šta provjeravamo
 
 **Zakonitost — usklađenost sa ZJN**
@@ -38,7 +46,9 @@ Različite količine u specifikaciji i predmjeru, drugačiji rokovi isporuke u u
 
 ## Šta dobijate
 
-Dokument u dva dijela, za internu upotrebu komisije za sprovođenje postupka:
+**Ocjenu u jednoj rečenici:** da li je dokumentacija spremna za objavu i gdje bi je ponuđač prvo napao. Zelena znači spremno, žuta da su potrebne ispravke, crvena ozbiljne nedostatke.
+
+Zatim dokument u dva dijela, za internu upotrebu komisije za sprovođenje postupka:
 
 **Dio I — Nalaz nekonzistentnosti.** Zbirna tabela (odredba → nalaz → pravni osnov → rizik → preporuka), detaljni nalazi po opadajućem riziku, test kumulativnog efekta sa tabelom proizvođača — i, jednako važno, **lista odredbi koje su provjerene i odbranjive**, da komisija zna šta ne mora mijenjati.
 
@@ -50,6 +60,14 @@ Svaki nalaz nosi ocjenu rizika:
 
 **Dio II — Predlog korigovanih odredbi.** Za svaku spornu odredbu konkretan tekst: *Umjesto* → *Predlaže se* → *Obrazloženje* (član ZJN). Robne marke prevedene u funkcionalne zahtjeve; gdje marka mora ostati — „ili ekvivalentno" sa mjerljivim kriterijumima; data sheet preciznost zamijenjena rasponima koje ispunjava više proizvođača; nejasni kriterijumi pretvoreni u formulu sa 100 bodova. Na kraju kontrolna lista prije objave.
 
+Uz to dobijate:
+
+- **Poređenje cijene.** Procijenjena vrijednost naspram ranijih nabavki istog naručioca i, u posebnom segmentu, naspram sličnih tendera drugih naručilaca: jedinične cijene i način na koji su ti tenderi postavljeni. Ako za neki segment nema podataka, nalaz to kaže i navodi šta treba pribaviti.
+- **Izmijenjenu dokumentaciju.** Kod nacrta korigovan tekst; kod objavljene dokumentacije akt o izmjeni i dopuni po čl. 94, sa tabelom „Tekst za unos na ESJN".
+- **PDF za ESJN.** Prečišćen prilog tenderske dokumentacije (tačke 3–16), istim redom i sa istim naslovima kao vaš original, sa unesenim ispravkama, spreman za postavljanje na ESJN.
+
+Vrijednosti koje zna samo komisija (količine, iznosi, datumi) ostavljamo u uglastim zagradama, a na kraju je lista odluka koje komisija donosi prije usvajanja.
+
 ## Zašto prije objave
 
 Izmjena dokumentacije kasnije od 15 dana prije roka za ponude povlači obavezno produženje roka (čl. 94 st. 2). Poništena dokumentacija znači novi postupak i mjesece kašnjenja. Objektivno opravdanje za svaki strog zahtjev mora postojati u spisima **prije** objave — naknadno konstruisano obrazloženje Komisija prepoznaje. Jeftinije je ispraviti sada.
@@ -58,10 +76,10 @@ Izmjena dokumentacije kasnije od 15 dana prije roka za ponude povlači obavezno 
 
 <div class="a-steps" markdown="1">
 
-1. Pošaljete nacrt: specifikaciju, uslove sposobnosti, kriterijume, nacrt ugovora, obrasce.
+1. Pošaljete oba dijela dokumentacije: Pregled postupka sa ESJN (specifikacija, uslovi, kriterijum) i prilog sa tačkama 3–16, uz procijenjenu vrijednost i datume. Ako imate, dodajte odluke i ugovore iz ranijih sličnih nabavki, svojih i tuđih, za poređenje cijene.
 2. Prvo gradimo domensku sliku predmeta: standardi, broj ozbiljnih proizvođača, uobičajeni rasponi parametara — da strog ali standardan zahtjev ne proglasimo spornim, ni da propustimo diskriminaciju koja „izgleda tehnički".
 3. Nalaz i predlog korigovanih odredbi u roku od 24 sata.
-4. Kad korigujete dokumentaciju, šaljete finalnu verziju — završna provjera prije objave na ESJN.
+4. Kad korigujete dokumentaciju, šaljete finalnu verziju — završna provjera prije objave na ESJN, da ispravke ne otvore nove protivrječnosti.
 
 </div>
 
@@ -89,8 +107,8 @@ Ton dokumenta je kolegijalan i praktičan: pišemo za komisiju, ne protiv nje. B
 <ul>
 <li>Sve iz pojedinačne analize, za svaki nacrt</li>
 <li>Izmjene, pojašnjenja i odgovori na predloge ponuđača</li>
-<li>Završna provjera prije objave na ESJN</li>
-<li>Svaki dokument u roku od 24 sata</li>
+<li>Priprema odgovora na žalbu i zastupanje stava naručioca</li>
+<li>Prioritet u obradi</li>
 </ul>
 <a class="btn btn-red" href="mailto:tendering@fidelityconsulting.me?subject=Pretplata%20za%20naru%C4%8Dioce%20%E2%80%94%20999%20%E2%82%AC/mj">Izaberi pretplatu</a>
 </div>
@@ -102,6 +120,6 @@ Ton dokumenta je kolegijalan i praktičan: pišemo za komisiju, ne protiv nje. B
 
 **Šta ako na tržištu stvarno postoje samo dva proizvođača?** Specifikacija zbog toga nije nezakonita, ali to stanje tržišta mora biti dokumentovano ispitivanjem tržišta (čl. 85) i konstatovano u spisima prije objave.
 
-**Radite li i sa ponuđačima?** Da — to je druga strana istog posla. Ali nikad na istom postupku za obje strane.
+**Radite li i sa ponuđačima?** Da — to je druga strana istog posla. Ali nikad na istom postupku za obje strane. [Za ponuđače](/za-ponudjace/)
 
 <a class="btn btn-red" href="mailto:tendering@fidelityconsulting.me?subject=Kontrola%20nacrta%20tenderske%20dokumentacije">Pošaljite nacrt dokumentacije</a>
