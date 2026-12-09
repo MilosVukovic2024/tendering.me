@@ -222,9 +222,9 @@ def render(meta, body_md, extra_schema=None):
         "BREADCRUMB": bc_html, "BODY": body_html,
         "CTA_TITLE": cta[0], "CTA_SUB": cta[1],
         "NAV_HOME": "/en/" if lang == "en" else "/",
-        "NAV": (('<a class="a-navlink" href="/en/services/tender-appeal-montenegro/">Appeals</a><a class="a-navlink" href="/en/guide/montenegro-public-procurement-law/">Guide</a><a class="a-navlink" href="/en/pricing/">Pricing</a><a class="a-navlink" href="/">ME</a>')
+        "NAV": (('<a class="a-navlink" href="/en/services/tender-appeal-montenegro/">Appeals</a><a class="a-navlink" href="/en/pricing/">Pricing</a><a class="a-navlink" href="/">ME</a>')
                 if lang == "en" else
-                '<a class="a-navlink" href="/#postupak">10 koraka javne nabavke</a><a class="a-navlink" href="/za-narucioce/">Za naručioce</a><a class="a-navlink" href="/radionica/">Radionica</a><a class="a-navlink" href="/primjeri/">Primjeri iz prakse</a><a class="a-navlink" href="/vodic/">Vodiči</a><a class="a-navlink" href="/cijene/">Cijene</a><a class="a-navlink" href="/en/">EN</a>'),
+                '<a class="a-navlink" href="/#postupak">10 koraka javne nabavke</a><a class="a-navlink" href="/za-narucioce/">Za naručioce</a><a class="a-navlink" href="/cijene/">Cijene</a><a class="a-navlink" href="/en/">EN</a>'),
         "YEAR": str(datetime.date.today().year),
     }.items():
         out = out.replace("{{" + k + "}}", v)
@@ -312,7 +312,7 @@ def prerender_en(out):
     head, sep, script = out.rpartition("<script>")
     head = re.sub(r'(<(\w+)\b[^>]*\bdata-i18n="(\w+)"[^>]*>)([^<]*)(</\2>)', i18n, head)
     # Linkovi koje renderText mijenja na EN
-    links = {"navGuides": "/en/guide/montenegro-public-procurement-law/", "navPrice": "/en/pricing/",
+    links = {"navPrice": "/en/pricing/",
              "faq1l": "/en/services/tender-appeal-montenegro/", "faq2l": "/en/services/tender-appeal-montenegro/",
              "faq3l": "/en/guide/montenegro-public-procurement-law/"}
     for key, href in links.items():
