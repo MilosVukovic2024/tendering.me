@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Naručite karticu ponuđača ili naručioca | Tendering.me</title>
-<meta name="description" content="Kartica ponuđača ili naručioca: ugovori sa CEJN-a, partneri, konkurenti, indikatori rizika i žalbe Komisiji, u PDF-u za 24 sata.">
+<meta name="description" content="Kartica ponuđača ili naručioca: ugovori sa CEJN-a, partneri, konkurenti, indikatori rizika i žalbe Komisiji. PDF šaljemo odmah. Promotivna cijena 99 € + PDV.">
 <style>
 /* Archivo (varijabilni, wght 100–900), sa sajta umjesto Google Fonts — isti fajlovi, bez render-blocking zahtjeva.
    Licenca: SIL OFL 1.1, assets/fonts/OFL.txt. build.py umeće ovaj fajl inline u <head>. */
@@ -88,6 +88,8 @@ a{color:inherit}
 .facts div+div{border-left:1px solid var(--line)}
 .facts b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
 .facts span{font-size:13px;color:var(--ink-2)}
+.facts .price{background:var(--red);color:#fff}
+.facts .price span{color:#FFE3E5}
 @media (max-width:900px){.hero-row{grid-template-columns:1fr}.facts{align-self:start}}
 @media (max-width:520px){.facts{flex-direction:column}.facts div+div{border-left:0;border-top:1px solid var(--line)}}
 
@@ -125,7 +127,10 @@ legend{font-size:15px;font-weight:700;padding:0;margin:0 0 12px;grid-column:1/-1
 .btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:17px;border:0;cursor:pointer;text-decoration:none;padding:16px 28px;border-radius:999px;background:var(--red);color:#fff;transition:transform .15s,background .15s}
 .btn:hover{background:#B0040E;transform:translateY(-1px)}
 .btn svg{width:18px;height:18px}
-.submit p{margin:0;font-size:14px;color:var(--ink-2);max-width:26em}
+.cost{font-size:15px;color:var(--ink-2);line-height:1.2}
+.cost b{font-size:26px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.cost span{display:block;font-size:13px;color:var(--red);font-weight:700;margin-top:3px}
+.submit p{flex-basis:100%;margin:0;font-size:14px;color:var(--ink-2);max-width:26em}
 .done{display:none;margin-top:22px;border-left:4px solid var(--red);background:var(--red-soft);padding:14px 18px;font-size:15px}
 .done.on{display:block}
 .done b{display:block;font-size:16px}
@@ -258,7 +263,8 @@ footer a:hover{color:var(--ink)}
         <div class="facts">
           <div><b>42.880</b><span>ugovora sa CEJN-a od 2021.</span></div>
           <div><b>5.169</b><span>rješenja Komisije</span></div>
-          <div><b>24 h</b><span>do PDF-a u sandučetu</span></div>
+          <div><b>Odmah</b><span>šaljemo PDF na vašu e-poštu</span></div>
+          <div class="price"><b>99 €</b><span>+ PDV, promotivna cijena</span></div>
         </div>
       </div>
     </div>
@@ -340,11 +346,12 @@ footer a:hover{color:var(--ink)}
         <div class="submit">
           <button class="btn" type="submit">Pošaljite narudžbu
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="cost"><b>99 €</b> + PDV<span>Promotivna cijena</span></div>
           <p>Otvara se vaš program za e-poštu sa popunjenom narudžbom za <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a>.</p>
         </div>
         <div class="done" id="done" role="status">
           <b>Narudžba je spremna u vašem programu za e-poštu.</b>
-          Pošaljite je i kartica stiže na vašu adresu najkasnije za 24 sata. Ako se program nije otvorio, kopirajte narudžbu i pošaljite je na tendering@fidelityconsulting.me ili pozovite 067 525 774.
+          Pošaljite je i karticu vam šaljemo odmah. Ako se program nije otvorio, kopirajte narudžbu i pošaljite je na tendering@fidelityconsulting.me ili pozovite 067 525 774.
           <br><button type="button" id="copy">Kopirajte narudžbu</button>
         </div>
       </form>
@@ -414,8 +421,8 @@ footer a:hover{color:var(--ink)}
       <h2>Od narudžbe do PDF-a</h2>
       <ol class="steps">
         <li><b>Pošaljete narudžbu</b><p>Naziv firme ili naručioca je dovoljan. PIB pomaže kad više subjekata ima sličan naziv.</p></li>
-        <li><b>Potvrdimo subjekt</b><p>Ako ima nejasnoća oko naziva ili povezanih firmi, javimo se prije izrade.</p></li>
-        <li><b>Stiže kartica</b><p>PDF spreman za štampu, najkasnije 24 sata od potvrde.</p></li>
+        <li><b>Provjerimo subjekt</b><p>Ako više subjekata ima sličan naziv, odmah vas pitamo koji ste mislili.</p></li>
+        <li><b>Šaljemo karticu odmah</b><p>PDF spreman za štampu stiže na vašu e-poštu.</p></li>
       </ol>
       <p class="more">Pitanja? Pišite na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a> ili pozovite <a href="tel:+38267525774">067 525 774</a>.</p>
     </div>
@@ -505,7 +512,7 @@ footer a:hover{color:var(--ink)}
       'Vrsta kartice: '+(cur==='ponuđač'?'Kartica ponuđača':'Kartica naručioca'),
       'Naziv: '+val('naziv'),'PIB: '+(val('pib')||'—'),'Period: '+$('period').value,'Svrha: '+(val('svrha')||'—'),'',
       'Naručilac kartice: '+val('ime'),'Firma: '+(val('firma')||'—'),'E-pošta: '+val('mail'),'Telefon: '+(val('tel')||'—'),'',
-      'Napomena: '+(val('nap')||'—')].join('\n');
+      'Napomena: '+(val('nap')||'—'),'','Cijena: 99 € + PDV (promotivna)'].join('\n');
   }
   $('order').addEventListener('submit',function(e){
     e.preventDefault();
