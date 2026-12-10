@@ -231,6 +231,8 @@ footer nav{display:flex;gap:18px;margin-left:auto}
 footer a{text-decoration:none}
 footer a:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn[disabled]{opacity:.6;cursor:wait}
 </style>
 <link rel="canonical" href="https://www.tendering.me/kartica/">
 <meta property="og:title" content="Naručite karticu ponuđača ili naručioca | Tendering.me">
@@ -342,16 +344,25 @@ footer a:hover{color:var(--ink)}
           </div>
         </fieldset>
 
+        <div class="hp" aria-hidden="true">
+          <label for="website">Ostavite prazno</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
         <div class="submit">
           <button class="btn" type="submit">Pošaljite narudžbu
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="cost"><b>99 €</b> + PDV<span>Promotivna cijena</span></div>
-          <p>Otvara se vaš program za e-poštu sa popunjenom narudžbom za <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a>.</p>
+          <p>Narudžba stiže direktno na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a>, bez otvaranja programa za e-poštu. Podatke koristimo samo za izradu i slanje kartice i za račun.</p>
         </div>
         <div class="done" id="done" role="status">
           <b>Narudžba je spremna u vašem programu za e-poštu.</b>
           Pošaljite je i karticu vam šaljemo odmah. Ako se program nije otvorio, kopirajte narudžbu i pošaljite je na tendering@fidelityconsulting.me ili pozovite 067 525 774.
           <br><button type="button" id="copy">Kopirajte narudžbu</button>
+        </div>
+        <div class="done" id="primljeno" role="status">
+          <b>Narudžba je primljena.</b> Karticu šaljemo na <span id="primljeno-mail"></span>.
+          Za pitanja pišite na tendering@fidelityconsulting.me ili pozovite 067 525 774.
         </div>
       </form>
 
@@ -504,7 +515,7 @@ footer a:hover{color:var(--ink)}
   ['naziv','pib','period'].forEach(function(id){$(id).addEventListener('input',syncText)});
   paint(true);
 
-  // Narudžba: provjera polja, pa mailto sa svim podacima.
+  // Narudžba: tekst narudžbe (za mailto rezervu i dugme „Kopirajte narudžbu").
   function val(id){return $(id).value.trim()}
   function body(){
     return ['Molim izradu kartice.','',
@@ -513,16 +524,72 @@ footer a:hover{color:var(--ink)}
       'Naručilac kartice: '+val('ime'),'Firma: '+(val('firma')||'—'),'E-pošta: '+val('mail'),'Telefon: '+(val('tel')||'—'),'',
       'Napomena: '+(val('nap')||'—'),'','Cijena: 99 € + PDV (promotivna)'].join('\n');
   }
-  $('order').addEventListener('submit',function(e){
-    e.preventDefault();
-    var ok=true,first=null;
-    [['f-naziv','naziv',function(v){return v.length>1}],['f-ime','ime',function(v){return v.length>1}],['f-mail','mail',function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)}]].forEach(function(c){
-      var good=c[2](val(c[1]));$(c[0]).classList.toggle('bad',!good);if(!good){ok=false;first=first||$(c[1])}
-    });
-    if(!ok){first.focus();return}
-    var subj='Narudžba kartice: '+val('naziv');
-    location.href='mailto:tendering@fidelityconsulting.me?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body());
+  // Narudžba ide u Google tabelu preko Google skripte; mailto ostaje samo kao rezerva.
+  // Adresa web aplikacije iz Google skripte „Kartica narudžbe - prijem" (Deploy → Web app → URL).
+  var NARUDZBA_URL = 'https://script.google.com/macros/s/AKfycby2pTxC3tlTWAMgfy_5Pc7OllTivhEEXVHt5V3YI7ELA6_eXjOxQnQZPzAfqTzkuNiS/exec';
+
+  // Izvor posjete (UTM) se pamti za ovu posjetu, da bi se narudžba mogla pripisati kanalu.
+  var IZVOR = (function () {
+    var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+    var q = new URLSearchParams(location.search), o = {}, has = false;
+    keys.forEach(function (k) { var v = q.get(k); if (v) { o[k] = v; has = true; } });
+    try {
+      if (has) sessionStorage.setItem('kartica_izvor', JSON.stringify(o));
+      else o = JSON.parse(sessionStorage.getItem('kartica_izvor') || '{}');
+    } catch (e) {}
+    return o;
+  })();
+
+  function podaci() {
+    return {
+      tip: cur, naziv: val('naziv'), pib: val('pib'), period: $('period').value, svrha: val('svrha'),
+      ime: val('ime'), firma: val('firma'), mail: val('mail'), tel: val('tel'), nap: val('nap'),
+      website: $('website').value, izvor: IZVOR, referrer: document.referrer
+    };
+  }
+
+  // Dosadašnje ponašanje, samo ako slanje preko sajta ne uspije.
+  function mailtoRezerva() {
+    var subj = 'Narudžba kartice: ' + val('naziv');
+    location.href = 'mailto:tendering@fidelityconsulting.me?subject=' + encodeURIComponent(subj) +
+      '&body=' + encodeURIComponent(body());
     $('done').classList.add('on');
+  }
+
+  var saljem = false, poslato = false;
+  $('order').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (saljem || poslato) return;
+    var ok = true, first = null;
+    [['f-naziv', 'naziv', function (v) { return v.length > 1 }],
+     ['f-ime', 'ime', function (v) { return v.length > 1 }],
+     ['f-mail', 'mail', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) }]].forEach(function (c) {
+      var good = c[2](val(c[1])); $(c[0]).classList.toggle('bad', !good);
+      if (!good) { ok = false; first = first || $(c[1]) }
+    });
+    if (!ok) { first.focus(); return }
+    if (NARUDZBA_URL.indexOf('ZAMIJENITI') !== -1) { mailtoRezerva(); return }
+
+    var btn = $('order').querySelector('button[type=submit]');
+    saljem = true; btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+    // text/plain da pregledač ne traži posebnu CORS provjeru koju Google skripta ne podržava.
+    fetch(NARUDZBA_URL, {
+      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(podaci())
+    })
+      .then(function (r) { return r.ok ? r.json() : null })
+      .then(function (d) {
+        if (!d || !d.ok) { mailtoRezerva(); return }
+        poslato = true;
+        $('primljeno-mail').textContent = val('mail');
+        $('primljeno').classList.add('on');
+        // Kuka za praćenje konverzija (stavka 2): Meta piksel, LinkedIn Insight i GA4 se kače na ovaj događaj.
+        try { window.dispatchEvent(new CustomEvent('kartica:narudzba', { detail: { tip: cur, period: $('period').value } })) } catch (e) {}
+      })
+      .catch(function () { mailtoRezerva() })
+      .then(function () {
+        saljem = false; btn.removeAttribute('aria-busy');
+        if (!poslato) btn.disabled = false;
+      });
   });
   ['naziv','ime','mail'].forEach(function(id){$(id).addEventListener('input',function(){$(id).closest('.f').classList.remove('bad')})});
   $('copy').addEventListener('click',function(){
