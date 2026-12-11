@@ -233,6 +233,107 @@ footer a:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .btn[disabled]{opacity:.6;cursor:wait}
+
+/* Ponuda: detaljna kartica (prozor poslije narudžbe) */
+body.dk-open{overflow:hidden}
+.dk{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-start;justify-content:center;padding:4vh 16px;overflow-y:auto;background:rgba(32,30,29,.64);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity .25s}
+.dk.on{opacity:1}
+.dk-box{position:relative;width:100%;max-width:1060px;background:#fff;border-radius:22px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);transform:translateY(26px);transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.dk.on .dk-box{transform:none}
+.dk-x{position:absolute;top:14px;right:14px;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font:inherit;font-size:24px;line-height:1;cursor:pointer}
+.dk-x:hover{background:rgba(255,255,255,.26)}
+.dk-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:46px 52px 44px;background:var(--ink);color:#fff;border-radius:22px 22px 0 0;overflow:hidden}
+.dk-ok{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:700;color:#CFCDCB;margin:0 0 22px}
+.dk-ok i{flex:none;width:20px;height:20px;border-radius:50%;background:#1F9D55;display:inline-grid;place-items:center;font-style:normal;font-size:12px;color:#fff}
+.dk-kick{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#FF5A63;margin:0 0 12px}
+.dk h2{font-size:clamp(34px,4.4vw,54px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:0 0 18px}
+.dk h2 span{color:#FF5A63}
+.dk-lede{font-size:18px;line-height:1.45;color:#E4E2E0;margin:0;max-width:30em}
+.dk-lede b{color:#fff}
+.dk-pages{position:relative;aspect-ratio:1200/848;margin:6px 10px 10px 0}
+.dk-pages img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:3px;box-shadow:0 22px 50px -18px rgba(0,0,0,.7)}
+.dk-pages img+img{transform:translate(-5%,9%) rotate(-3.5deg) scale(.9);transform-origin:bottom left;opacity:.97}
+.dk-pages img:first-child{transform:translate(4%,-5%) rotate(2deg) scale(.92)}
+.dk-cap{position:absolute;right:0;bottom:-6px;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(0,0,0,.6)}
+.dk-in{padding:40px 52px 8px}
+.dk-h{font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin:0 0 14px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.dk-h small{font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--mute)}
+.dk-sec{margin:0 0 40px}
+.dk-num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.75fr);border:2px solid var(--ink)}
+.dk-num b{white-space:nowrap}
+.dk-num div{padding:14px 16px;min-width:0}
+.dk-num div+div{border-left:1px solid var(--line)}
+.dk-num b{display:block;font-size:clamp(20px,2.4vw,28px);font-weight:800;letter-spacing:-.025em;font-variant-numeric:tabular-nums;line-height:1.1}
+.dk-num span{font-size:13px;color:var(--ink-2)}
+.dk-num .hi{background:var(--red);color:#fff}
+.dk-num .hi span{color:#FFE3E5}
+.dk-st{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink-2);margin:12px 0 0}
+.dk-st i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.dk-cols{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.dk-cols li{display:flex;gap:10px;align-items:baseline;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;line-height:1.3}
+.dk-cols li b{flex:none;width:22px;font-size:12px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.dk-tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.dk-t{width:100%;min-width:820px;border-collapse:collapse;font-size:13px;line-height:1.35}
+.dk-t th{background:var(--ink);color:#fff;text-align:left;font-weight:700;font-size:12px;padding:10px 11px;white-space:nowrap}
+.dk-t td{padding:11px;border-top:1px solid var(--line);vertical-align:top}
+.dk-t tr:nth-child(even) td{background:#FAFAFB}
+.dk-t td:first-child{font-variant-numeric:tabular-nums;color:var(--ink-2);white-space:nowrap}
+.dk-t .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dk-t .p{font-weight:700;width:26%}
+.dk-t .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dk-t .v small{display:block;color:var(--mute);font-size:12px}
+.dk-t .p small{display:block;font-weight:500;color:var(--mute);margin-top:2px}
+.dk-t .s{white-space:nowrap;font-weight:700}
+.s-ok{color:var(--ink)}.s-u{color:#B26B00}.s-x{color:var(--red)}
+.dk-chip{display:inline-block;background:var(--red-soft);color:#9B0410;font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px;margin:0 4px 4px 0;line-height:1.3}
+.dk-zal{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--cloud);white-space:nowrap}
+.dk-zal.u{background:#E6F4EC;color:#13693A}
+.dk-vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px}
+.dk-c{border:1.5px solid var(--line);border-radius:16px;padding:24px 26px}
+.dk-c.pro{border:2px solid var(--red);background:linear-gradient(180deg,var(--red-soft),#fff 46%)}
+.dk-c h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 4px;font-size:22px;letter-spacing:-.02em;font-weight:800}
+.dk-c .pr{font-size:15px;font-weight:700;color:var(--ink-2);margin:0 0 16px}
+.dk-c.pro .pr{color:var(--red)}
+.dk-c ul{list-style:none;margin:0;padding:0}
+.dk-c li{position:relative;padding:7px 0 7px 26px;font-size:15px;line-height:1.4;border-top:1px solid var(--line)}
+.dk-c li::before{content:"✓";position:absolute;left:2px;top:7px;font-weight:800;color:var(--ink-2)}
+.dk-c.pro li::before{color:var(--red)}
+.dk-tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 9px;border-radius:999px}
+.dk-src{font-size:12.5px;line-height:1.5;color:var(--mute);margin:18px 0 0;max-width:62em}
+.dk-cta{position:sticky;bottom:0;z-index:2;border-radius:0 0 22px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:18px 52px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.dk-price b{font-size:34px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dk-price>span{font-size:15px;color:var(--ink-2);margin-left:4px}
+.dk-price small span{font-weight:700;color:var(--ink)}
+.dk-price small{display:block;font-size:13px;color:var(--mute);margin-top:2px;max-width:28em;overflow-wrap:anywhere}
+.dk-act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dk-no{font:inherit;font-size:15px;font-weight:600;background:none;border:0;color:var(--ink-2);padding:12px 14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.dk-no:hover{color:var(--ink)}
+.dk .btn[disabled]{opacity:.6;cursor:wait}
+.dk-hvala{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;width:100%}
+.dk-hvala p{margin:0;font-size:16px}
+.dk-hvala b{display:block;font-size:18px}
+@media (max-width:860px){
+  .dk{padding:0}
+  .dk-box{border-radius:0;min-height:100%}
+  .dk-top,.dk-cta{border-radius:0}
+  .dk-top{grid-template-columns:1fr;padding:56px 22px 34px;gap:30px}
+  .dk-in{padding:30px 22px 4px}
+  .dk-cta{padding:10px 18px 14px;gap:6px 10px}
+  .dk-price{flex:1;white-space:nowrap}
+  .dk-price b{font-size:26px}
+  .dk-price small{display:none}
+  .dk-act{display:contents}
+  .dk-no{order:2;padding:8px 4px;font-size:14px;white-space:nowrap}
+  .dk-cta .btn{order:3;flex-basis:100%;justify-content:center;padding:13px 18px;font-size:16px}
+  .dk-num{grid-template-columns:1fr 1fr}
+  .dk-num div{border-left:0!important;border-top:1px solid var(--line)}
+  .dk-num div:nth-child(-n+2){border-top:0}
+  .dk-num div:nth-child(even){border-left:1px solid var(--line)!important}
+  .dk-num .hi{grid-column:1/-1;border-left:0!important}
+  .dk-cols{grid-template-columns:1fr 1fr}
+  .dk-vs{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.dk,.dk-box{transition:none}}
 </style>
 <link rel="canonical" href="https://www.tendering.me/kartica/">
 <meta property="og:title" content="Naručite karticu ponuđača ili naručioca | Tendering.me">
@@ -451,6 +552,119 @@ footer a:hover{color:var(--ink)}
   </div>
 </footer>
 
+<!-- Ponuda: detaljna kartica — otvara se poslije uspješne narudžbe kartice -->
+<div class="dk" id="detaljna" role="dialog" aria-modal="true" aria-labelledby="dk-naslov" hidden>
+  <div class="dk-box">
+    <button type="button" class="dk-x" id="dk-zatvori" aria-label="Zatvori">&times;</button>
+
+    <div class="dk-top">
+      <div>
+        <p class="dk-ok"><i>&#10003;</i> Narudžba kartice je primljena</p>
+        <p class="dk-kick">Detaljna kartica postupaka</p>
+        <h2 id="dk-naslov">Svaki postupak.<br>Svaki ugovor.<br><span>Svaka žalba.</span></h2>
+        <p class="dk-lede">Kartica za <b class="dk-n"></b> stiže na vašu e-poštu. Ako vam treba cijela istorija, red po red, uz nju naručite i detaljnu karticu: svaki postupak sa iznosima, ugovaračima, žalbama Komisiji i nalazima u tenderskoj dokumentaciji.</p>
+      </div>
+      <div class="dk-pages" aria-hidden="true">
+        <img src="detaljna-str34.jpg" alt="" loading="lazy" width="1200" height="848">
+        <img src="detaljna-str1.jpg" alt="" loading="lazy" width="1200" height="848">
+        <span class="dk-cap">Ogledne strane 1 i 34 od 35</span>
+      </div>
+    </div>
+
+    <div class="dk-in">
+      <section class="dk-sec">
+        <h3 class="dk-h">Primjer: Monteput DOO Podgorica <small>naručilac · stanje 11.12.2026.</small></h3>
+        <div class="dk-num">
+          <div><b>658</b><span>postupaka</span></div>
+          <div><b>489</b><span>sa ugovorom</span></div>
+          <div><b>26</b><span>sa žalbom Komisiji</span></div>
+          <div><b>167</b><span>sa nalazom u TD</span></div>
+          <div class="hi"><b>252.650.669 €</b><span>ugovoreno</span></div>
+        </div>
+        <p class="dk-st"><span><i style="background:var(--ink)"></i>okončano 310</span><span><i style="background:#B26B00"></i>u toku 237</span><span><i style="background:var(--red)"></i>poništeno 111</span><span>· 35 strana PDF-a</span></p>
+      </section>
+
+      <section class="dk-sec">
+        <h3 class="dk-h">Za svaki postupak, dvanaest podataka</h3>
+        <ol class="dk-cols">
+          <li><b>01</b>ESJN broj</li>
+          <li><b>02</b>Datum objave</li>
+          <li><b>03</b>Naziv postupka</li>
+          <li><b>04</b>Vrsta postupka i predmet</li>
+          <li><b>05</b>Procijenjena vrijednost</li>
+          <li><b>06</b>Status</li>
+          <li><b>07</b>Ugovoreni iznos</li>
+          <li><b>08</b>Odnos ugovoreno / procijenjeno</li>
+          <li><b>09</b>Ugovarači</li>
+          <li><b>10</b>Žalbe Komisiji i ishod</li>
+          <li><b>11</b>Nalazi u tenderskoj dokumentaciji</li>
+          <li><b>12</b>Stavka plana nabavki</li>
+        </ol>
+      </section>
+
+      <section class="dk-sec">
+        <h3 class="dk-h">Izvod iz primjera <small>5 od 658 redova</small></h3>
+        <div class="dk-tw">
+          <table class="dk-t">
+            <thead><tr><th>ESJN · objava</th><th>Postupak</th><th class="v">Procjena → ugovoreno €</th><th>Status</th><th>Ugovarači</th><th>Žalba KZP</th><th>Nalazi u TD</th><th>Stavka plana</th></tr></thead>
+            <tbody>
+              <tr><td>14591<br>27.1.2022.</td><td class="p">Rekonstrukcija regionalnog puta R-13 Bioče – Mateševo – Kolašin<small>Otvoreni · Radovi</small></td><td class="v">5.100.000<br>→ 5.099.150<small>ug./proc. 1,00</small></td><td class="s s-ok">Okončan</td><td>GEOTIN MNE Podgorica<br>GEOTEHNIKA PLUS D.O.O. Nikšić<br>BEMAX DOO Podgorica</td><td>–</td><td>–</td><td>2022: Rekonstrukcija regionalnog puta R-13… (6.174.380 €)</td></tr>
+              <tr><td>14626<br>28.1.2022.</td><td class="p">Održavanje softvera za naplatu putarine i web sajta<small>Otvoreni · Usluge</small></td><td class="v">37.190<br>→ 37.188<small>ug./proc. 1,00</small></td><td class="s s-ok">Okončan</td><td>emovis tehnologije</td><td>–</td><td><span class="dk-chip">marka uz postojeću opremu</span><span class="dk-chip">ovlašćenje proizvođača</span></td><td>2022: Održavanje softvera za naplatu putarine (37.190 €)</td></tr>
+              <tr><td>94658<br>20.6.2025.</td><td class="p">Nabavka soli za održavanje puta<small>Otvoreni · Robe</small></td><td class="v">71.100</td><td class="s s-u">U toku</td><td>–</td><td><span class="dk-zal u">Usvojena u cjelosti<br>10.10.2025.</span></td><td>–</td><td>2025: Materijal za održavanje puta (85.124 €)</td></tr>
+              <tr><td>124712<br>27.10.2026.</td><td class="p">Nabavka, isporuka, montaža i puštanje u rad oštećene rasvjete u tunelu Raš<small>Otvoreni · Robe</small></td><td class="v">95.041</td><td class="s s-u">U toku</td><td>–</td><td><span class="dk-zal">Odbijena<br>18.11.2026.</span></td><td>–</td><td>2026: Nabavka, isporuka, montaža i puštanje u… (95.041 €)</td></tr>
+              <tr><td>124393<br>22.10.2026.</td><td class="p">Nabavka putničkog električnog vozila<small>Otvoreni · Robe</small></td><td class="v">27.270</td><td class="s s-u">U toku</td><td>–</td><td>–</td><td><span class="dk-chip">marka bez ekvivalenta</span></td><td>2026: Nabavka putničkih i terenskih vozila (60.331 €)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="dk-sec">
+        <h3 class="dk-h">Kartica i detaljna kartica</h3>
+        <div class="dk-vs">
+          <div class="dk-c">
+            <h3>Kartica <span class="dk-tag">Naručeno</span></h3>
+            <p class="pr">99 € + PDV · promotivna cijena</p>
+            <ul>
+              <li>Devet poglavlja, isti redosljed za svaku karticu</li>
+              <li>Ključni pokazatelji, najveći ugovori i partneri</li>
+              <li>Konkurencija, indikatori rizika i žalbe, sabrano</li>
+              <li>Nekoliko strana PDF-a</li>
+            </ul>
+          </div>
+          <div class="dk-c pro">
+            <h3>Detaljna kartica</h3>
+            <p class="pr">299 € + PDV</p>
+            <ul>
+              <li>Svi postupci pojedinačno: u primjeru 658 postupaka na 35 strana</li>
+              <li>Dvanaest podataka za svaki postupak</li>
+              <li>Ugovarači, ugovoreni iznos i odnos prema procjeni</li>
+              <li>Žalbe Komisiji sa ishodom i datumom</li>
+              <li>Nalazi automatskog pregleda tenderske dokumentacije</li>
+              <li>Veza svakog postupka sa stavkom plana nabavki</li>
+            </ul>
+          </div>
+        </div>
+        <p class="dk-src">Izvori: CEJN, ugovori u bazi portala, rješenja Komisije za zaštitu prava u postupcima javnih nabavki, planovi nabavki i automatski pregled tenderske dokumentacije. Nalazi u TD su signali za dalju provjeru, a ne dokaz nepravilnosti. Svaki red ima ESJN broj, pa ga možete sami provjeriti na CEJN-u.</p>
+      </section>
+    </div>
+
+    <div class="dk-cta">
+      <div class="dk-ponuda" id="dk-ponuda" style="display:contents">
+        <div class="dk-price"><b>299 €</b><span>+ PDV</span><small>Detaljna kartica za <span class="dk-n"></span></small></div>
+        <div class="dk-act">
+          <button type="button" class="dk-no" id="dk-ne">Ne, hvala</button>
+          <button type="button" class="btn" id="dk-naruci">Naručite detaljnu karticu
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <div class="dk-hvala" id="dk-hvala" role="status" hidden>
+        <p id="dk-hvala-txt"><b>Narudžba detaljne kartice je primljena.</b> Šaljemo je na <span id="dk-mail"></span>.</p>
+        <button type="button" class="btn" id="dk-gotovo">Zatvori</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -556,6 +770,57 @@ footer a:hover{color:var(--ink)}
     $('done').classList.add('on');
   }
 
+  // Ponuda detaljne kartice (299 € + PDV) — prozor se otvara poslije uspješne narudžbe kartice.
+  var dk = $('detaljna'), dkPrije = null;
+  function otvoriDetaljnu() {
+    if (!dk) return;
+    [].forEach.call(dk.querySelectorAll('.dk-n'), function (e) { e.textContent = val('naziv') });
+    dkPrije = document.activeElement;
+    dk.hidden = false; document.body.classList.add('dk-open');
+    requestAnimationFrame(function () { dk.classList.add('on'); $('dk-naruci').focus({ preventScroll: true }) });
+  }
+  function zatvoriDetaljnu() {
+    dk.classList.remove('on'); document.body.classList.remove('dk-open');
+    setTimeout(function () { dk.hidden = true; if (dkPrije && dkPrije.focus) dkPrije.focus() }, 250);
+  }
+  function bodyDetaljna() {
+    return body().replace('Molim izradu kartice.', 'Molim izradu detaljne kartice postupaka.')
+      .replace('Cijena: 99 € + PDV (promotivna)', 'Cijena: 299 € + PDV (detaljna kartica)');
+  }
+  function dkPrimljeno(rezerva) {
+    $('dk-ponuda').hidden = true; $('dk-ponuda').style.display = 'none'; $('dk-hvala').hidden = false;
+    if (rezerva) {
+      $('dk-hvala-txt').innerHTML = '<b>Narudžba je spremna u vašem programu za e-poštu.</b> Pošaljite je; ako se program nije otvorio, pišite na tendering@fidelityconsulting.me.';
+    } else {
+      $('dk-mail').textContent = val('mail');
+      try { window.dispatchEvent(new CustomEvent('kartica:detaljna', { detail: { tip: cur } })) } catch (e) {}
+    }
+    $('dk-gotovo').focus();
+  }
+  if (dk) {
+    $('dk-zatvori').addEventListener('click', zatvoriDetaljnu);
+    $('dk-ne').addEventListener('click', zatvoriDetaljnu);
+    $('dk-gotovo').addEventListener('click', zatvoriDetaljnu);
+    dk.addEventListener('click', function (e) { if (e.target === dk) zatvoriDetaljnu() });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !dk.hidden) zatvoriDetaljnu() });
+    $('dk-naruci').addEventListener('click', function () {
+      var b = this; if (b.disabled) return;
+      b.disabled = true; b.setAttribute('aria-busy', 'true');
+      var p = podaci(); p.proizvod = 'detaljna';
+      fetch(NARUDZBA_URL, {
+        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(p)
+      })
+        .then(function (r) { return r.ok ? r.json() : null })
+        .then(function (d) { if (!d || !d.ok) throw new Error('odgovor'); dkPrimljeno(false) })
+        .catch(function () {
+          location.href = 'mailto:tendering@fidelityconsulting.me?subject=' +
+            encodeURIComponent('Narudžba detaljne kartice: ' + val('naziv')) + '&body=' + encodeURIComponent(bodyDetaljna());
+          dkPrimljeno(true);
+        })
+        .then(function () { b.removeAttribute('aria-busy') });
+    });
+  }
+
   var saljem = false, poslato = false;
   $('order').addEventListener('submit', function (e) {
     e.preventDefault();
@@ -584,6 +849,7 @@ footer a:hover{color:var(--ink)}
         $('primljeno').classList.add('on');
         // Kuka za praćenje konverzija (stavka 2): Meta piksel, LinkedIn Insight i GA4 se kače na ovaj događaj.
         try { window.dispatchEvent(new CustomEvent('kartica:narudzba', { detail: { tip: cur, period: $('period').value } })) } catch (e) {}
+        setTimeout(otvoriDetaljnu, 900);
       })
       .catch(function () { mailtoRezerva() })
       .then(function () {
