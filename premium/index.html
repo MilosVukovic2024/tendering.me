@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="sr-ME">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Premium izvještaj o javnim nabavkama | Tendering.me</title>
+<meta name="description" content="Zašto firma gubi postupke i šta da promijeni: pun tekst svakog rješenja Komisije, katalog nedostataka, matrica rizika i plan za 90 dana. 1.990 € + PDV.">
+<style>
+<style>
+/* Archivo (varijabilni, wght 100–900), sa sajta umjesto Google Fonts — isti fajlovi, bez render-blocking zahtjeva.
+   Licenca: SIL OFL 1.1, assets/fonts/OFL.txt. build.py umeće ovaj fajl inline u <head>. */
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Metrički usklađen zamjenski font (Arial) dok se Archivo ne učita: ista širina i visina reda, manje pomjeranja teksta.
+   Vrijednosti izračunate iz metrika Archivo (wght 400 / 800) i Arial / Arial Bold. unicode-range = znakovi koje Archivo ima;
+   ostali (npr. →) i dalje idu na system-ui, kao ranije. */
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial"), local("ArialMT"), local("Helvetica");
+  font-weight: 100 649;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 98.75%;
+  ascent-override: 88.91%;
+  descent-override: 21.27%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Archivo Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold");
+  font-weight: 650 900;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 103.66%;
+  ascent-override: 84.7%;
+  descent-override: 20.26%;
+  line-gap-override: 0%;
+}
+
+
+/* Stranica „Premium izvještaj“ — dijeli stil sa /kartica/ (forma lijevo, list izvještaja desno). */
+:root{
+  --ink:#201e1d; --ink-2:#48484D; --mute:#77777C; --cloud:#F3F3F5; --line:#E4E4E8;
+  --red:#d40511; --red-soft:#FBE7EA; --paper:#fff; --desk:#ECEBEA;
+  --f:"Archivo","Archivo Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1220px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header — isti kao /radionica/ */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none}
+.brand span{color:var(--red)}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current]{color:var(--ink);font-weight:600}
+.btn-s{font-size:14px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;white-space:nowrap}
+@media (max-width:900px){.nav{display:none}.btn-s{margin-left:auto}}
+
+/* Naslov */
+.hero{padding:64px 0 36px}
+.hero h1{font-weight:800;font-size:clamp(42px,6.4vw,88px);line-height:.95;letter-spacing:-.045em;margin:0 0 28px;max-width:15ch}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:end}
+.lede{font-size:clamp(19px,2vw,23px);line-height:1.4;font-weight:500;letter-spacing:-.01em;margin:0;max-width:30em}
+.facts{display:flex;gap:0;border:2px solid var(--ink)}
+.facts div{padding:12px 18px;min-width:0}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.facts span{font-size:13px;color:var(--ink-2)}
+.facts .price{background:var(--red);color:#fff}
+.facts .price span{color:#FFE3E5}
+@media (max-width:900px){.hero-row{grid-template-columns:1fr}.facts{align-self:start}}
+@media (max-width:520px){.facts{flex-direction:column}.facts div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* Graditelj: forma + kartica */
+.builder{padding:28px 0 96px}
+.builder .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:start}
+
+/* Forma */
+.form h2{font-size:clamp(28px,3vw,38px);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:0 0 8px}
+.form .help{color:var(--ink-2);margin:0 0 26px;font-size:16px}
+.toggle{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);margin:0 0 26px;position:relative}
+.toggle input{position:absolute;opacity:0;pointer-events:none}
+.toggle label{position:relative;z-index:1;padding:14px 16px;cursor:pointer;transition:color .25s}
+.toggle label b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.toggle label span{font-size:13px;color:var(--mute);transition:color .25s}
+.toggle .knob{position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--ink);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.toggle:has(#t-nar:checked) .knob{transform:translateX(100%)}
+.toggle input:checked+label{color:#fff}
+.toggle input:checked+label span{color:#C9C7C7}
+.toggle input:focus-visible+label{outline:3px solid var(--red);outline-offset:-5px}
+fieldset{border:0;margin:0 0 22px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+legend{font-size:15px;font-weight:700;padding:0;margin:0 0 12px;grid-column:1/-1}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f.w{grid-column:1/-1}
+.f label{font-size:14px;font-weight:600}
+.f label small{font-weight:400;color:var(--mute)}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFCFD4;border-radius:10px;padding:11px 13px;width:100%;transition:border-color .15s}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:var(--ink-2)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(212,5,17,.18)}
+.f textarea{min-height:92px;resize:vertical}
+.f .err{display:none;font-size:13px;color:var(--red);font-weight:600}
+.f.bad input{border-color:var(--red)}
+.f.bad .err{display:block}
+.submit{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:17px;border:0;cursor:pointer;text-decoration:none;padding:16px 28px;border-radius:999px;background:var(--red);color:#fff;transition:transform .15s,background .15s}
+.btn:hover{background:#B0040E;transform:translateY(-1px)}
+.btn svg{width:18px;height:18px}
+.cost{font-size:15px;color:var(--ink-2);line-height:1.2}
+.cost b{font-size:26px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.cost span{display:block;font-size:13px;color:var(--red);font-weight:700;margin-top:3px}
+.submit p{flex-basis:100%;margin:0;font-size:14px;color:var(--ink-2);max-width:26em}
+.done{display:none;margin-top:22px;border-left:4px solid var(--red);background:var(--red-soft);padding:14px 18px;font-size:15px}
+.done.on{display:block}
+.done b{display:block;font-size:16px}
+.done button{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--ink);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;margin-top:8px}
+@media (max-width:560px){fieldset{grid-template-columns:1fr}}
+
+/* Sto i kartica */
+.desk{position:sticky;top:84px;background:var(--desk);border-radius:24px;padding:34px 34px 26px;overflow:hidden}
+.desk-cap{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:13px;color:var(--ink-2);margin:0 0 16px}
+.desk-cap b{color:var(--ink)}
+.tag{background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.stack{position:relative;aspect-ratio:210/297;max-width:500px;margin:0 auto 46px}
+.sheet{position:absolute;inset:0;background:#fff;box-shadow:0 1px 2px rgba(32,30,29,.08),0 18px 40px -22px rgba(32,30,29,.45)}
+.sheet.s2{transform:translate(12px,8px) rotate(2.4deg);transform-origin:bottom left}
+.sheet.s3{transform:translate(22px,14px) rotate(4.8deg);transform-origin:bottom left;opacity:.9}
+.sheet.s2::before,.sheet.s3::before{content:"";position:absolute;inset:7% 8% auto;height:3px;background:var(--ink)}
+.sheet.s2::after,.sheet.s3::after{content:"";position:absolute;left:8%;right:8%;top:12%;bottom:10%;background:repeating-linear-gradient(#EEEEF0 0 6px,transparent 6px 18px)}
+.card{position:absolute;inset:0;container-type:inline-size;display:flex;flex-direction:column;padding:4.5cqw 6cqw 3.4cqw;font-size:2.35cqw;line-height:1.35;color:var(--ink)}
+.c-head{display:flex;justify-content:space-between;align-items:center;border-bottom:.55cqw solid var(--ink);padding-bottom:2cqw}
+.c-logo{font-weight:800;font-size:3.6cqw;letter-spacing:-.03em}
+.c-logo span{color:var(--red)}
+.c-ht{text-align:right;line-height:1.25}
+.c-ht b{display:block;font-size:1.9cqw;letter-spacing:.16em;color:var(--red)}
+.c-ht span{font-size:1.75cqw;color:var(--mute)}
+.c-kind{display:flex;align-items:center;gap:1.4cqw;margin-top:4cqw;font-size:1.9cqw;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.c-kind::before{content:"";width:1.5cqw;height:1.5cqw;background:var(--red)}
+.c-name{font-size:5.6cqw;font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:1.4cqw 0 1.2cqw;overflow-wrap:anywhere;min-height:5.7cqw}
+.c-name.empty{color:#BDBCBC}
+.c-meta{font-size:2cqw;font-weight:600;color:var(--ink-2)}
+.c-meta i{font-style:normal;color:var(--red);margin:0 1.2cqw}
+.c-kpi{display:grid;grid-template-columns:repeat(3,1fr);border:.35cqw solid var(--ink);margin:3.4cqw 0 0}
+.c-kpi div{padding:1.6cqw 1.9cqw;border-right:1px solid #D7D3D3;border-bottom:1px solid #D7D3D3}
+.c-kpi div:nth-child(3n){border-right:0}
+.c-kpi div:nth-child(n+4){border-bottom:0}
+.c-kpi span{display:block;font-size:1.5cqw;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.c-kpi b{display:block;font-size:3.9cqw;font-weight:800;letter-spacing:-.025em;font-variant-numeric:tabular-nums;line-height:1.15}
+.c-h{font-size:1.8cqw;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:3.4cqw 0 1.6cqw;padding-top:1.4cqw;border-top:.25cqw solid var(--ink)}
+.c-2{display:grid;grid-template-columns:1fr 1fr;gap:0 4.5cqw}
+.c-ind{list-style:none;margin:0;padding:0}
+.c-ind li{display:flex;align-items:center;gap:1.6cqw;padding:.95cqw 0;border-bottom:1px solid #EAE9E9;font-size:2.1cqw}
+.c-ind i{flex:none;width:1.6cqw;height:1.6cqw;border-radius:50%;border:.3cqw solid #A9A6A6;transition:background .3s,border-color .3s}
+.c-ind li.on i{background:var(--red);border-color:var(--red)}
+.c-bars{display:flex;flex-direction:column;gap:1.25cqw}
+.c-bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 7cqw;gap:1.6cqw;align-items:center;font-size:1.9cqw}
+.c-bar span{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-bar em{display:block;height:1.7cqw;background:#EAE9E9}
+.c-bar em i{display:block;height:100%;background:var(--ink);width:var(--w);transform-origin:left;transition:width .6s cubic-bezier(.22,1,.36,1)}
+.c-bar:first-child em i{background:var(--red)}
+.c-bar b{text-align:right;font-variant-numeric:tabular-nums}
+.c-years{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2cqw;align-items:end;height:12cqw;border-bottom:.3cqw solid var(--ink)}
+.c-years div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;align-items:center;font-size:1.6cqw;color:var(--mute)}
+.c-years i{display:block;width:100%;background:var(--ink);height:var(--h);transition:height .6s cubic-bezier(.22,1,.36,1)}
+.c-years div:last-child i{background:var(--red)}
+.c-years small{position:relative;top:2.6cqw;font-size:1.55cqw}
+.c-tbl{width:100%;border-collapse:collapse;font-size:1.95cqw}.c-tbl th{text-align:left;font-size:1.45cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700;padding:0 1cqw .8cqw 0;border-bottom:.25cqw solid var(--ink)}.c-tbl td{padding:.9cqw 1cqw .9cqw 0;border-bottom:1px solid #EAE9E9;vertical-align:top}.c-tbl td:first-child{font-weight:700}.c-tbl .r{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}.c-tbl b{color:var(--red)}
+.c-sum{margin-top:auto;background:#F8F4F4;border-left:.8cqw solid var(--red);padding:1.8cqw 2.2cqw;font-size:1.95cqw}
+.c-foot{display:flex;justify-content:space-between;font-size:1.5cqw;color:var(--mute);border-top:1px solid #D7D3D3;padding-top:1.4cqw;margin-top:2.4cqw}
+.desk-note{font-size:13px;color:var(--ink-2);margin:0;text-align:center}
+.swap{transition:opacity .22s}
+.swapping .swap{opacity:0}
+/* Uvodni trenutak: listovi se raspore iz jednog snopa, indikatori se pale redom. */
+@keyframes deal2{from{transform:none}}
+@keyframes deal3{from{transform:none;opacity:0}}
+@keyframes rise{from{transform:translateY(24px) rotate(-1.5deg);opacity:0}}
+.intro .sheet.s3{animation:deal3 .9s .25s cubic-bezier(.22,1,.36,1) both}
+.intro .sheet.s2{animation:deal2 .9s .15s cubic-bezier(.22,1,.36,1) both}
+.intro .sheet.s1{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+@media (max-width:980px){.builder .wrap{grid-template-columns:1fr;gap:36px}.desk{position:relative;top:0;order:-1;padding:24px 22px 20px}.stack{max-width:460px}}
+
+/* Šta sadrži */
+.what{background:var(--ink);color:#fff;padding:88px 0}
+.what h2{font-size:clamp(32px,4vw,52px);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:0 0 14px;max-width:16ch}
+.what .sub{color:#C9C7C7;max-width:36em;margin:0 0 44px;font-size:18px}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;list-style:none;margin:0;padding:0;counter-reset:s}
+.toc li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:18px 0;border-top:1px solid #3A3837}
+.toc li::before{content:counter(s);font-size:22px;font-weight:800;color:var(--red);line-height:1.2}
+.toc b{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.25}
+.toc span{display:block;font-size:15px;color:#BDBAB9;margin-top:4px}
+@media (max-width:760px){.toc{grid-template-columns:1fr}}
+
+/* Kako ide */
+.how{padding:88px 0}
+.how h2{font-size:clamp(30px,3.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 40px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);list-style:none;margin:0;padding:0;counter-reset:k}
+.steps li{counter-increment:k;padding:26px 26px 28px}
+.steps li+li{border-left:2px solid var(--ink)}
+.steps li::before{content:counter(k);display:flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--ink);color:#fff;font-weight:800;margin-bottom:16px}
+.steps li:last-child::before{background:var(--red)}
+.steps b{display:block;font-size:20px;letter-spacing:-.015em;margin-bottom:6px}
+.steps p{margin:0;color:var(--ink-2);font-size:16px}
+.how .more{margin:28px 0 0;font-size:16px;color:var(--ink-2)}
+.how .more a{font-weight:700;color:var(--ink);text-decoration-color:var(--red);text-underline-offset:3px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.steps li+li{border-left:0;border-top:2px solid var(--ink)}}
+
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer nav{display:flex;gap:18px;margin-left:auto}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+
+/* Premium izvještaj: isti jezik kao /kartica/, uz izbor dodataka, list izvještaja i poređenje tri proizvoda. */
+.hero .kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 18px}
+.hero h1{max-width:17ch}
+.addons{display:flex;flex-direction:column;gap:10px}
+.addon{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:4px 12px;align-items:start;border:1.5px solid #CFCFD4;border-radius:12px;padding:13px 15px;cursor:pointer;transition:border-color .15s,background .15s}
+.addon:hover{border-color:var(--ink-2)}
+.addon:has(input:checked){border-color:var(--ink);background:#FAFAFB}
+.addon input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--red)}
+.addon b{display:block;font-size:16px;line-height:1.3}
+.addon small{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.4;margin-top:2px}
+.addon .ap{font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cost small{display:block;font-size:13px;color:var(--ink-2);margin-top:3px}
+/* List izvještaja na stolu */
+.card .c-foot{margin-top:auto}
+.r-head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:.55cqw solid var(--ink);padding-bottom:2cqw}
+.r-ch{font-size:4.2cqw;font-weight:800;letter-spacing:-.03em;margin:3.4cqw 0 .6cqw;line-height:1.1}
+.r-ch span{color:var(--red)}
+.r-kpi{display:grid;grid-template-columns:repeat(4,1fr);margin:2.6cqw 0 0}
+.r-kpi div{padding:1.4cqw 1.6cqw 1.6cqw;border-top:.7cqw solid var(--ink);border-bottom:1px solid #D7D3D3}
+.r-kpi div+div{border-left:1px solid #D7D3D3}
+.r-kpi div:last-child{border-top-color:var(--red)}
+.r-kpi b{display:block;font-size:4.8cqw;font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.r-kpi div:last-child b{color:var(--red)}
+.r-kpi span{display:block;font-size:1.8cqw;line-height:1.3;margin-top:.6cqw}
+.r-kpi small{display:block;font-size:1.6cqw;color:var(--mute);margin-top:.3cqw}
+.r-list{margin:0;padding:0 0 0 2.8cqw;font-size:2.3cqw}
+.r-list li{margin:0 0 .9cqw;padding-left:.6cqw}
+.r-list li::marker{color:var(--red)}
+.r-nav{display:flex;flex-direction:column;gap:1.15cqw}
+.r-nav div{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) 6cqw;gap:1.6cqw;align-items:center;font-size:2.15cqw}
+.r-nav span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.r-nav em{display:block;height:2cqw;background:#EAE9E9;position:relative}
+.r-nav em i{display:block;height:100%;background:var(--ink);width:var(--w);transition:width .6s cubic-bezier(.22,1,.36,1)}
+.r-nav em u{position:absolute;top:-.5cqw;bottom:-.5cqw;width:.35cqw;background:var(--red);left:var(--m)}
+.r-nav b{text-align:right;font-variant-numeric:tabular-nums}
+.r-leg{font-size:1.5cqw;color:var(--mute);margin-top:1cqw}
+.r-leg i{display:inline-block;width:.4cqw;height:1.7cqw;background:var(--red);vertical-align:middle;margin:0 .8cqw 0 0}
+.r-note{margin-top:2.6cqw;background:#F8F4F4;border-left:.8cqw solid var(--red);padding:1.8cqw 2.2cqw;font-size:1.95cqw}
+.r-mj{width:100%;border-collapse:collapse;font-size:2.05cqw}.r-mj th{text-align:left;font-size:1.5cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:700;padding:0 1cqw .8cqw 0;border-bottom:.25cqw solid var(--ink)}.r-mj td{padding:1cqw 1cqw 1cqw 0;border-bottom:1px solid #EAE9E9;vertical-align:top}.r-mj td:first-child{font-weight:700}.r-mj .r{white-space:nowrap}
+.r-note b{display:block;font-size:1.5cqw;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:.5cqw}
+/* Poređenje */
+.cmp{padding:88px 0;background:var(--cloud)}
+.cmp h2{font-size:clamp(30px,3.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 12px}
+.cmp .sub{color:var(--ink-2);margin:0 0 36px;max-width:40em}
+.cmp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.pc{display:flex;flex-direction:column;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:26px 26px 24px}
+.pc.pro{border:2px solid var(--red);background:linear-gradient(180deg,var(--red-soft),#fff 40%)}
+.pc .q{font-size:13px;font-weight:700;color:var(--red);margin:0 0 6px}
+.pc h3{font-size:24px;letter-spacing:-.025em;font-weight:800;margin:0}
+.pc .pr{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:12px 0 2px;font-variant-numeric:tabular-nums}
+.pc .pr small{font-size:15px;font-weight:600;color:var(--ink-2);letter-spacing:0}
+.pc .dl{font-size:13.5px;color:var(--ink-2);margin:0 0 16px}
+.pc ul{list-style:none;margin:0 0 20px;padding:0;flex:1}
+.pc li{position:relative;padding:8px 0 8px 26px;font-size:15px;line-height:1.4;border-top:1px solid var(--line)}
+.pc li::before{content:"✓";position:absolute;left:2px;top:8px;font-weight:800;color:var(--ink-2)}
+.pc.pro li::before{color:var(--red)}
+.pc li.plus{font-weight:700}
+.pc .go{align-self:flex-start;font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:10px 18px}
+.pc .go:hover{background:var(--ink);color:#fff}
+.pc.pro .go{background:var(--red);border-color:var(--red);color:#fff}
+.pc.pro .go:hover{background:#B0040E}
+.cmp .fine{font-size:14px;color:var(--ink-2);margin:22px 0 0}
+@media (max-width:900px){.cmp-g{grid-template-columns:1fr}}
+/* Pitanja */
+.faq{padding:0 0 96px}
+.faq h2{font-size:clamp(30px,3.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 24px}
+.faq details{border-top:2px solid var(--ink);padding:18px 0}
+.faq details:last-of-type{border-bottom:2px solid var(--ink)}
+.faq summary{cursor:pointer;font-size:19px;font-weight:700;letter-spacing:-.01em;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:800;color:var(--red);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:12px 0 0;color:var(--ink-2);max-width:48em}
+</style>
+<link rel="canonical" href="https://www.tendering.me/premium/">
+<meta property="og:title" content="Premium izvještaj o javnim nabavkama | Tendering.me">
+<meta property="og:description" content="Zašto firma gubi postupke i šta da promijeni: pun tekst svakog rješenja Komisije, katalog nedostataka u ponudama, matrica rizika i plan mjera za 90 dana.">
+<meta property="og:url" content="https://www.tendering.me/premium/">
+<meta property="og:image" content="https://www.tendering.me/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Tendering<span>.me</span></a>
+    <nav class="nav" aria-label="Glavni meni">
+      <a href="/#forenzika">Forenzika</a>
+      <a href="/za-ponudjace/">Za ponuđače</a>
+      <a href="/za-narucioce/">Za naručioce</a>
+      <a href="/kartica/">Naruči karticu naručioca/ponuđača</a>
+      <a href="/premium/" aria-current="page">Premium izvještaj</a>
+    </nav>
+    <a class="btn-s" href="#narudzba">Naručite izvještaj</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kick">Premium izvještaj · za upravu</p>
+      <h1>Zašto gubite postupke i šta da promijenite</h1>
+      <div class="hero-row">
+        <p class="lede">Kartica pokazuje gdje stojite. Premium izvještaj čita obrazloženje svakog rješenja Komisije u kojem se pojavljujete i iz njega izvodi uzroke, nedostatke u ponudama i plan mjera.</p>
+        <div class="facts">
+          <div><b>5.169</b><span>rješenja Komisije u bazi</span></div>
+          <div><b>42.880</b><span>ugovora sa CEJN-a od 2021.</span></div>
+          <div><b>48 h</b><span>od potvrde narudžbe</span></div>
+          <div class="price"><b>1.990 €</b><span>+ PDV</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="builder" id="narudzba">
+    <div class="wrap">
+      <form class="form" id="order" novalidate>
+        <h2>Naručite premium izvještaj</h2>
+        <p class="help">Popunite formu. Prije izrade provjerimo da li subjekt ima dovoljno ugovora i rješenja Komisije za premium izvještaj i šaljemo profakturu.</p>
+
+        <div class="toggle" role="radiogroup" aria-label="Vrsta izvještaja">
+          <span class="knob" aria-hidden="true"></span>
+          <input type="radio" name="tip" id="t-pon" value="ponuđač" checked>
+          <label for="t-pon"><b>Ponuđač</b><span>Firma koja učestvuje na tenderima</span></label>
+          <input type="radio" name="tip" id="t-nar" value="naručilac">
+          <label for="t-nar"><b>Naručilac</b><span>Organ koji raspisuje tendere</span></label>
+        </div>
+
+        <fieldset>
+          <legend>O kome pravimo izvještaj</legend>
+          <div class="f w" id="f-naziv">
+            <label for="naziv" id="naziv-lab">Naziv firme</label>
+            <input id="naziv" name="naziv" autocomplete="off" maxlength="90" required placeholder="npr. Primjer d.o.o. Podgorica">
+            <span class="err">Upišite naziv da znamo o kome pravimo izvještaj.</span>
+          </div>
+          <div class="f">
+            <label for="pib">PIB <small>(ako ga znate)</small></label>
+            <input id="pib" name="pib" inputmode="numeric" maxlength="13" placeholder="8 cifara">
+          </div>
+          <div class="f">
+            <label for="svrha">Za šta vam treba <small>(opciono)</small></label>
+            <select id="svrha" name="svrha">
+              <option value="">Izaberite</option>
+              <option>Odluka uprave o žalbama</option>
+              <option>Manje odbijenih ponuda</option>
+              <option>Strategija nastupa na tenderima</option>
+              <option>Kontrola prakse naručioca</option>
+              <option>Due diligence</option>
+              <option>Nešto drugo</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Dodaci <small style="font-weight:400;color:var(--mute)">(opciono)</small></legend>
+          <div class="addons f w">
+            <label class="addon"><input type="checkbox" id="d-sast" value="sastanak"><span><b>Sastanak sa upravom</b><small>Prezentacija nalaza i odgovori na pitanja, 1–2 sata, uživo ili onlajn.</small></span><span class="ap">+490 €</span></label>
+            <label class="addon"><input type="checkbox" id="d-kvart" value="kvartalno"><span><b>Kvartalno ažuriranje</b><small>Novi ugovori, nova rješenja i promjene u planu mjera, svaka tri mjeseca.</small></span><span class="ap">+590 € / kvartal</span></label>
+            <label class="addon"><input type="checkbox" id="d-urac" value="uracunavanje"><span><b>Već sam naručio karticu ili detaljnu karticu za ovaj subjekt</b><small>U posljednjih 30 dana. Plaćeni iznos se odbija od cijene premium izvještaja.</small></span><span class="ap">−99 / −299 €</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Gdje šaljemo izvještaj</legend>
+          <div class="f" id="f-ime">
+            <label for="ime">Ime i prezime</label>
+            <input id="ime" name="ime" autocomplete="name" required>
+            <span class="err">Upišite ime i prezime.</span>
+          </div>
+          <div class="f">
+            <label for="firma">Vaša firma <small>(opciono)</small></label>
+            <input id="firma" name="firma" autocomplete="organization">
+          </div>
+          <div class="f" id="f-mail">
+            <label for="mail">E-pošta</label>
+            <input id="mail" name="mail" type="email" autocomplete="email" required>
+            <span class="err">Upišite ispravnu adresu e-pošte.</span>
+          </div>
+          <div class="f">
+            <label for="tel">Telefon <small>(opciono)</small></label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel">
+          </div>
+          <div class="f w">
+            <label for="nap">Napomena <small>(opciono)</small></label>
+            <textarea id="nap" name="nap" placeholder="Npr. posebno nas zanimaju žalbe na odluke o izboru u posljednje dvije godine."></textarea>
+          </div>
+        </fieldset>
+
+        <div class="hp" aria-hidden="true">
+          <label for="website">Ostavite prazno</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="submit">
+          <button class="btn" type="submit">Pošaljite narudžbu
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="cost"><b id="sum">1.990 €</b> + PDV<small id="sum-sub">Premium izvještaj</small></div>
+          <p>Narudžba stiže direktno na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a>. Podatke koristimo samo za izradu i slanje izvještaja i za račun.</p>
+        </div>
+        <div class="done" id="done" role="status">
+          <b>Narudžba je spremna u vašem programu za e-poštu.</b>
+          Pošaljite je i javljamo vam se istog radnog dana. Ako se program nije otvorio, kopirajte narudžbu i pošaljite je na tendering@fidelityconsulting.me ili pozovite 067 525 774.
+          <br><button type="button" id="copy">Kopirajte narudžbu</button>
+        </div>
+        <div class="done" id="primljeno" role="status">
+          <b>Narudžba je primljena.</b> Istog radnog dana javljamo se na <span id="primljeno-mail"></span> sa potvrdom obima podataka i profakturom. Izvještaj stiže najkasnije 48 sati od potvrde.
+          Za pitanja pišite na tendering@fidelityconsulting.me ili pozovite 067 525 774.
+        </div>
+      </form>
+
+      <div class="desk" aria-label="Pregled prve strane izvještaja koji se popunjava dok kucate">
+        <p class="desk-cap"><span><b id="cap-type">Premium izvještaj o ponuđaču</b>, rezime za upravu</span><span class="tag">Ogledni primjer</span></p>
+        <div class="stack intro" id="stack">
+          <div class="sheet s3" aria-hidden="true"></div>
+          <div class="sheet s2" aria-hidden="true"></div>
+          <div class="sheet s1">
+            <div class="card" id="card">
+              <div class="r-head">
+                <div class="c-logo">Tendering<span>.me</span></div>
+                <div class="c-ht"><b>PREMIUM IZVJEŠTAJ</b><span id="c-date">decembar 2026.</span></div>
+              </div>
+              <div class="c-kind" id="c-kind">Ponuđač</div>
+              <div class="c-name empty" id="c-name">Naziv firme</div>
+              <div class="c-meta" id="c-meta"></div>
+              <div class="r-ch"><span>1.</span> Rezime za upravu</div>
+              <div class="r-kpi swap" id="r-kpi"></div>
+              <div class="swap"><div class="c-h">Ključni nalazi</div><ol class="r-list" id="r-nal"></ol></div>
+              <div class="swap"><div class="c-h" id="r-nav-h">Osnovani navodi protiv vaših ponuda, po temi</div><div class="r-nav" id="r-nav"></div>
+                <div class="r-leg"><i></i>prosjek tržišta</div></div>
+              <div class="swap"><div class="c-h">Tri prioritetne mjere</div><table class="r-mj"><thead><tr><th>Mjera</th><th>Rok</th><th>Cilj</th></tr></thead><tbody id="r-mj"></tbody></table></div>
+              <div class="r-note swap" id="r-note"></div>
+              <div class="c-foot"><span>Izvor: CEJN, pun tekst rješenja Komisije za zaštitu prava u postupcima javnih nabavki</span><span>3</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="desk-note">Brojevi na pregledu su izmišljeni. U vašem izvještaju su stvarni podaci.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="what" id="sadrzaj">
+    <div class="wrap">
+      <h2>Šta je u premium izvještaju</h2>
+      <p class="sub">Sve iz kartice i detaljne kartice, plus analiza punog teksta rješenja Komisije. Uz stope koje se računaju iz malog broja žalbi naveden je interval pouzdanosti, da znate koliko su pouzdane. Svaka tvrdnja ima izvor: broj postupka na CEJN-u ili broj rješenja.</p>
+      <ol class="toc">
+        <li><div><b>Rezime za upravu</b><span>Ključni brojevi, glavna poruka, nalazi i tri prioritetne mjere na dvije strane.</span></div></li>
+        <li><div><b>Profil i portfolio ugovora</b><span>Obim, predmeti, vrste postupaka, godine i najveći ugovori.</span></div></li>
+        <li><div><b class="sw-p">Naručioci i zavisnost</b><b class="sw-n" hidden>Dobavljači i zavisnost</b><span>Ko donosi najviše, koliko je koncentracija i koji odnosi traju godinama.</span></div></li>
+        <li><div><b>Konkurencija i cijene</b><span>Konkurenti po tržištima, ugovori prema procjeni, konzorcijumi i partneri.</span></div></li>
+        <li><div><b>Žalbe i ekonomika žalbi</b><span>Uspjeh prema tržištu sa intervalom pouzdanosti, plaćene i vraćene naknade, prag isplativosti žalbe.</span></div></li>
+        <li><div><b>Pun tekst rješenja Komisije</b><span>Svaki navod i ocjena Komisije: koji navodi prolaze, zbog čega se gube izbori, napad i odbrana.</span></div></li>
+        <li><div><b>Katalog nedostataka i pravila</b><span>Konkretni nedostaci iz ponuda i odluka, sa brojem rješenja, i pravila kada se žaliti, a kada ne.</span></div></li>
+        <li><div><b>Praksa vođenja postupaka i mreža veza</b><span>Rokovi, vrste postupaka, ponavljanja i veze sa partnerima.</span></div></li>
+        <li><div><b>Matrica rizika i poređenje</b><span>Dvanaest pokazatelja prema segmentu i pet uporedivih subjekata.</span></div></li>
+        <li><div><b>Plan mjera i plan za 90 dana</b><span>Mjere sa rokom i ciljnom vrijednošću; za ponuđače i prostor za rast kod novih naručilaca.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cmp" id="poredjenje">
+    <div class="wrap">
+      <h2>Kartica, detaljna kartica, premium</h2>
+      <p class="sub">Svaki nivo odgovara na drugo pitanje. Ako u roku od 30 dana pređete na viši nivo, plaćate samo razliku.</p>
+      <div class="cmp-g">
+        <div class="pc">
+          <p class="q">Ko je ovaj subjekt?</p>
+          <h3>Kartica</h3>
+          <p class="pr">99 € <small>+ PDV</small></p>
+          <p class="dl">PDF odmah</p>
+          <ul>
+            <li>Ugovori, naručioci, konkurenti, konzorcijumi</li>
+            <li>Indikatori rizika i najveći ugovori</li>
+            <li>Žalbe Komisiji i ishodi, sabrano</li>
+          </ul>
+          <a class="go" href="/kartica/#narudzba">Naručite karticu</a>
+        </div>
+        <div class="pc">
+          <p class="q">Šta se dešavalo u svakom postupku?</p>
+          <h3>Detaljna kartica</h3>
+          <p class="pr">299 € <small>+ PDV</small></p>
+          <p class="dl">PDF uz karticu</p>
+          <ul>
+            <li class="plus">Sve iz kartice, plus:</li>
+            <li>Svi postupci pojedinačno, po dvanaest podataka</li>
+            <li>Ugovarači, iznosi i odnos prema procjeni</li>
+            <li>Žalbe sa ishodom i nalazi u tenderskoj dokumentaciji</li>
+          </ul>
+          <a class="go" href="/kartica/#narudzba">Naručite uz karticu</a>
+        </div>
+        <div class="pc pro">
+          <p class="q">Zašto gubite i šta da promijenite?</p>
+          <h3>Premium izvještaj</h3>
+          <p class="pr">1.990 € <small>+ PDV</small></p>
+          <p class="dl">Izvještaj u Wordu i PDF-u, najkasnije 48 sati od potvrde</p>
+          <ul>
+            <li class="plus">Sve iz detaljne kartice, plus:</li>
+            <li>Pun tekst svakog rješenja Komisije: navodi i ocjene</li>
+            <li>Uzroci gubitaka i katalog nedostataka u ponudama</li>
+            <li>Ekonomika žalbi i prag isplativosti</li>
+            <li>Matrica rizika i poređenje sa uporedivim</li>
+            <li>Plan mjera i plan za 90 dana</li>
+          </ul>
+          <a class="go" href="#narudzba">Naručite premium</a>
+        </div>
+      </div>
+      <p class="fine">Dodaci uz premium izvještaj: sastanak sa upravom 490 € + PDV, kvartalno ažuriranje 590 € + PDV po kvartalu.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>Od narudžbe do izvještaja</h2>
+      <ol class="steps">
+        <li><b>Pošaljete narudžbu</b><p>Naziv firme ili naručioca je dovoljan. PIB pomaže kad više subjekata ima sličan naziv.</p></li>
+        <li><b>Provjerimo obim podataka</b><p>Istog radnog dana vam javljamo koliko ugovora i rješenja Komisije ulazi u izvještaj i šaljemo profakturu. Ako podataka ima premalo, predložićemo karticu.</p></li>
+        <li><b>Izvještaj za 48 sati</b><p>Analitičar pregleda nalaze prije slanja. Izvještaj stiže e-poštom u Wordu i PDF-u.</p></li>
+      </ol>
+      <p class="more">Pitanja? Pišite na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a> ili pozovite <a href="tel:+38267525774">067 525 774</a>.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Česta pitanja</h2>
+      <details><summary>Po čemu se premium razlikuje od kartice?</summary><p>Kartica i detaljna kartica pokazuju brojeve: koliko žalbi, koliko usvojeno, koji postupci. Premium izvještaj čita obrazloženje svakog rješenja Komisije u kojem se subjekt pojavljuje i odgovara zašto: koji navodi prolaze, koji ne, zbog čega su izbori pali i šta konkretno treba promijeniti u ponudama ili postupcima.</p></details>
+      <details><summary>Šta ako firma ima malo ugovora ili žalbi?</summary><p>Prije izrade provjerimo obim podataka. Ako subjekt nema dovoljno ugovora ili rješenja Komisije da bi premium izvještaj imao smisla, javićemo vam to i predložiti karticu ili detaljnu karticu. Ne naplaćujemo izvještaj koji ne bi imao šta da kaže.</p></details>
+      <details><summary>Odakle su podaci?</summary><p>Ugovori i postupci iz Elektronskog sistema javnih nabavki (CEJN), rješenja Komisije za zaštitu prava u postupcima javnih nabavki i planovi javnih nabavki. Svaki nalaz ima broj postupka ili broj rješenja, pa ga možete provjeriti.</p></details>
+      <details><summary>Može li naručilac da naruči izvještaj o sebi?</summary><p>Može. Izvještaj o naručiocu pokazuje žalbe protiv njegovih odluka, zbog čega ih Komisija usvaja i šta promijeniti u tenderskoj dokumentaciji i odlukama. Cijena je ispod praga za jednostavnu nabavku.</p></details>
+      <details><summary>Da li je izvještaj povjerljiv?</summary><p>Da. Izvještaj šaljemo samo naručiocu izvještaja. Zasnovan je na javno dostupnim podacima, a ono što iz njih zaključujemo ostaje između nas i vas.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tendering.me · Fidelity Consulting d.o.o. Podgorica</span>
+    <nav aria-label="Podnožje">
+      <a href="/usluge/">Usluge</a>
+      <a href="/vodic/">Vodiči</a>
+      <a href="/primjeri/">Praksa</a>
+      <a href="/en/">English</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Ilustrativni podaci za pregled — ne odnose se ni na jedan stvarni subjekt.
+  var D={
+    'ponuđač':{kind:'Ponuđač',cap:'Premium izvještaj o ponuđaču',lab:'Naziv firme',ph:'npr. Primjer d.o.o. Podgorica',
+      kpi:[['96','ugovora 2021–2026','11,4 mil. €'],['7.','ponuđač u zemlji','od 3.276'],['44%','žalbi dobijeno (7 od 16)','tržište 69%'],['SREDNJI','ocjena rizika','1,82 na skali 1–3']],
+      nal:['Gubi žalbe češće od tržišta, ali razlika nije statistički utvrđena (interval 23–67%).','Sedam od jedanaest osnovanih navoda protiv ponuda odnosi se na izjavu privrednog subjekta i garanciju.','Nevraćene naknade za žalbe: 41.200 €; prag isplativosti žalbe je marža od 3,1%.'],
+      navH:'Osnovani navodi protiv vaših ponuda, po temi',
+      nav:[['Izjava privrednog subjekta',64,44],['Garancija ponude',50,44],['Reference i kadrovi',33,44],['Cijena i obrazac ponude',20,44]],
+      mj:[['Kontrola ponude prije predaje, druga osoba','odmah','nula ponuda odbijenih zbog izjave'],['Odluka o žalbi po pragu marže','odmah','manje od 2 neuspjele žalbe godišnje'],['Dosije reference i kadrova','30 dana','spreman za svaki tender']],
+      note:['Glavna poruka','Pozicija na tržištu je jaka. Postupci se gube na formalnim dijelovima ponude, a to je pod vašom kontrolom.']},
+    'naručilac':{kind:'Naručilac',cap:'Premium izvještaj o naručiocu',lab:'Naziv naručioca',ph:'npr. Opština Primjer',
+      kpi:[['214','ugovora 2021–2026','23,8 mil. €'],['12.','naručilac po vrijednosti','od 640'],['58%','žalbi usvojeno (18 od 31)','tržište 70%'],['VISOK','ocjena rizika','2,21 na skali 1–3']],
+      nal:['Komisija najčešće usvaja žalbe zbog obrazloženja odluke o izboru.','Svaki treći osnovani navod odnosi se na uslove u tenderskoj dokumentaciji.','Postupci sa žalbom traju u prosjeku 74 dana duže.'],
+      navH:'Osnovani navodi žalilaca, po temi',
+      nav:[['Obrazloženje odluke',71,44],['Uslovi u tenderskoj dokumentaciji',52,47],['Tehnička specifikacija',38,47],['Rokovi i postupanje',25,44]],
+      mj:[['Šablon obrazloženja odluke o izboru','odmah','manje usvojenih žalbi zbog obrazloženja'],['Provjera TD prije objave','30 dana','nula spornih uslova u TD'],['Interna obuka komisija','90 dana','uspjeh žalilaca ispod tržišta']],
+      note:['Glavna poruka','Većina usvojenih žalbi može se spriječiti boljim obrazloženjem odluka i provjerom TD prije objave.']}
+  };
+  var cur='ponuđač';
+  function paint(){
+    var d=D[cur];
+    $('c-kind').textContent=d.kind;$('cap-type').textContent=d.cap;
+    $('naziv-lab').textContent=d.lab;$('naziv').placeholder=d.ph;$('r-nav-h').textContent=d.navH;
+    $('r-kpi').innerHTML=d.kpi.map(function(k){return '<div><b>'+k[0]+'</b><span>'+k[1]+'</span><small>'+k[2]+'</small></div>'}).join('');
+    $('r-nal').innerHTML=d.nal.map(function(t){return '<li>'+t+'</li>'}).join('');
+    $('r-nav').innerHTML=d.nav.map(function(r){return '<div><span>'+r[0]+'</span><em><i style="--w:0%"></i><u style="--m:'+r[2]+'%"></u></em><b>'+r[1]+'%</b></div>'}).join('');
+    var grow=function(){[].forEach.call($('r-nav').querySelectorAll('i'),function(i,n){i.style.setProperty('--w',d.nav[n][1]+'%')})};
+    reduce?grow():requestAnimationFrame(function(){requestAnimationFrame(grow)});
+    $('r-mj').innerHTML=d.mj.map(function(m){return '<tr><td>'+m[0]+'</td><td class="r">'+m[1]+'</td><td>'+m[2]+'</td></tr>'}).join('');
+    $('r-note').innerHTML='<b>'+d.note[0]+'</b>'+d.note[1];
+    syncText();
+  }
+  function syncText(){
+    var n=$('naziv').value.trim(),p=$('pib').value.trim(),el=$('c-name');
+    el.textContent=n||D[cur].lab;el.classList.toggle('empty',!n);
+    $('c-meta').innerHTML=(p?'PIB '+p.replace(/[<>&]/g,'')+'<i>/</i>':'')+'Ugovori 2021–2026<i>/</i>Rješenja Komisije 2021–2026';
+  }
+  document.querySelectorAll('input[name=tip]').forEach(function(r){r.addEventListener('change',function(){
+    cur=r.value;var card=$('card');
+    document.querySelectorAll('.sw-p').forEach(function(e){e.hidden=cur!=='ponuđač'});
+    document.querySelectorAll('.sw-n').forEach(function(e){e.hidden=cur==='ponuđač'});
+    if(reduce){paint();return}
+    card.classList.add('swapping');setTimeout(function(){paint();card.classList.remove('swapping')},220);
+  })});
+  ['naziv','pib'].forEach(function(id){$(id).addEventListener('input',syncText)});
+  paint();
+
+  // Iznos: premium + sastanak (jednokratno); kvartalno ažuriranje se navodi posebno.
+  function eur(v){return v.toLocaleString('de-DE')+' €'}
+  function sum(){
+    var s=1990,sub=['Premium izvještaj'];
+    if($('d-sast').checked){s+=490;sub.push('sastanak')}
+    $('sum').textContent=eur(s);
+    $('sum-sub').textContent=sub.join(' + ')+($('d-kvart').checked?'; ažuriranje 590 € + PDV po kvartalu':'')+($('d-urac').checked?'; umanjenje za ranije plaćenu karticu':'');
+    return s;
+  }
+  ['d-sast','d-kvart','d-urac'].forEach(function(id){$(id).addEventListener('change',sum)});
+  sum();
+
+  function val(id){return $(id).value.trim()}
+  function dodaci(){return ['d-sast','d-kvart','d-urac'].filter(function(id){return $(id).checked}).map(function(id){return $(id).value})}
+  function body(){
+    return ['Molim izradu premium izvještaja.','',
+      'Vrsta: '+(cur==='ponuđač'?'Premium izvještaj o ponuđaču':'Premium izvještaj o naručiocu'),
+      'Naziv: '+val('naziv'),'PIB: '+(val('pib')||'—'),'Svrha: '+(val('svrha')||'—'),'',
+      'Sastanak sa upravom: '+($('d-sast').checked?'da (+490 € + PDV)':'ne'),
+      'Kvartalno ažuriranje: '+($('d-kvart').checked?'da (590 € + PDV po kvartalu)':'ne'),
+      'Uračunavanje ranije kartice: '+($('d-urac').checked?'da':'ne'),'',
+      'Naručilac izvještaja: '+val('ime'),'Firma: '+(val('firma')||'—'),'E-pošta: '+val('mail'),'Telefon: '+(val('tel')||'—'),'',
+      'Napomena: '+(val('nap')||'—'),'','Cijena: '+eur(sum())+' + PDV'].join('\n');
+  }
+  // Isti prijem narudžbi kao /kartica/ (Google skripta „Kartica narudžbe - prijem“); mailto ostaje rezerva.
+  var NARUDZBA_URL = 'https://script.google.com/macros/s/AKfycby2pTxC3tlTWAMgfy_5Pc7OllTivhEEXVHt5V3YI7ELA6_eXjOxQnQZPzAfqTzkuNiS/exec';
+  var IZVOR = (function () {
+    var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+    var q = new URLSearchParams(location.search), o = {}, has = false;
+    keys.forEach(function (k) { var v = q.get(k); if (v) { o[k] = v; has = true; } });
+    try {
+      if (has) sessionStorage.setItem('kartica_izvor', JSON.stringify(o));
+      else o = JSON.parse(sessionStorage.getItem('kartica_izvor') || '{}');
+    } catch (e) {}
+    return o;
+  })();
+  function podaci() {
+    return {
+      proizvod: 'premium', tip: cur, naziv: val('naziv'), pib: val('pib'), period: '2021–2026', svrha: val('svrha'),
+      dodaci: dodaci().join(', '), iznos: sum(),
+      ime: val('ime'), firma: val('firma'), mail: val('mail'), tel: val('tel'), nap: val('nap'),
+      website: $('website').value, izvor: IZVOR, referrer: document.referrer
+    };
+  }
+  function mailtoRezerva() {
+    location.href = 'mailto:tendering@fidelityconsulting.me?subject=' + encodeURIComponent('Narudžba premium izvještaja: ' + val('naziv')) +
+      '&body=' + encodeURIComponent(body());
+    $('done').classList.add('on');
+  }
+  var saljem = false, poslato = false;
+  $('order').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (saljem || poslato) return;
+    var ok = true, first = null;
+    [['f-naziv', 'naziv', function (v) { return v.length > 1 }],
+     ['f-ime', 'ime', function (v) { return v.length > 1 }],
+     ['f-mail', 'mail', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) }]].forEach(function (c) {
+      var good = c[2](val(c[1])); $(c[0]).classList.toggle('bad', !good);
+      if (!good) { ok = false; first = first || $(c[1]) }
+    });
+    if (!ok) { first.focus(); return }
+    var btn = $('order').querySelector('button[type=submit]');
+    saljem = true; btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+    fetch(NARUDZBA_URL, {
+      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(podaci())
+    })
+      .then(function (r) { return r.ok ? r.json() : null })
+      .then(function (d) {
+        if (!d || !d.ok) { mailtoRezerva(); return }
+        poslato = true;
+        $('primljeno-mail').textContent = val('mail');
+        $('primljeno').classList.add('on');
+        try { window.dispatchEvent(new CustomEvent('premium:narudzba', { detail: { tip: cur, dodaci: dodaci() } })) } catch (e) {}
+      })
+      .catch(function () { mailtoRezerva() })
+      .then(function () {
+        saljem = false; btn.removeAttribute('aria-busy');
+        if (!poslato) btn.disabled = false;
+      });
+  });
+  ['naziv','ime','mail'].forEach(function(id){$(id).addEventListener('input',function(){$(id).closest('.f').classList.remove('bad')})});
+  $('copy').addEventListener('click',function(){
+    var b=this;navigator.clipboard.writeText(body()).then(function(){b.textContent='Narudžba je kopirana'},function(){b.textContent='Kopiranje nije uspjelo, označite tekst ručno'});
+  });
+})();
+</script>
+</body>
+</html>
