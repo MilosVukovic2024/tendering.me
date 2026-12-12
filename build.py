@@ -225,7 +225,7 @@ def render(meta, body_md, extra_schema=None):
         "NAV": (('<a class="a-navlink" href="/en/services/tender-appeal-montenegro/">Appeals</a><a class="a-navlink" href="/en/pricing/">Pricing</a><a class="a-navlink" href="/">ME</a>')
                 if lang == "en" else
                 ('<a class="a-navlink" href="/za-ponudjace/">Za ponuđače</a><a class="a-navlink" href="/za-narucioce/">Za naručioce</a>'
-                 '<a class="a-navlink" href="/izvjestaji/">Izvještaji</a><a class="a-navlink" href="/#cijene">Cijene</a>'
+                 '<a class="a-navlink" href="/izvjestaji/">Naruči izvještaje</a><a class="a-navlink" href="/#cijene">Cijene</a>'
                  '<span style="display:flex;border:2px solid #201e1d"><a href="/" hreflang="sr-Latn-ME" style="padding:7px 11px;font-size:12px;font-weight:700;letter-spacing:.06em;background:#201e1d;color:#fff">ME</a>'
                  '<a href="/en/" hreflang="en" style="padding:7px 11px;font-size:12px;font-weight:700;letter-spacing:.06em">EN</a></span>')),
         "YEAR": str(datetime.date.today().year),
