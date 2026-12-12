@@ -351,6 +351,7 @@ body.dk-open{overflow:hidden}
       <a href="/za-ponudjace/">Za ponuđače</a>
       <a href="/za-narucioce/">Za naručioce</a>
       <a href="/kartica/" aria-current="page">Naruči karticu naručioca/ponuđača</a>
+      <a href="/detaljan-izvjestaj/">Detaljan izvještaj</a>
       <a href="/premium/">Premium izvještaj</a>
     </nav>
     <a class="btn-s" href="#narudzba">Naručite karticu</a>
@@ -537,7 +538,7 @@ body.dk-open{overflow:hidden}
         <li><b>Šaljemo karticu odmah</b><p>PDF spreman za štampu stiže na vašu e-poštu.</p></li>
       </ol>
       <p class="more">Pitanja? Pišite na <a href="mailto:tendering@fidelityconsulting.me">tendering@fidelityconsulting.me</a> ili pozovite <a href="tel:+38267525774">067 525 774</a>.</p>
-      <p class="more">Treba vam i zašto, a ne samo koliko? <a href="/premium/">Premium izvještaj</a> čita obrazloženje svakog rješenja Komisije i daje plan mjera za upravu.</p>
+      <p class="more">Treba vam poređenje sa tržištem? <a href="/detaljan-izvjestaj/">Detaljan izvještaj</a> dodaje ocjenu, SWOT i matricu rizika. Treba vam i zašto, a ne samo koliko? <a href="/premium/">Premium izvještaj</a> čita obrazloženje svakog rješenja Komisije i daje plan mjera za upravu.</p>
     </div>
   </section>
 </main>
@@ -562,9 +563,9 @@ body.dk-open{overflow:hidden}
     <div class="dk-top">
       <div>
         <p class="dk-ok"><i>&#10003;</i> Narudžba kartice je primljena</p>
-        <p class="dk-kick">Detaljna kartica postupaka</p>
+        <p class="dk-kick">Detaljan izvještaj</p>
         <h2 id="dk-naslov">Svaki postupak.<br>Svaki ugovor.<br><span>Svaka žalba.</span></h2>
-        <p class="dk-lede">Kartica za <b class="dk-n"></b> stiže na vašu e-poštu. Ako vam treba cijela istorija, red po red, uz nju naručite i detaljnu karticu: svaki postupak sa iznosima, ugovaračima, žalbama Komisiji i nalazima u tenderskoj dokumentaciji.</p>
+        <p class="dk-lede">Kartica za <b class="dk-n"></b> stiže na vašu e-poštu. Ako vam treba cijela istorija, red po red, uz nju naručite i detaljan izvještaj: ocjena po dimenzijama, SWOT, matrica rizika prema segmentu i svaki postupak sa iznosima, ugovaračima, žalbama Komisiji i nalazima u tenderskoj dokumentaciji.</p>
       </div>
       <div class="dk-pages" aria-hidden="true">
         <img src="detaljna-str34.jpg" alt="" loading="lazy" width="1200" height="848">
@@ -621,7 +622,7 @@ body.dk-open{overflow:hidden}
       </section>
 
       <section class="dk-sec">
-        <h3 class="dk-h">Kartica i detaljna kartica</h3>
+        <h3 class="dk-h">Kartica i detaljan izvještaj</h3>
         <div class="dk-vs">
           <div class="dk-c">
             <h3>Kartica <span class="dk-tag">Naručeno</span></h3>
@@ -634,9 +635,11 @@ body.dk-open{overflow:hidden}
             </ul>
           </div>
           <div class="dk-c pro">
-            <h3>Detaljna kartica</h3>
+            <h3>Detaljan izvještaj</h3>
             <p class="pr">299 € + PDV</p>
             <ul>
+              <li>Ocjena po dimenzijama, SWOT i matrica rizika prema segmentu</li>
+              <li>Poređenje sa pet uporedivih subjekata</li>
               <li>Svi postupci pojedinačno: u primjeru 658 postupaka na 35 strana</li>
               <li>Dvanaest podataka za svaki postupak</li>
               <li>Ugovarači, ugovoreni iznos i odnos prema procjeni</li>
@@ -652,15 +655,15 @@ body.dk-open{overflow:hidden}
 
     <div class="dk-cta">
       <div class="dk-ponuda" id="dk-ponuda" style="display:contents">
-        <div class="dk-price"><b>299 €</b><span>+ PDV</span><small>Detaljna kartica za <span class="dk-n"></span></small></div>
+        <div class="dk-price"><b>299 €</b><span>+ PDV</span><small>Detaljan izvještaj za <span class="dk-n"></span></small></div>
         <div class="dk-act">
           <button type="button" class="dk-no" id="dk-ne">Ne, hvala</button>
-          <button type="button" class="btn" id="dk-naruci">Naručite detaljnu karticu
+          <button type="button" class="btn" id="dk-naruci">Naručite detaljan izvještaj
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </div>
       <div class="dk-hvala" id="dk-hvala" role="status" hidden>
-        <p id="dk-hvala-txt"><b>Narudžba detaljne kartice je primljena.</b> Šaljemo je na <span id="dk-mail"></span>.</p>
+        <p id="dk-hvala-txt"><b>Narudžba detaljnog izvještaja je primljena.</b> Šaljemo je na <span id="dk-mail"></span>.</p>
         <button type="button" class="btn" id="dk-gotovo">Zatvori</button>
       </div>
     </div>
@@ -786,8 +789,8 @@ body.dk-open{overflow:hidden}
     setTimeout(function () { dk.hidden = true; if (dkPrije && dkPrije.focus) dkPrije.focus() }, 250);
   }
   function bodyDetaljna() {
-    return body().replace('Molim izradu kartice.', 'Molim izradu detaljne kartice postupaka.')
-      .replace('Cijena: 99 € + PDV (promotivna)', 'Cijena: 299 € + PDV (detaljna kartica)');
+    return body().replace('Molim izradu kartice.', 'Molim izradu detaljnog izvještaja (sa detaljnom karticom postupaka).')
+      .replace('Cijena: 99 € + PDV (promotivna)', 'Cijena: 299 € + PDV (detaljan izvještaj)');
   }
   function dkPrimljeno(rezerva) {
     $('dk-ponuda').hidden = true; $('dk-ponuda').style.display = 'none'; $('dk-hvala').hidden = false;
@@ -816,7 +819,7 @@ body.dk-open{overflow:hidden}
         .then(function (d) { if (!d || !d.ok) throw new Error('odgovor'); dkPrimljeno(false) })
         .catch(function () {
           location.href = 'mailto:tendering@fidelityconsulting.me?subject=' +
-            encodeURIComponent('Narudžba detaljne kartice: ' + val('naziv')) + '&body=' + encodeURIComponent(bodyDetaljna());
+            encodeURIComponent('Narudžba detaljnog izvještaja: ' + val('naziv')) + '&body=' + encodeURIComponent(bodyDetaljna());
           dkPrimljeno(true);
         })
         .then(function () { b.removeAttribute('aria-busy') });

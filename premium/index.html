@@ -325,6 +325,7 @@ footer a:hover{color:var(--ink)}
       <a href="/za-ponudjace/">Za ponuđače</a>
       <a href="/za-narucioce/">Za naručioce</a>
       <a href="/kartica/">Naruči karticu naručioca/ponuđača</a>
+      <a href="/detaljan-izvjestaj/">Detaljan izvještaj</a>
       <a href="/premium/" aria-current="page">Premium izvještaj</a>
     </nav>
     <a class="btn-s" href="#narudzba">Naručite izvještaj</a>
@@ -392,7 +393,7 @@ footer a:hover{color:var(--ink)}
           <div class="addons f w">
             <label class="addon"><input type="checkbox" id="d-sast" value="sastanak"><span><b>Sastanak sa upravom</b><small>Prezentacija nalaza i odgovori na pitanja, 1–2 sata, uživo ili onlajn.</small></span><span class="ap">+490 €</span></label>
             <label class="addon"><input type="checkbox" id="d-kvart" value="kvartalno"><span><b>Kvartalno ažuriranje</b><small>Novi ugovori, nova rješenja i promjene u planu mjera, svaka tri mjeseca.</small></span><span class="ap">+590 € / kvartal</span></label>
-            <label class="addon"><input type="checkbox" id="d-urac" value="uracunavanje"><span><b>Već sam naručio karticu ili detaljnu karticu za ovaj subjekt</b><small>U posljednjih 30 dana. Plaćeni iznos se odbija od cijene premium izvještaja.</small></span><span class="ap">−99 / −299 €</span></label>
+            <label class="addon"><input type="checkbox" id="d-urac" value="uracunavanje"><span><b>Već sam naručio karticu ili detaljan izvještaj za ovaj subjekt</b><small>U posljednjih 30 dana. Plaćeni iznos se odbija od cijene premium izvještaja.</small></span><span class="ap">−99 / −299 €</span></label>
           </div>
         </fieldset>
 
@@ -477,7 +478,7 @@ footer a:hover{color:var(--ink)}
   <section class="what" id="sadrzaj">
     <div class="wrap">
       <h2>Šta je u premium izvještaju</h2>
-      <p class="sub">Sve iz kartice i detaljne kartice, plus analiza punog teksta rješenja Komisije. Uz stope koje se računaju iz malog broja žalbi naveden je interval pouzdanosti, da znate koliko su pouzdane. Svaka tvrdnja ima izvor: broj postupka na CEJN-u ili broj rješenja.</p>
+      <p class="sub">Sve iz kartice i detaljnog izvještaja, plus analiza punog teksta rješenja Komisije. Uz stope koje se računaju iz malog broja žalbi naveden je interval pouzdanosti, da znate koliko su pouzdane. Svaka tvrdnja ima izvor: broj postupka na CEJN-u ili broj rješenja.</p>
       <ol class="toc">
         <li><div><b>Rezime za upravu</b><span>Ključni brojevi, glavna poruka, nalazi i tri prioritetne mjere na dvije strane.</span></div></li>
         <li><div><b>Profil i portfolio ugovora</b><span>Obim, predmeti, vrste postupaka, godine i najveći ugovori.</span></div></li>
@@ -495,7 +496,7 @@ footer a:hover{color:var(--ink)}
 
   <section class="cmp" id="poredjenje">
     <div class="wrap">
-      <h2>Kartica, detaljna kartica, premium</h2>
+      <h2>Kartica, detaljan izvještaj, premium</h2>
       <p class="sub">Svaki nivo odgovara na drugo pitanje. Ako u roku od 30 dana pređete na viši nivo, plaćate samo razliku.</p>
       <div class="cmp-g">
         <div class="pc">
@@ -511,17 +512,18 @@ footer a:hover{color:var(--ink)}
           <a class="go" href="/kartica/#narudzba">Naručite karticu</a>
         </div>
         <div class="pc">
-          <p class="q">Šta se dešavalo u svakom postupku?</p>
-          <h3>Detaljna kartica</h3>
+          <p class="q">Gdje stoji u odnosu na tržište?</p>
+          <h3>Detaljan izvještaj</h3>
           <p class="pr">299 € <small>+ PDV</small></p>
-          <p class="dl">PDF uz karticu</p>
+          <p class="dl">PDF najkasnije za 24 sata</p>
           <ul>
             <li class="plus">Sve iz kartice, plus:</li>
+            <li>Ocjena po dimenzijama i SWOT</li>
+            <li>Matrica rizika prema segmentu</li>
+            <li>Poređenje sa pet uporedivih</li>
             <li>Svi postupci pojedinačno, po dvanaest podataka</li>
-            <li>Ugovarači, iznosi i odnos prema procjeni</li>
-            <li>Žalbe sa ishodom i nalazi u tenderskoj dokumentaciji</li>
           </ul>
-          <a class="go" href="/kartica/#narudzba">Naručite uz karticu</a>
+          <a class="go" href="/detaljan-izvjestaj/#narudzba">Naručite detaljan izvještaj</a>
         </div>
         <div class="pc pro">
           <p class="q">Zašto gubite i šta da promijenite?</p>
@@ -529,12 +531,11 @@ footer a:hover{color:var(--ink)}
           <p class="pr">1.990 € <small>+ PDV</small></p>
           <p class="dl">Izvještaj u Wordu i PDF-u, najkasnije 48 sati od potvrde</p>
           <ul>
-            <li class="plus">Sve iz detaljne kartice, plus:</li>
+            <li class="plus">Sve iz detaljnog izvještaja, plus:</li>
             <li>Pun tekst svakog rješenja Komisije: navodi i ocjene</li>
             <li>Uzroci gubitaka i katalog nedostataka u ponudama</li>
             <li>Ekonomika žalbi i prag isplativosti</li>
-            <li>Matrica rizika i poređenje sa uporedivim</li>
-            <li>Plan mjera i plan za 90 dana</li>
+                        <li>Plan mjera i plan za 90 dana</li>
           </ul>
           <a class="go" href="#narudzba">Naručite premium</a>
         </div>
@@ -558,8 +559,8 @@ footer a:hover{color:var(--ink)}
   <section class="faq">
     <div class="wrap">
       <h2>Česta pitanja</h2>
-      <details><summary>Po čemu se premium razlikuje od kartice?</summary><p>Kartica i detaljna kartica pokazuju brojeve: koliko žalbi, koliko usvojeno, koji postupci. Premium izvještaj čita obrazloženje svakog rješenja Komisije u kojem se subjekt pojavljuje i odgovara zašto: koji navodi prolaze, koji ne, zbog čega su izbori pali i šta konkretno treba promijeniti u ponudama ili postupcima.</p></details>
-      <details><summary>Šta ako firma ima malo ugovora ili žalbi?</summary><p>Prije izrade provjerimo obim podataka. Ako subjekt nema dovoljno ugovora ili rješenja Komisije da bi premium izvještaj imao smisla, javićemo vam to i predložiti karticu ili detaljnu karticu. Ne naplaćujemo izvještaj koji ne bi imao šta da kaže.</p></details>
+      <details><summary>Po čemu se premium razlikuje od kartice?</summary><p>Kartica i detaljan izvještaj pokazuju brojeve: koliko žalbi, koliko usvojeno, koji postupci. Premium izvještaj čita obrazloženje svakog rješenja Komisije u kojem se subjekt pojavljuje i odgovara zašto: koji navodi prolaze, koji ne, zbog čega su izbori pali i šta konkretno treba promijeniti u ponudama ili postupcima.</p></details>
+      <details><summary>Šta ako firma ima malo ugovora ili žalbi?</summary><p>Prije izrade provjerimo obim podataka. Ako subjekt nema dovoljno ugovora ili rješenja Komisije da bi premium izvještaj imao smisla, javićemo vam to i predložiti karticu ili detaljan izvještaj. Ne naplaćujemo izvještaj koji ne bi imao šta da kaže.</p></details>
       <details><summary>Odakle su podaci?</summary><p>Ugovori i postupci iz Elektronskog sistema javnih nabavki (CEJN), rješenja Komisije za zaštitu prava u postupcima javnih nabavki i planovi javnih nabavki. Svaki nalaz ima broj postupka ili broj rješenja, pa ga možete provjeriti.</p></details>
       <details><summary>Može li naručilac da naruči izvještaj o sebi?</summary><p>Može. Izvještaj o naručiocu pokazuje žalbe protiv njegovih odluka, zbog čega ih Komisija usvaja i šta promijeniti u tenderskoj dokumentaciji i odlukama. Cijena je ispod praga za jednostavnu nabavku.</p></details>
       <details><summary>Da li je izvještaj povjerljiv?</summary><p>Da. Izvještaj šaljemo samo naručiocu izvještaja. Zasnovan je na javno dostupnim podacima, a ono što iz njih zaključujemo ostaje između nas i vas.</p></details>
