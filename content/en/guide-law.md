@@ -28,7 +28,7 @@ Arts. 8, 10 and 12 — competition, equal treatment and non-discrimination, prop
 
 ## Where foreign bidders get excluded
 
-From our database of 4,800+ decisions, the recurring patterns:
+From our database of 5,800+ decisions, the recurring patterns:
 
 - **Manufacturer-only authorisation** — "authorisation issued exclusively by the manufacturer" (or "manufacturer or distributor") excludes authorised representatives; consistently annulled by the Commission and confirmed by the Administrative Court (U.br. 4816/18).
 - **Datasheet specifications** — parameters numerically identical to one model's datasheet; annulled where the appellant names the model and tables competing products (e.g. Montefarm hip prostheses, UP.0907-257/2025, with a court-appointed expert).

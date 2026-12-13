@@ -1,0 +1,61 @@
+/* Zajednički blokovi stranica izvještaja i obrazaca: plaćanje i isporuka, oznaka „Preporučujemo“,
+   razgovor za premium, donja traka na telefonu. Koriste varijable boja koje svaka stranica već definiše. */
+
+/* Plaćanje i isporuka */
+.pay{padding:72px 0;border-top:2px solid var(--ink)}
+.pay h2{font-size:clamp(30px,3.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 12px}
+.pay .sub{color:var(--ink-2);margin:0 0 32px;max-width:42em;font-size:17px}
+.pay-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.pay ol{list-style:none;counter-reset:p;margin:0;padding:0}
+.pay ol li{counter-increment:p;position:relative;padding:14px 0 14px 44px;border-top:1px solid var(--line);font-size:16px;line-height:1.5;color:var(--ink-2)}
+.pay ol li b{color:var(--ink)}
+.pay ol li::before{content:counter(p);position:absolute;left:0;top:14px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;font-weight:800;font-size:13px}
+.pay table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.pay th,.pay td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}
+.pay th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border-bottom:2px solid var(--ink)}
+.pay td.r,.pay th.r{text-align:right;white-space:nowrap}
+.pay th{white-space:nowrap}
+.pay .tw{overflow-x:auto}
+.pay tr.hl td{font-weight:700}
+.pay .note{font-size:14px;color:var(--ink-2);margin:16px 0 0}
+.pay .note a{color:var(--ink);font-weight:700}
+
+/* Ukupno sa PDV-om ispod cijene u obrascu */
+.cost .vat{display:block;font-size:13px;color:var(--ink-2);font-weight:600;margin-top:3px}
+
+/* Preporučujemo (srednji izvještaj) */
+.pc.rec{position:relative;border:2px solid var(--red);background:linear-gradient(180deg,var(--red-soft),#fff 40%);box-shadow:0 18px 40px -24px rgba(32,30,29,.45)}
+.pc.rec .go{background:var(--red);border-color:var(--red);color:#fff}
+.pc.rec .go:hover{background:#B0040E}
+.pc.rec li::before{color:var(--red)}
+.pc .badge{position:absolute;top:-13px;left:22px;background:var(--red);color:#fff;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.pc .alt{font-size:14px;margin:10px 0 0;color:var(--ink-2)}
+.pc .alt a{color:var(--ink);font-weight:700}
+
+/* Premium: razgovor od 15 minuta */
+.talk{padding:8px 0 56px}
+.talk .box{border:2px solid var(--ink);border-radius:18px;padding:28px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px 48px;align-items:start;background:#fff}
+.talk h2{font-size:clamp(26px,2.8vw,34px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:0 0 10px}
+.talk p.t{margin:0 0 10px;color:var(--ink-2);font-size:16px;line-height:1.5}
+.talk .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.talk .g2 .w{grid-column:1/-1}
+.talk .alt{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+.talk .alt a{color:var(--ink);font-weight:700}
+.hero .cta2{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:28px}
+.hero .cta2 a.sec{font-weight:700;color:var(--ink)}
+
+/* Donja traka na telefonu */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;
+    background:var(--ink);color:#fff;padding:12px max(16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px));
+    font-size:14px;line-height:1.25;transition:transform .2s}
+  .mbar b{display:block;font-size:15px}
+  .mbar a{flex:none;background:var(--red);color:#fff;font-weight:800;text-decoration:none;padding:11px 16px;border-radius:999px;font-size:15px}
+  .mbar.off{transform:translateY(110%)}
+  body.has-mbar{padding-bottom:76px}
+  .pay-g,.talk .box{grid-template-columns:1fr}
+  .talk .g2{grid-template-columns:1fr}
+  .pay{padding:52px 0}
+  .pay table{font-size:13.5px}.pay th,.pay td{padding:9px 6px}.pay th{white-space:normal;letter-spacing:.03em}
+}

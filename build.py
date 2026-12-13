@@ -221,6 +221,8 @@ def render(meta, body_md, extra_schema=None):
         "SCHEMA": "\n".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas),
         "BREADCRUMB": bc_html, "BODY": body_html,
         "CTA_TITLE": cta[0], "CTA_SUB": cta[1],
+        "CTA_HREF": ("mailto:tendering@fidelityconsulting.me?subject=Tender%20za%20prvu%20%28besplatnu%29%20analizu" if lang == "en" else "/posaljite-tender/"),
+        "CTA_BTN": ("tendering@fidelityconsulting.me" if lang == "en" else "Pošaljite tender kroz obrazac"),
         "NAV_HOME": "/en/" if lang == "en" else "/",
         "NAV": (('<a class="a-navlink" href="/en/services/tender-appeal-montenegro/">Appeals</a><a class="a-navlink" href="/en/pricing/">Pricing</a><a class="a-navlink" href="/">ME</a>')
                 if lang == "en" else
@@ -377,5 +379,6 @@ if __name__ == "__main__":
     urls.append("/izvjestaji/")  # ručno održavana stranica
     urls.append("/detaljan-izvjestaj/")  # ručno održavana stranica
     urls.append("/premium/")  # premium/index.html — ručno održavana stranica
+    urls.append("/posaljite-tender/")  # obrazac za prvu analizu — ručno održavana stranica
     build_sitemap(sorted(set(urls)))
     print(f"OK — {len(urls) + 1} stranica, sitemap.xml ažuriran.")
