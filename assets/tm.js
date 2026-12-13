@@ -31,6 +31,9 @@
     var f = e.target.closest('form');
     if (!f || !f.id || started[f.id]) return;
     started[f.id] = 1; tm('begin_checkout', { obrazac: f.id });
+    // Standardni Meta događaj za optimizaciju kampanja: početak narudžbe izvještaja
+    var V = { '/kartica/': ['Kartica', 99], '/detaljan-izvjestaj/': ['Detaljan izvještaj', 299], '/premium/': ['Premium izvještaj', 1990] }[page];
+    if (f.id === 'order' && V) try { window.fbq && window.fbq('track', 'InitiateCheckout', { content_name: V[0], value: V[1], currency: 'EUR' }) } catch (e) {}
   });
   document.addEventListener('submit', function (e) {
     var f = e.target;
