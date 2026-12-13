@@ -28,7 +28,7 @@ Vi kažete koji korak pokrećemo. Mi isporučimo analizu i dokument najkasnije z
 ## Zaštita prava
 
 8. **[Žalba Komisiji za zaštitu prava](/usluge/zalba-komisiji-za-zastitu-prava/)** — čl. 185–188; rok po čl. 186, naknada 1 %.
-9. **Analiza rješenja Komisije** — poređenje sa 4.800+ rješenja i presuda u bazi.
+9. **Analiza rješenja Komisije** — poređenje sa 5.800+ rješenja i presuda u bazi.
 10. **[Tužba Upravnom sudu](/usluge/tuzba-upravnom-sudu/)** — upravni spor i praćenje izvršenja presude.
 
 </div>

@@ -41,7 +41,7 @@ Pošaljite tendersku dokumentaciju i recite šta biste ponudili. Dobijate jasnu 
 <div class="a-steps" markdown="1">
 
 1. Pošaljete tendersku dokumentaciju sa CEJN-a, broj postupka i šta biste ponudili: proizvođača, model ili vrstu usluge.
-2. Provjeravamo specifikaciju odredbu po odredbu, pravimo tabelu proizvođača i poredimo slučaj sa praksom Komisije iz baze od 4.800+ rješenja.
+2. Provjeravamo specifikaciju odredbu po odredbu, pravimo tabelu proizvođača i poredimo slučaj sa praksom Komisije iz baze od 5.800+ odluka.
 3. Ocjena i gotov dopis stižu najkasnije za 24 sata.
 4. Vi podnosite dopis preko CEJN-a prije isteka roka. Kad stigne odgovor naručioca, pošaljite nam ga: pripremamo sljedeći korak.
 

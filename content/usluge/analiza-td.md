@@ -3,7 +3,7 @@ url: /usluge/analiza-tenderske-dokumentacije/
 lang: me
 type: usluga
 title: Analiza tenderske dokumentacije — forenzika za 24 h
-description: Odredbe koje zatvaraju tender na jednog ponuđača: robni znak, kumulativni efekat, autorizacija, reference. Poređenje sa 4.800+ rješenja. Prva analiza besplatna.
+description: Odredbe koje zatvaraju tender na jednog ponuđača: robni znak, kumulativni efekat, autorizacija, reference. Poređenje sa 5.800+ odluka. Prva analiza besplatna.
 ---
 
 # Analiza tenderske dokumentacije: forenzika specifikacije

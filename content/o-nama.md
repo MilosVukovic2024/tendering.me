@@ -10,7 +10,7 @@ description: Tendering.me je servis Fidelity Consulting d.o.o. iz Podgorice. For
 
 Tendering.me je servis kompanije **Fidelity Consulting d.o.o.** iz Podgorice. Radimo jedno: zaštitu prava ponuđača u postupcima javnih nabavki u Crnoj Gori — od analize tenderske dokumentacije do Upravnog suda.
 
-Ne dajemo mišljenje. Dajemo nalaz koji je već upoređen sa onim što su Komisija za zaštitu prava, Upravni sud i Ustavni sud odlučili u sličnim slučajevima — baza od 4.800+ odluka, obrađena po temama.
+Ne dajemo mišljenje. Dajemo nalaz koji je već upoređen sa onim što su Komisija za zaštitu prava, Upravni sud i Ustavni sud odlučili u sličnim slučajevima — baza od 5.800+ odluka, obrađena po temama.
 
 ## Fidelity Consulting d.o.o.
 
