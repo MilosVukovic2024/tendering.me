@@ -495,21 +495,33 @@ try{window.lintrk('track',{conversion_id:33633401})}catch(e){}})})})();
   var IZVOR=(function(){var q=new URLSearchParams(location.search),o={},has=false;
     ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var x=q.get(k);if(x){o[k]=x;has=true}});
     try{if(has)sessionStorage.setItem('kartica_izvor',JSON.stringify(o));else o=JSON.parse(sessionStorage.getItem('kartica_izvor')||'{}')}catch(e){}return o})();
+  // Izbor paketa sa naslovne (?paket=…): naslov, uloga i napomena se popunjavaju, broj postupka nije obavezan
+  var PAKETI={osnovni:['Paket Osnovni','499 € mjesečno + PDV','ponuđač'],max:['Paket Max','1.499 € mjesečno + PDV','ponuđač'],
+    'narucilac-analiza':['Pojedinačna analiza nacrta TD','199 € + PDV','naručilac'],'narucilac-pretplata':['Pretplata za naručioce','999 € mjesečno + PDV','naručilac']};
+  var PAKET=PAKETI[new URLSearchParams(location.search).get('paket')]||null;
+  if(PAKET){
+    document.querySelector('.hero .kick').textContent=PAKET[0]+' · '+PAKET[1];
+    document.querySelector('.hero h1').textContent='Naručite: '+PAKET[0];
+    document.querySelector('#tender h2').textContent='Pošaljite zahtjev';
+    $('uloga').value=PAKET[2];
+    $('nap').value='Zanima me '+PAKET[0]+' ('+PAKET[1]+').';
+    document.querySelector('label[for=postupak]').innerHTML='CEJN link ili broj postupka <small>(opciono)</small>';
+  }
   function sta(){return Array.prototype.map.call(document.querySelectorAll('input[name=sta]:checked'),function(c){return c.value}).join(', ')}
   function podaci(){return {proizvod:'tender',tip:$('uloga').value,naziv:v('postupak'),svrha:sta(),period:v('rok'),
-    ime:v('ime'),firma:v('firma'),mail:v('mail'),tel:v('tel'),nap:v('nap'),iznos:0,website:$('website').value,izvor:IZVOR,referrer:document.referrer}}
-  function body(d){return ['Molim prvu (besplatnu) analizu tendera.','','Postupak: '+d.naziv,'Uloga: '+d.tip,'Rok za ponude: '+(d.period||'—'),'Provjeriti: '+(d.svrha||'—'),'',
+    ime:v('ime'),firma:v('firma'),mail:v('mail'),tel:v('tel'),nap:v('nap'),dodaci:PAKET?PAKET[0]:'',iznos:0,website:$('website').value,izvor:IZVOR,referrer:document.referrer}}
+  function body(d){return [(PAKET?'Zahtjev: '+PAKET[0]+' ('+PAKET[1]+').':'Molim prvu (besplatnu) analizu tendera.'),'','Postupak: '+d.naziv,'Uloga: '+d.tip,'Rok za ponude: '+(d.period||'—'),'Provjeriti: '+(d.svrha||'—'),'',
     'Ime: '+d.ime,'Firma: '+(d.firma||'—'),'E-pošta: '+d.mail,'Telefon: '+(d.tel||'—'),'','Napomena: '+(d.nap||'—')].join('\n')}
   var busy=false,sent=false;
   $('tender').addEventListener('submit',function(e){
     e.preventDefault(); if(busy||sent) return;
     var ok=true,first=null;
-    [['f-postupak','postupak',function(x){return x.length>3}],['f-ime','ime',function(x){return x.length>1}],
+    [['f-postupak','postupak',function(x){return PAKET||x.length>3}],['f-ime','ime',function(x){return x.length>1}],
      ['f-mail','mail',function(x){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x)}]].forEach(function(c){
       var g=c[2](v(c[1]));$(c[0]).classList.toggle('bad',!g);if(!g){ok=false;first=first||$(c[1])}});
     if(!ok){first.focus();return}
     var d=podaci(),b=$('tender').querySelector('button[type=submit]');
-    function rez(){location.href='mailto:tendering@fidelityconsulting.me?subject='+encodeURIComponent('Tender za prvu (besplatnu) analizu: '+d.naziv.slice(0,80))+'&body='+encodeURIComponent(body(d));$('done').classList.add('on')}
+    function rez(){location.href='mailto:tendering@fidelityconsulting.me?subject='+encodeURIComponent((PAKET?PAKET[0]+': '+d.ime:'Tender za prvu (besplatnu) analizu: '+d.naziv.slice(0,80)))+'&body='+encodeURIComponent(body(d));$('done').classList.add('on')}
     busy=true;b.disabled=true;b.setAttribute('aria-busy','true');
     fetch(URL_,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})
       .then(function(r){return r.ok?r.json():null})
