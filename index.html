@@ -36,6 +36,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   #top,#forenzika,#postupak,#cijene,#pitanja,#kontakt{scroll-margin-top:72px}
+  .hero-offer{color:#201e1d;transition:background .15s}.hero-offer:first-child{border-top:0 !important}.hero-offer:not([style*="#d40511"]):hover{background:#eae9e9}.hero-offer[style*="#d40511"]:hover{background:#b0040e !important}
   body{margin:0;background:#f3f2f2;color:#201e1d;font-family:"Archivo","Archivo Fallback",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:#96040e;text-decoration:none}
   a:hover{color:#d40511}
@@ -100,7 +101,8 @@
     #nav > a.btn-red{margin-top:12px;justify-content:center;padding:14px 18px !important;border-bottom:0}
     #nav > div{margin-top:12px;align-self:flex-start}
     #top > [data-g="split"] > *:first-child{padding:44px 0 40px !important}
-    #top > [data-g="split"] > *:last-child{padding:24px 0 !important;max-height:300px}
+    #top > [data-g="split"] > *:last-child{padding:0 0 24px !important}
+    .hero-offer{padding:24px 16px !important}
     #top > [data-g="split"] svg{max-width:240px}
     #forenzika > div,#postupak > div,#cijene > div,#pitanja > div,#kontakt > div{padding:56px 20px 64px !important}
     #forenzika [data-g="split"] > *{padding:24px 0 28px !important}
@@ -186,8 +188,8 @@
         <h1 class="a-title" style="margin:0;font-size:clamp(44px,6.4vw,92px);font-weight:800;letter-spacing:-.035em;line-height:.96;text-wrap:balance"><span class="a-line" data-i18n="heroTitleA">Javne nabavke u Crnoj Gori po zakonu.</span><br><span class="a-line" data-i18n="heroTitleB" style="color:#d40511">Bez diskriminacije.</span></h1>
         <p data-i18n="heroLede" class="a-lede" style="margin:28px 0 0;max-width:44ch;font-size:clamp(18px,1.6vw,23px);line-height:1.35;font-weight:500;color:#444141;text-wrap:pretty">Vi kažete koji korak pokrećemo. Mi isporučimo analizu i dokument — najkasnije za 24 sata.</p>
         <div class="a-after" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px;--ai:1">
-          <a href="#forenzika" data-i18n="heroCtaA" class="btn-red" style="display:inline-flex;align-items:center;gap:10px;padding:16px 22px;font-size:15px;font-weight:700;letter-spacing:.01em">Probajte forenziku</a>
-          <a href="/posaljite-tender/" data-i18n="heroCtaB" class="btn-outline" style="display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font-size:15px;font-weight:700;letter-spacing:.01em">Pošaljite tender</a>
+          <a href="/posaljite-tender/" data-i18n="heroCtaA" class="btn-red" style="display:inline-flex;align-items:center;gap:10px;padding:16px 22px;font-size:15px;font-weight:700;letter-spacing:.01em">Pošaljite tender besplatno</a>
+          <a href="#cijene" data-i18n="heroCtaB" class="btn-outline" style="display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font-size:15px;font-weight:700;letter-spacing:.01em">Paketi i izvještaji</a>
         </div>
         <div data-g="stats" class="a-after" style="--ai:2;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;border-top:2px solid #201e1d;background:#d7d3d3">
           <div style="background:#f3f2f2;padding:18px 24px 0 0">
@@ -204,25 +206,83 @@
           </div>
         </div>
       </div>
-      <div style="border-left:2px solid #201e1d;display:flex;align-items:center;justify-content:center;padding:48px 0;overflow:hidden;position:relative">
-        <svg class="a-draw" viewBox="0 0 400 300" role="img" aria-label="Otisak" style="width:100%;max-width:420px;height:auto">
-          <g fill="none" stroke="#201e1d" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1200">
-            <path d="M200 40c-70 0-125 55-125 125 0 35 10 70 30 95"></path>
-            <path d="M200 60c-58 0-105 47-105 105 0 30 8 58 24 82"></path>
-            <path d="M200 80c-47 0-85 38-85 85 0 26 7 50 20 70"></path>
-            <path d="M200 100c-36 0-65 29-65 65 0 20 6 40 16 57"></path>
-            <path d="M200 120c-25 0-45 20-45 45 0 16 5 32 13 46"></path>
-            <path d="M200 140c-14 0-25 11-25 25 0 12 4 24 10 35"></path>
-            <path d="M200 40c70 0 125 55 125 125 0 35-10 70-30 95"></path>
-            <path d="M200 60c58 0 105 47 105 105 0 30-8 58-24 82"></path>
-            <path d="M200 80c47 0 85 38 85 85 0 26-7 50-20 70"></path>
-            <path d="M200 100c36 0 65 29 65 65 0 20-6 40-16 57"></path>
-            <path d="M200 120c25 0 45 20 45 45 0 16-5 32-13 46"></path>
-            <path d="M200 160v90"></path>
-          </g>
-          <path d="M200 140c14 0 25 11 25 25 0 12-4 24-10 35" fill="none" stroke="#d40511" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="80"></path>
-        </svg>
+      <div class="hero-offers" style="border-left:2px solid #201e1d;display:flex;flex-direction:column;justify-content:center">
+        <a href="#ponudjaci" class="hero-offer" style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:34px 8px 34px 40px;border-top:2px solid #201e1d;text-decoration:none"><span><span data-i18n="hoBK" style="display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#96040e">Za ponuđače</span><span data-i18n="hoBT" style="display:block;margin-top:8px;font-size:clamp(22px,2vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.1">Provjera tendera i žalbe</span><span data-i18n="hoBP" style="display:block;margin-top:8px;font-size:15px;font-weight:600;color:#444141">Prva analiza besplatna · paketi od 499 €/mj</span></span><span aria-hidden="true" style="font-size:28px;font-weight:800">→</span></a>
+        <a href="/izvjestaji/" class="hero-offer" style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:34px 8px 34px 40px;border-top:2px solid #201e1d;background:#d40511;color:#fff;text-decoration:none"><span><span data-i18n="hoRK" style="display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffd9db">Naruči izvještaje</span><span data-i18n="hoRT" style="display:block;margin-top:8px;font-size:clamp(22px,2vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.1">Kartica, detaljan, premium</span><span data-i18n="hoRP" style="display:block;margin-top:8px;font-size:15px;font-weight:600;color:#fff">Od 99 € + PDV, bez pretplate</span></span><span aria-hidden="true" style="font-size:28px;font-weight:800">→</span></a>
+        <a href="#narucioci" class="hero-offer" style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:34px 8px 34px 40px;border-top:2px solid #201e1d;text-decoration:none"><span><span data-i18n="hoNK" style="display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#96040e">Za naručioce</span><span data-i18n="hoNT" style="display:block;margin-top:8px;font-size:clamp(22px,2vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.1">Kontrola dokumentacije prije objave</span><span data-i18n="hoNP" style="display:block;margin-top:8px;font-size:15px;font-weight:600;color:#444141">Od 199 € + PDV po nacrtu</span></span><span aria-hidden="true" style="font-size:28px;font-weight:800">→</span></a>
       </div>
+    </div>
+  </div>
+
+  <div id="cijene" style="border-bottom:2px solid #201e1d">
+    <div style="max-width:1280px;margin:0 auto;padding:88px 32px 96px">
+      <div class="a-reveal">
+        <span data-i18n="priceKicker" style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#96040e">Ponude i cijene</span>
+        <h2 data-i18n="priceTitle" style="margin:14px 0 0;font-size:clamp(32px,4.2vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1.02">Paketi za tendere i izvještaji. Bez sitnih slova.</h2>
+      </div>
+      <div class="a-reveal" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:40px;padding:22px 26px;border:2px solid #201e1d;background:#fff"><div><div data-i18n="priceFreeT" style="font-size:20px;font-weight:800;letter-spacing:-.02em">Prva analiza tendera je besplatna.</div><div data-i18n="priceFreeS" style="margin-top:4px;font-size:15px;color:#605d5d">Pošaljite CEJN link ili broj postupka. Nalaz o spornim uslovima stiže za 24 sata.</div></div><a href="/posaljite-tender/" data-i18n="priceFreeCta" class="btn-red" style="display:inline-flex;align-items:center;padding:14px 22px;font-size:15px;font-weight:700">Pošaljite tender →</a></div>
+      <h3 id="ponudjaci" data-i18n="priceForBidders" style="scroll-margin-top:80px;margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Za ponuđače</h3>
+      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
+        <div style="padding:36px 40px 40px 0">
+          <div data-i18n="planA" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Osnovni</div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">499 €</span>
+            <span data-i18n="perMonth" style="font-size:16px;font-weight:600;color:#605d5d">/mj bez PDV</span>
+          </div>
+          <div data-i18n="planAYear" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">ili 5.499 € godišnje</div>
+          <div id="planA-list" style="margin-top:28px"><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Do 3 postupka mjesečno</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Svaki korak gotov najkasnije za 24 sata</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Forenzička analiza specifikacija</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Zahtjevi za pojašnjenje i izmjenu TD</div></div>
+          <a href="/posaljite-tender/?paket=osnovni" data-i18n="planACta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:28px;padding:14px 22px;font-size:15px;font-weight:700">Izaberi Osnovni</a>
+        </div>
+        <div class="a-sheen" style="border-left:2px solid #201e1d;padding:36px 0 40px 40px;background:#eae9e9">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span data-i18n="planB" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Max</span>
+            <span data-i18n="planBTag" style="background:#d40511;color:#fff;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Cijeli postupak</span>
+          </div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">1.499 €</span>
+            <span data-i18n="perMonth" style="font-size:16px;font-weight:600;color:#605d5d">/mj bez PDV</span>
+          </div>
+          <div data-i18n="planBYear" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">ili 16.499 € godišnje</div>
+          <div id="planB-list" style="margin-top:28px"><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Neograničen broj postupaka iz vaše branše</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Sve iz Osnovnog paketa</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Pretraga i analiza rješenja Komisije za zaštitu prava</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Uvid u ponude i analiza odluke naručioca</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Žalba Komisiji za zaštitu prava*</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Tužba Upravnom sudu i praćenje izvršenja*</div></div>
+          <a href="/posaljite-tender/?paket=max" data-i18n="planBCta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:28px;padding:16px 24px;font-size:15px;font-weight:700">Izaberi Max</a>
+        </div>
+      </div>
+      <p data-i18n="priceFoot" style="margin:20px 0 0;font-size:13px;color:#7d7979">* Zahtijeva finalnu provjeru od strane klijenta.</p>
+      <a data-i18n="priceBiddersLink" href="/za-ponudjace/" style="display:inline-block;margin-top:12px;font-size:14px;font-weight:700">Šta obuhvata usluga za ponuđače →</a>
+      <h3 data-i18n="priceForReports" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Izvještaji o firmi ili naručiocu</h3>
+      <div class="a-reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
+        <div style="padding:30px 32px 34px 0px"><div data-i18n="rep0" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Kartica</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">99 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep0Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Ko je subjekt: ugovori, partneri, konkurenti, rizici, žalbe. PDF istog radnog dana od uplate.</div><a href="/kartica/#narudzba" data-i18n="rep0Cta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Naručite karticu</a></div>
+        <div style="padding:30px 32px 34px 32px;border-left:2px solid #201e1d"><div data-i18n="rep1" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Detaljan izvještaj</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">299 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep1Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Gdje stoji prema tržištu: ocjena, SWOT, matrica rizika, poređenje i svi postupci.</div><a href="/detaljan-izvjestaj/#narudzba" data-i18n="rep1Cta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Naručite detaljan izvještaj</a></div>
+        <div style="padding:30px 0px 34px 32px;border-left:2px solid #201e1d;background:#eae9e9"><div data-i18n="rep2" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Premium izvještaj</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">1.990 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep2Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Zašto gubite i šta da promijenite: pun tekst rješenja Komisije i plan mjera.</div><a href="/premium/#razgovor" data-i18n="rep2Cta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Zakažite razgovor od 15 min</a></div>
+      </div>
+      <a data-i18n="priceReportsLink" href="/izvjestaji/" style="display:inline-block;margin-top:20px;font-size:14px;font-weight:700">Uporedite sva tri izvještaja →</a>
+      <h3 id="narucioci" data-i18n="priceForBuyers" style="scroll-margin-top:80px;margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Za naručioce: kontrola tenderske dokumentacije prije objave</h3>
+      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
+        <div style="padding:36px 40px 40px 0">
+          <div data-i18n="planC" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Pojedinačna analiza</div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">199 €</span>
+            <span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span>
+          </div>
+          <div data-i18n="planCSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">za jedan nacrt tenderske dokumentacije</div>
+          <div style="margin-top:28px"><div data-i18n="planC1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Kompletan dvodjelni dokument: nalaz + korigovane odredbe</div><div data-i18n="planC2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Test kumulativnog efekta sa tabelom proizvođača</div><div data-i18n="planC3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Nalaz u roku od 24 sata</div><div data-i18n="planC4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Bez obaveze pretplate</div></div>
+          <a href="/posaljite-tender/?paket=narucilac-analiza" data-i18n="planCCta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:28px;padding:14px 22px;font-size:15px;font-weight:700">Naruči analizu</a>
+        </div>
+        <div style="border-left:2px solid #201e1d;padding:36px 0 40px 40px;background:#eae9e9">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span data-i18n="planD" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Pretplata</span>
+            <span data-i18n="planDTag" style="background:#d40511;color:#fff;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Neograničeno</span>
+          </div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
+            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">999 €</span>
+            <span data-i18n="planDPer" style="font-size:16px;font-weight:600;color:#605d5d">/mj + PDV</span>
+          </div>
+          <div data-i18n="planDSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">neograničen broj upita</div>
+          <div style="margin-top:28px"><div data-i18n="planD1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Sve iz pojedinačne analize, za svaki nacrt</div><div data-i18n="planD2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Izmjene, pojašnjenja i odgovori na predloge ponuđača</div><div data-i18n="planD3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Priprema odgovora na žalbu i zastupanje stava naručioca</div><div data-i18n="planD4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Prioritet u obradi</div></div>
+          <a href="/posaljite-tender/?paket=narucilac-pretplata" data-i18n="planDCta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:28px;padding:16px 24px;font-size:15px;font-weight:700">Izaberi pretplatu</a>
+        </div>
+      </div>
+      <a data-i18n="priceBuyersLink" href="/za-narucioce/" style="display:inline-block;margin-top:20px;font-size:14px;font-weight:700">Šta obuhvata kontrola za naručioce →</a>
     </div>
   </div>
 
@@ -449,77 +509,6 @@
     </div>
   </div>
 
-  <div id="cijene" style="border-bottom:2px solid #201e1d">
-    <div style="max-width:1280px;margin:0 auto;padding:88px 32px 96px">
-      <div class="a-reveal">
-        <span data-i18n="priceKicker" style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#96040e">Cijene</span>
-        <h2 data-i18n="priceTitle" style="margin:14px 0 0;font-size:clamp(32px,4.2vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1.02">Ponuđači i naručioci. Bez sitnih slova.</h2>
-      </div>
-      <h3 data-i18n="priceForBidders" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Za ponuđače</h3>
-      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
-        <div style="padding:36px 40px 40px 0">
-          <div data-i18n="planA" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Osnovni</div>
-          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
-            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">499 €</span>
-            <span data-i18n="perMonth" style="font-size:16px;font-weight:600;color:#605d5d">/mj bez PDV</span>
-          </div>
-          <div data-i18n="planAYear" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">ili 5.499 € godišnje</div>
-          <div id="planA-list" style="margin-top:28px"><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Do 3 postupka mjesečno</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Svaki korak gotov najkasnije za 24 sata</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Forenzička analiza specifikacija</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Zahtjevi za pojašnjenje i izmjenu TD</div></div>
-          <a href="mailto:tendering@fidelityconsulting.me?subject=Paket%20Osnovni%20%E2%80%94%20499%20%E2%82%AC/mj" data-i18n="planACta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:28px;padding:14px 22px;font-size:15px;font-weight:700">Izaberi Osnovni</a>
-        </div>
-        <div class="a-sheen" style="border-left:2px solid #201e1d;padding:36px 0 40px 40px;background:#eae9e9">
-          <div style="display:flex;align-items:center;gap:12px">
-            <span data-i18n="planB" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Max</span>
-            <span data-i18n="planBTag" style="background:#d40511;color:#fff;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Cijeli postupak</span>
-          </div>
-          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
-            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">1.499 €</span>
-            <span data-i18n="perMonth" style="font-size:16px;font-weight:600;color:#605d5d">/mj bez PDV</span>
-          </div>
-          <div data-i18n="planBYear" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">ili 16.499 € godišnje</div>
-          <div id="planB-list" style="margin-top:28px"><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Neograničen broj postupaka iz vaše branše</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Sve iz Osnovnog paketa</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Pretraga i analiza rješenja Komisije za zaštitu prava</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Uvid u ponude i analiza odluke naručioca</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Žalba Komisiji za zaštitu prava*</div><div style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Tužba Upravnom sudu i praćenje izvršenja*</div></div>
-          <a href="mailto:tendering@fidelityconsulting.me?subject=Paket%20Max%20%E2%80%94%201.499%20%E2%82%AC/mj" data-i18n="planBCta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:28px;padding:16px 24px;font-size:15px;font-weight:700">Izaberi Max</a>
-        </div>
-      </div>
-      <p data-i18n="priceFoot" style="margin:20px 0 0;font-size:13px;color:#7d7979">* Zahtijeva finalnu provjeru od strane klijenta.</p>
-      <a data-i18n="priceBiddersLink" href="/za-ponudjace/" style="display:inline-block;margin-top:12px;font-size:14px;font-weight:700">Šta obuhvata usluga za ponuđače →</a>
-      <h3 data-i18n="priceForBuyers" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Za naručioce: kontrola tenderske dokumentacije prije objave</h3>
-      <div class="a-reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
-        <div style="padding:36px 40px 40px 0">
-          <div data-i18n="planC" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Pojedinačna analiza</div>
-          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
-            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">199 €</span>
-            <span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span>
-          </div>
-          <div data-i18n="planCSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">za jedan nacrt tenderske dokumentacije</div>
-          <div style="margin-top:28px"><div data-i18n="planC1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Kompletan dvodjelni dokument: nalaz + korigovane odredbe</div><div data-i18n="planC2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Test kumulativnog efekta sa tabelom proizvođača</div><div data-i18n="planC3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Nalaz u roku od 24 sata</div><div data-i18n="planC4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Bez obaveze pretplate</div></div>
-          <a href="mailto:tendering@fidelityconsulting.me?subject=Pojedina%C4%8Dna%20analiza%20nacrta%20TD%20%E2%80%94%20199%20%E2%82%AC" data-i18n="planCCta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:28px;padding:14px 22px;font-size:15px;font-weight:700">Naruči analizu</a>
-        </div>
-        <div style="border-left:2px solid #201e1d;padding:36px 0 40px 40px;background:#eae9e9">
-          <div style="display:flex;align-items:center;gap:12px">
-            <span data-i18n="planD" style="font-size:24px;font-weight:800;letter-spacing:-.02em">Pretplata</span>
-            <span data-i18n="planDTag" style="background:#d40511;color:#fff;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Neograničeno</span>
-          </div>
-          <div style="display:flex;align-items:baseline;gap:8px;margin-top:18px">
-            <span style="font-size:clamp(40px,4.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1">999 €</span>
-            <span data-i18n="planDPer" style="font-size:16px;font-weight:600;color:#605d5d">/mj + PDV</span>
-          </div>
-          <div data-i18n="planDSub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">neograničen broj upita</div>
-          <div style="margin-top:28px"><div data-i18n="planD1" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Sve iz pojedinačne analize, za svaki nacrt</div><div data-i18n="planD2" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Izmjene, pojašnjenja i odgovori na predloge ponuđača</div><div data-i18n="planD3" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Priprema odgovora na žalbu i zastupanje stava naručioca</div><div data-i18n="planD4" style="border-top:2px solid #d7d3d3;padding:12px 0;font-size:15px;line-height:1.4">Prioritet u obradi</div></div>
-          <a href="mailto:tendering@fidelityconsulting.me?subject=Pretplata%20za%20naru%C4%8Dioce%20%E2%80%94%20999%20%E2%82%AC/mj" data-i18n="planDCta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:28px;padding:16px 24px;font-size:15px;font-weight:700">Izaberi pretplatu</a>
-        </div>
-      </div>
-      <a data-i18n="priceBuyersLink" href="/za-narucioce/" style="display:inline-block;margin-top:20px;font-size:14px;font-weight:700">Šta obuhvata kontrola za naručioce →</a>
-      <h3 data-i18n="priceForReports" style="margin:48px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em">Izvještaji o firmi ili naručiocu</h3>
-      <div class="a-reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;border-top:2px solid #201e1d" data-g="split">
-        <div style="padding:30px 32px 34px 0px"><div data-i18n="rep0" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Kartica</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">99 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep0Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Ko je subjekt: ugovori, partneri, konkurenti, rizici, žalbe. PDF istog radnog dana od uplate.</div><a href="/kartica/#narudzba" data-i18n="rep0Cta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Naručite karticu</a></div>
-        <div style="padding:30px 32px 34px 32px;border-left:2px solid #201e1d"><div data-i18n="rep1" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Detaljan izvještaj</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">299 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep1Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Gdje stoji prema tržištu: ocjena, SWOT, matrica rizika, poređenje i svi postupci.</div><a href="/detaljan-izvjestaj/#narudzba" data-i18n="rep1Cta" class="btn-outline" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Naručite detaljan izvještaj</a></div>
-        <div style="padding:30px 0px 34px 32px;border-left:2px solid #201e1d;background:#eae9e9"><div data-i18n="rep2" style="font-size:22px;font-weight:800;letter-spacing:-.02em">Premium izvještaj</div><div style="display:flex;align-items:baseline;gap:8px;margin-top:14px"><span style="font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1">1.990 €</span><span data-i18n="planCPer" style="font-size:16px;font-weight:600;color:#605d5d">+ PDV</span></div><div data-i18n="rep2Sub" style="margin-top:8px;font-size:13px;font-weight:600;color:#605d5d">Zašto gubite i šta da promijenite: pun tekst rješenja Komisije i plan mjera.</div><a href="/premium/#narudzba" data-i18n="rep2Cta" class="btn-red" style="display:inline-flex;align-items:center;margin-top:22px;padding:13px 20px;font-size:15px;font-weight:700">Naručite premium</a></div>
-      </div>
-      <a data-i18n="priceReportsLink" href="/izvjestaji/" style="display:inline-block;margin-top:20px;font-size:14px;font-weight:700">Uporedite sva tri izvještaja →</a>
-    </div>
-  </div>
-
   <div id="pitanja" style="border-bottom:2px solid #201e1d">
     <div style="max-width:1280px;margin:0 auto;padding:88px 32px 96px">
       <div class="a-reveal">
@@ -586,7 +575,7 @@ const T = {
     heroKicker: "Javne nabavke · Crna Gora",
     heroTitleA: "Javne nabavke u Crnoj Gori po zakonu.", heroTitleB: "Bez diskriminacije.",
     heroLede: "Vi kažete koji korak pokrećemo. Mi isporučimo analizu i dokument — najkasnije za 24 sata.",
-    heroCtaA: "Probajte forenziku", heroCtaB: "Pošaljite tender",
+    heroCtaA: "Pošaljite tender besplatno", heroCtaB: "Paketi i izvještaji",
     heroF1: "do gotovog dokumenta", heroF2: "koraka postupka po ZJN", heroF3: "odluka u bazi",
     goodsKicker: "Predmeti nabavke",
     goodsTitle: "Roba, usluge, radovi — bez izuzetka.",
@@ -610,11 +599,11 @@ const T = {
     stat1: "od prijema instrukcije klijenta do gotovog dokumenta, za svaki od deset koraka.",
     stat2: "vrijednost tendera u kojima je naša analiza dovela do izmjene dokumentacije ili poništenja postupka.",
     stat3: "odluka Komisije za zaštitu prava, Upravnog i Ustavnog suda u bazi koju poredimo sa vašim slučajem. Stanje: decembar 2026.",
-    priceKicker: "Cijene", priceTitle: "Ponuđači i naručioci. Bez sitnih slova.",
+    priceKicker: "Ponude i cijene", priceTitle: "Paketi za tendere i izvještaji. Bez sitnih slova.", priceFreeT: "Prva analiza tendera je besplatna.", priceFreeS: "Pošaljite CEJN link ili broj postupka. Nalaz o spornim uslovima stiže za 24 sata.", priceFreeCta: "Pošaljite tender →", hoBK: "Za ponuđače", hoBT: "Provjera tendera i žalbe", hoBP: "Prva analiza besplatna · paketi od 499 €/mj", hoRK: "Naruči izvještaje", hoRT: "Kartica, detaljan, premium", hoRP: "Od 99 € + PDV, bez pretplate", hoNK: "Za naručioce", hoNT: "Kontrola dokumentacije prije objave", hoNP: "Od 199 € + PDV po nacrtu",
     planA: "Osnovni", planB: "Max", planBTag: "Cijeli postupak",
     perMonth: "/mj bez PDV", planAYear: "ili 5.499 € godišnje", planBYear: "ili 16.499 € godišnje",
     planACta: "Izaberi Osnovni", planBCta: "Izaberi Max",
-    priceForBidders: "Za ponuđače", priceForReports: "Izvještaji o firmi ili naručiocu", priceReportsLink: "Uporedite sva tri izvještaja →", rep0: "Kartica", rep0Sub: "Ko je subjekt: ugovori, partneri, konkurenti, rizici, žalbe. PDF istog radnog dana od uplate.", rep0Cta: "Naručite karticu", rep1: "Detaljan izvještaj", rep1Sub: "Gdje stoji prema tržištu: ocjena, SWOT, matrica rizika, poređenje i svi postupci.", rep1Cta: "Naručite detaljan izvještaj", rep2: "Premium izvještaj", rep2Sub: "Zašto gubite i šta da promijenite: pun tekst rješenja Komisije i plan mjera.", rep2Cta: "Naručite premium", priceForBuyers: "Za naručioce: kontrola tenderske dokumentacije prije objave", planC: "Pojedinačna analiza", planCPer: "+ PDV", planCSub: "za jedan nacrt tenderske dokumentacije", planC1: "Kompletan dvodjelni dokument: nalaz + korigovane odredbe", planC2: "Test kumulativnog efekta sa tabelom proizvođača", planC3: "Nalaz u roku od 24 sata", planC4: "Bez obaveze pretplate", planCCta: "Naruči analizu", planD: "Pretplata", planDTag: "Neograničeno", planDPer: "/mj + PDV", planDSub: "neograničen broj upita", planD1: "Sve iz pojedinačne analize, za svaki nacrt", planD2: "Izmjene, pojašnjenja i odgovori na predloge ponuđača", planD3: "Priprema odgovora na žalbu i zastupanje stava naručioca", planD4: "Prioritet u obradi", planDCta: "Izaberi pretplatu", priceBuyersLink: "Šta obuhvata kontrola za naručioce →", priceBiddersLink: "Šta obuhvata usluga za ponuđače →",
+    priceForBidders: "Za ponuđače", priceForReports: "Izvještaji o firmi ili naručiocu", priceReportsLink: "Uporedite sva tri izvještaja →", rep0: "Kartica", rep0Sub: "Ko je subjekt: ugovori, partneri, konkurenti, rizici, žalbe. PDF istog radnog dana od uplate.", rep0Cta: "Naručite karticu", rep1: "Detaljan izvještaj", rep1Sub: "Gdje stoji prema tržištu: ocjena, SWOT, matrica rizika, poređenje i svi postupci.", rep1Cta: "Naručite detaljan izvještaj", rep2: "Premium izvještaj", rep2Sub: "Zašto gubite i šta da promijenite: pun tekst rješenja Komisije i plan mjera.", rep2Cta: "Zakažite razgovor od 15 min", priceForBuyers: "Za naručioce: kontrola tenderske dokumentacije prije objave", planC: "Pojedinačna analiza", planCPer: "+ PDV", planCSub: "za jedan nacrt tenderske dokumentacije", planC1: "Kompletan dvodjelni dokument: nalaz + korigovane odredbe", planC2: "Test kumulativnog efekta sa tabelom proizvođača", planC3: "Nalaz u roku od 24 sata", planC4: "Bez obaveze pretplate", planCCta: "Naruči analizu", planD: "Pretplata", planDTag: "Neograničeno", planDPer: "/mj + PDV", planDSub: "neograničen broj upita", planD1: "Sve iz pojedinačne analize, za svaki nacrt", planD2: "Izmjene, pojašnjenja i odgovori na predloge ponuđača", planD3: "Priprema odgovora na žalbu i zastupanje stava naručioca", planD4: "Prioritet u obradi", planDCta: "Izaberi pretplatu", priceBuyersLink: "Šta obuhvata kontrola za naručioce →", priceBiddersLink: "Šta obuhvata usluga za ponuđače →",
     priceFoot: "* Zahtijeva finalnu provjeru od strane klijenta.",
     contactTitle: "Pošaljite nam tender.",
     contactLede: "Prvu analizu radimo bez naknade. Ako otisak postoji, naći ćemo ga.",
@@ -632,7 +621,7 @@ const T = {
     heroKicker: "Public procurement · Montenegro",
     heroTitleA: "Public procurement in Montenegro, by the book.", heroTitleB: "Without discrimination.",
     heroLede: "You name the step. We deliver the analysis and the document — within 24 hours.",
-    heroCtaA: "Try the forensics", heroCtaB: "Send us a tender",
+    heroCtaA: "Send a tender, free", heroCtaB: "Packages and reports",
     heroF1: "to a finished document", heroF2: "steps of the ZJN process", heroF3: "decisions on file",
     goodsKicker: "Procurement subjects",
     goodsTitle: "Goods, services, works — no exceptions.",
@@ -656,11 +645,11 @@ const T = {
     stat1: "from the client's instruction to a finished document, for each of the ten steps.",
     stat2: "in tender value where our analysis led to amended documents or an annulled procedure.",
     stat3: "decisions of the State Commission, the Administrative Court and the Constitutional Court we compare your case against. As of December 2026.",
-    priceKicker: "Pricing", priceTitle: "Bidders and contracting authorities. No fine print.",
+    priceKicker: "Offers and pricing", priceTitle: "Tender packages and reports. No fine print.", priceFreeT: "Your first tender review is free.", priceFreeS: "Send the CEJN link or procedure number. Findings on disputed terms within 24 hours.", priceFreeCta: "Send a tender →", hoBK: "For bidders", hoBT: "Tender review and appeals", hoBP: "First review free · packages from €499/month", hoRK: "Order reports", hoRT: "Card, detailed, premium", hoRP: "From €99 + VAT, no subscription", hoNK: "For contracting authorities", hoNT: "Documentation review before publication", hoNP: "From €199 + VAT per draft",
     planA: "Basic", planB: "Max", planBTag: "Full process",
     perMonth: "/mo excl. VAT", planAYear: "or €5,499 per year", planBYear: "or €16,499 per year",
     planACta: "Choose Basic", planBCta: "Choose Max",
-    priceForBidders: "For bidders", priceForReports: "Reports on a company or contracting authority", priceReportsLink: "Compare all three reports →", rep0: "Card", rep0Sub: "Who they are: contracts, partners, competitors, risks, appeals. PDF the same working day after payment.", rep0Cta: "Order a card", rep1: "Detailed report", rep1Sub: "Where they stand against the market: scores, SWOT, risk matrix, peers and every procedure.", rep1Cta: "Order a detailed report", rep2: "Premium report", rep2Sub: "Why you lose and what to change: full text of Commission decisions and an action plan.", rep2Cta: "Order premium", priceForBuyers: "For contracting authorities: tender documentation review before publication", planC: "Single review", planCPer: "+ VAT", planCSub: "for one draft of tender documentation", planC1: "Complete two-part document: findings + corrected provisions", planC2: "Cumulative-effect test with manufacturer table", planC3: "Findings within 24 hours", planC4: "No subscription required", planCCta: "Order a review", planD: "Subscription", planDTag: "Unlimited", planDPer: "/mo + VAT", planDSub: "unlimited requests", planD1: "Everything in the single review, for every draft", planD2: "Amendments, clarifications and replies to bidders’ proposals", planD3: "Replies to appeals and defending the authority’s position", planD4: "Priority processing", planDCta: "Choose subscription", priceBuyersLink: "What the review for authorities covers →", priceBiddersLink: "What the service for bidders covers →",
+    priceForBidders: "For bidders", priceForReports: "Reports on a company or contracting authority", priceReportsLink: "Compare all three reports →", rep0: "Card", rep0Sub: "Who they are: contracts, partners, competitors, risks, appeals. PDF the same working day after payment.", rep0Cta: "Order a card", rep1: "Detailed report", rep1Sub: "Where they stand against the market: scores, SWOT, risk matrix, peers and every procedure.", rep1Cta: "Order a detailed report", rep2: "Premium report", rep2Sub: "Why you lose and what to change: full text of Commission decisions and an action plan.", rep2Cta: "Book a 15-minute call", priceForBuyers: "For contracting authorities: tender documentation review before publication", planC: "Single review", planCPer: "+ VAT", planCSub: "for one draft of tender documentation", planC1: "Complete two-part document: findings + corrected provisions", planC2: "Cumulative-effect test with manufacturer table", planC3: "Findings within 24 hours", planC4: "No subscription required", planCCta: "Order a review", planD: "Subscription", planDTag: "Unlimited", planDPer: "/mo + VAT", planDSub: "unlimited requests", planD1: "Everything in the single review, for every draft", planD2: "Amendments, clarifications and replies to bidders’ proposals", planD3: "Replies to appeals and defending the authority’s position", planD4: "Priority processing", planDCta: "Choose subscription", priceBuyersLink: "What the review for authorities covers →", priceBiddersLink: "What the service for bidders covers →",
     priceFoot: "* Requires a final review by the client.",
     contactTitle: "Send us a tender.",
     contactLede: "The first analysis is free. If there is a fingerprint, we will find it.",
