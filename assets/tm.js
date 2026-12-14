@@ -44,8 +44,23 @@
   }, true);
 
   // Potvrđene narudžbe (stranice šalju ove događaje kad skripta potvrdi prijem)
-  ['kartica:narudzba', 'kartica:detaljna', 'detaljan:narudzba', 'premium:narudzba', 'premium:razgovor', 'tender:poslat'].forEach(function (k) {
-    window.addEventListener(k, function () { tm(k === 'premium:razgovor' ? 'generate_lead' : 'submit_order', { vrsta: k }) });
+  // Google Ads konverzije: oznaka (label) i vrijednost po događaju; šalje se samo ako je Google tag učitan.
+  var ADS = 'AW-977959178';
+  var KONV = {
+    'kartica:narudzba':  ['__LABEL_KARTICA__', 99],
+    'kartica:detaljna':  ['__LABEL_DETALJAN__', 299],
+    'detaljan:narudzba': ['__LABEL_DETALJAN__', 299],
+    'premium:narudzba':  ['__LABEL_PREMIUM__', 1990],
+    'premium:razgovor':  ['__LABEL_RAZGOVOR__', 0],
+    'tender:poslat':     ['__LABEL_TENDER__', 0]
+  };
+  Object.keys(KONV).forEach(function (k) {
+    window.addEventListener(k, function () {
+      tm(k === 'premium:razgovor' ? 'generate_lead' : 'submit_order', { vrsta: k });
+      var c = KONV[k];
+      if (!c[0] || c[0].indexOf('__') === 0) return;
+      try { window.gtag && window.gtag('event', 'conversion', { send_to: ADS + '/' + c[0], value: c[1], currency: 'EUR' }) } catch (e) {}
+    });
   });
 
   // Donja traka: sklanja se dok je obrazac vidljiv
