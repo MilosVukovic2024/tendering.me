@@ -47,12 +47,12 @@
   // Google Ads konverzije: oznaka (label) i vrijednost po događaju; šalje se samo ako je Google tag učitan.
   var ADS = 'AW-977959178';
   var KONV = {
-    'kartica:narudzba':  ['__LABEL_KARTICA__', 99],
-    'kartica:detaljna':  ['__LABEL_DETALJAN__', 299],
-    'detaljan:narudzba': ['__LABEL_DETALJAN__', 299],
-    'premium:narudzba':  ['__LABEL_PREMIUM__', 1990],
-    'premium:razgovor':  ['__LABEL_RAZGOVOR__', 0],
-    'tender:poslat':     ['__LABEL_TENDER__', 0]
+    'kartica:narudzba':  ['_yvhCNCooswdEIryqdID', 99],
+    'kartica:detaljna':  ['_yvhCNCooswdEIryqdID', 299],
+    'detaljan:narudzba': ['_yvhCNCooswdEIryqdID', 299],
+    'premium:narudzba':  ['_yvhCNCooswdEIryqdID', 1990],
+    'premium:razgovor':  ['7WEhCNOooswdEIryqdID', 1],
+    'tender:poslat':     ['7WEhCNOooswdEIryqdID', 1]
   };
   Object.keys(KONV).forEach(function (k) {
     window.addEventListener(k, function () {
